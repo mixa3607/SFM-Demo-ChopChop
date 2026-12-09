@@ -1,9 +1,9 @@
 game:
-  name: MyGame
-  version: "1.0.0"
-  exeName: MyGame
-  dataDir: MyGame_Data
-  unityVersion: "2022.3.0f1"
+  name: Chop Chop
+  version: "1.0"
+  exeName: ChopChop
+  dataDir: ChopChop_Data
+  unityVersion: "2020.3.17f1"
 
 mcp:
   idaPro:

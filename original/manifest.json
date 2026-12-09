@@ -1,0 +1,388 @@
+{
+  "game": "Chop Chop",
+  "version": "1.0",
+  "baseline": "Original Chop Chop v1.0 distribution.",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "ChopChop.exe",
+      "size": 653824,
+      "sha256": "60b0d6cfb98c2b5a740192b2a5ba53b08c84fddec8a15fbe51b9ae9218a090d7"
+    },
+    {
+      "path": "ChopChop_Data/Plugins/x86_64/lib_burst_generated.dll",
+      "size": 346624,
+      "sha256": "78248719939cfc65ab67870e12394584f11a60cc08c162a8e27ca5be79efb079"
+    },
+    {
+      "path": "ChopChop_Data/Plugins/x86_64/lib_burst_generated.txt",
+      "size": 43246,
+      "sha256": "f41ee7b0ee3319d1eba496b9f713da9eaa29facd3d4cea42ac3ee44dff4ece86"
+    },
+    {
+      "path": "ChopChop_Data/Resources/unity default resources",
+      "size": 4844872,
+      "sha256": "1eb97957e627cc5d753e0bbc31a440296149ab5f079ee813d041ce2e525197aa"
+    },
+    {
+      "path": "ChopChop_Data/Resources/unity_builtin_extra",
+      "size": 348500,
+      "sha256": "d39385413fe70409140414ccc640017760809283b9c34458a4dd4e1565baa9f2"
+    },
+    {
+      "path": "ChopChop_Data/RuntimeInitializeOnLoads.json",
+      "size": 1353,
+      "sha256": "d7cf7f9f0072504448a7141c1bf79133a92e40fc001f1fb659130b7cb5f1e273"
+    },
+    {
+      "path": "ChopChop_Data/ScriptingAssemblies.json",
+      "size": 3496,
+      "sha256": "6b71b37943b4f228d59a45f18e88f54381999a497d9465ec9b9faf0b2915538e"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/AddressablesLink/link.xml",
+      "size": 24833,
+      "sha256": "6a3bb45de1e5bbcc5f61c84b601916a8b9df0522e8cf828855f34bfe46071a96"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/datascriptableobjects_assets_all_b0110f57b0ff7931e2690e25fec05a96.bundle",
+      "size": 2494117,
+      "sha256": "f31502175898e2e989edc326f3da4c438519010fc0e9884be5762d7d0d4d9168"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_unitybuiltinshaders_2c1aef0ae84b01504002ff72e32b3a2b.bundle",
+      "size": 21424,
+      "sha256": "f98ded607ed2e9bc7fa5f8f0a81483791d037fac636c940d26227b95edf905c9"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all_803db5a70bda60f2c3b7e71d144ecb0c.bundle",
+      "size": 8218,
+      "sha256": "6f06ea151bb001e5eb24b716184e62004ac3a024f81395a86b43c2d58e7e4361"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/localization-locales_assets_all_0c1c809eee3bd671f9103e1f339603aa.bundle",
+      "size": 2516,
+      "sha256": "e994599885f729db2755b26eab7bbd01c47cb2ce9d0bbb6d2b7ee3dedc367af2"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle",
+      "size": 13544,
+      "sha256": "438d2f399e27ab80cca7fc83bc02a19f5c2b1d3c76ee14f4b72ee074b8827524"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-french(fr)_assets_all.bundle",
+      "size": 5450,
+      "sha256": "42b252051deca5b704995aa5376cb484923acd2178817269c09a78e0c22e70b0"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-italian(it)_assets_all.bundle",
+      "size": 3962,
+      "sha256": "d263757c9c26639764a3a3f0ab02a9a7e54231abb39264a4e97f801be6214bd1"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/beach.unity_938b1f301d9ff573dc2c4d7914626dfd.bundle",
+      "size": 69760700,
+      "sha256": "7a6cef77f29ba5e79f3517d85b142cec3673fac9cd9fa91692df70f24b8aff88"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/beach_night.unity_8e5600cc6fc1819470ad79195b895374.bundle",
+      "size": 37854716,
+      "sha256": "57aaa212248ec69083f36c89cc02ed1729e74d396d393971a8a69ee7a50fbfc9"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/field_farms.unity_c6bead56b5c32c9c3703a725b4c2f60e.bundle",
+      "size": 70618405,
+      "sha256": "1f6d15184b4fba767a0e1f5a4beeffe743302d4f09e7bf3f37cb40e19048e755"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/field_hill.unity_8457a1cc2762b297f5e926a706fe4834.bundle",
+      "size": 72674717,
+      "sha256": "e3c3b6aca4e2057cb564631bacf33009d307ed0c00af365897a2f99b2dd94dc6"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/forest.unity_95c4ceb475a30e10f01b88fe7c7220fd.bundle",
+      "size": 72408184,
+      "sha256": "88c3cbd0963a28d4fdae54058851a239673a03af086b63ca65bf65f8aecf127b"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/mountain_cave.unity_f45ac6120c3f595d0a6d6cc78c189ba7.bundle",
+      "size": 16862260,
+      "sha256": "031393e3aaa402e2ac21bde5e9039ab28d15ef153de3285516c3ec7b4abd7f55"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/mountain_path.unity_a416a661be634f37823cdeca9359329d.bundle",
+      "size": 45453527,
+      "sha256": "845e13ae00c15d0f45d26e404577acace241227f23c5bc4ec0f8ff16ed622a28"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/town_inner.unity_56ecee82df2702a9185566e24d36d2a4.bundle",
+      "size": 51075726,
+      "sha256": "6dd3906dcf3418003891ebde54529267b3e00888adf158c2f73a15f1a49dc885"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/town_market.unity_5b52994b10bd7ea73d545acc516f0e45.bundle",
+      "size": 82262301,
+      "sha256": "1c6ee7dc35b638ecdb0824ed973336d7b6ac3a2c4d58f9971e491576f699c811"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/locationscenes_scenes_assets/scenes/locations/town_upper.unity_83ecd282da3e174abe9bd0d5eb205795.bundle",
+      "size": 80267313,
+      "sha256": "8d73fc4aa54f53eb4b853c3326d0c49e73d4e04d2d59ff1d379fc9d194701f6f"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/logicscriptableobjects_assets_all_d33af7bd16a987bed492330afc7cb9bf.bundle",
+      "size": 46365,
+      "sha256": "2ab12d4705e607768699ac53bba743496de7c20be6d40ad65e8c1bde8417bb85"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/managerscenes_scenes_assets/scenes/managers/gameplay.unity_009533649c39b56256660c38b5c60a65.bundle",
+      "size": 2832025,
+      "sha256": "4f01f7dd54c466f839a7870a1a9f00ea83adfc06ca7990ab6b3c3b628bfd5312"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/managerscenes_scenes_assets/scenes/managers/persistentmanagers.unity_1c9d144e270621e3e056f62f17d59f2f.bundle",
+      "size": 19491,
+      "sha256": "435fa8d6250f462b0127810f8e588ffe23a5e53478483ceda41c71ba9f4f7081"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/menuscenes_scenes_assets/scenes/menus/mainmenu.unity_96ebceba48402fd731baa11c20dad25e.bundle",
+      "size": 50138452,
+      "sha256": "ff6c981275e5afcddcc115ff5cb7eb8f47431985fcb82178abdef473b7d40363"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_beach.wav_6405c89694c155d88af7b2cd4d389ee5.bundle",
+      "size": 5510584,
+      "sha256": "f72bad46d1331611ae7f3673f0c917e60a950b9280a13ed8b15e144adabe40c5"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_forest.wav_1936e7267be499eec1533aa0124f93fb.bundle",
+      "size": 8721161,
+      "sha256": "2bfe50f1249d12e24f7cab16b111a1818ace8b7336626d8a9fe363f2aa525cc0"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_glade.wav_3d5af4c331f2fdce65adcdb891d37840.bundle",
+      "size": 4773811,
+      "sha256": "f3ce137eafde544a357b6eaddb2518ca5effca867a9f82538b6acef600dc2b9d"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_maintheme.wav_0b401bc2849aafd6b1fd0ed29c3cceee.bundle",
+      "size": 7485172,
+      "sha256": "f529812fcfe47e8acd30b9741c19b19e9d2e63b825071970c97feea6b42198b6"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_path.wav_4276dbd88fbc0daf3b00f6714ecf53b6.bundle",
+      "size": 3455442,
+      "sha256": "142b54e0f848bf59befa9853a01a8b1263b9ff9e615f9296089413651692c986"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_pausemenu.wav_b1ed801774d23b269e090482d0fc2264.bundle",
+      "size": 4262559,
+      "sha256": "cfe92861f4cd89949753e0ac9fa9f7b81e4b0b798e207e526f3bc90038ebc3f5"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/musictracks_assets_assets/audio/music/music_town.wav_63d9ec695aba69afa79dacaf03e5ec15.bundle",
+      "size": 9069180,
+      "sha256": "fe7356b7e26cbdfceffa3f1c66b07d36760b301ab24b6beb2fabf3d62da7bd90"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/settings_assets_all_d0a46532597c755bdcc3d50baded3829.bundle",
+      "size": 1990172,
+      "sha256": "8637e69b98839ca962d74d30e829cb43128430d0e5febd11f623eb9edaf9016c"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/sfx_assets_all_f26a8cc7bd2a321554a76ef350d8ec71.bundle",
+      "size": 4455369,
+      "sha256": "4c784c96924a981441489fee033312f59ee9c5108d54c985e64fe3a36c279caa"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/sharedprefabs_assets_all_1f3ad2de7219c5775711e66400727346.bundle",
+      "size": 18423954,
+      "sha256": "e35b97d1ecc819b14d381dbeeba48a4d04a3199e20a102ff7db273a0c1214126"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/StandaloneWindows64/wipscenes_scenes_assets/scenes/wip/testingground.unity_22ee7823e19b058fe6870679f28b4941.bundle",
+      "size": 47525346,
+      "sha256": "2d14bf22db225a7e4cd6c80f98c6a4d1406273a33e344f8d6977e3b5f98a0b10"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/catalog.json",
+      "size": 545199,
+      "sha256": "0c185c2b54bfeda2ba2088c6c1df95f87cde7e48483cae2441057c88775d9166"
+    },
+    {
+      "path": "ChopChop_Data/StreamingAssets/aa/settings.json",
+      "size": 860,
+      "sha256": "ebee7986322ee5b66d926db458e8a69c97561a990d1c64460f25022cfb368644"
+    },
+    {
+      "path": "ChopChop_Data/app.info",
+      "size": 28,
+      "sha256": "976a9ccd3c8b48d7b2f4c092f42564bacc64d4e34f722d57280f9e64b0164553"
+    },
+    {
+      "path": "ChopChop_Data/boot.config",
+      "size": 137,
+      "sha256": "1ba31bd2ee0ec9324e413f2e1785d83eb2b183a551b222d8304a94c6a48f4658"
+    },
+    {
+      "path": "ChopChop_Data/globalgamemanagers",
+      "size": 167372,
+      "sha256": "c19fbc517aaa839e6a9afe3319762732565879f2f91cdd7fec76d8252317b77c"
+    },
+    {
+      "path": "ChopChop_Data/globalgamemanagers.assets",
+      "size": 780432,
+      "sha256": "f3cd7e6a482fba67cb13a624c5142bc31e957adcca51c64d6b642a018c58bde6"
+    },
+    {
+      "path": "ChopChop_Data/globalgamemanagers.assets.resS",
+      "size": 2899456,
+      "sha256": "5be6467e4676d13e1464e1c38b7dea15eb3c2d79ad467fce700aecfabb1ae8d8"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "size": 4536960,
+      "sha256": "1de996123f4285474783fc481a9305979c80236c763b1dd49f48901546c3e054"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat",
+      "size": 337563,
+      "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/2.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/2.0/machine.config",
+      "size": 29116,
+      "sha256": "edc5bcf685d930a607bc097927260a3f9ac7f52dd809db68158298bfd934b7ce"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/2.0/settings.map",
+      "size": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/2.0/web.config",
+      "size": 11686,
+      "sha256": "3c1a76a5849074b437d297656a208a3bef6d84b982153542b9c797046c601dfc"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.0/machine.config",
+      "size": 33648,
+      "sha256": "6919d5af506aae0d93e91bd83418a81895a5554b9f54cf94aad20d025a4db664"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.0/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.0/web.config",
+      "size": 18848,
+      "sha256": "f1a6416eeedd9d040387fd85dcf7d6e074b6644c6829d08be220ff9fc32efb31"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.5/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.5/machine.config",
+      "size": 34106,
+      "sha256": "ef9b9387168fd1dd6c996f96c134d9c44f8eb06f9587004bf997252a520182d6"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.5/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/4.5/web.config",
+      "size": 18857,
+      "sha256": "15a2c7a9242bf54d3ccb3e07fa6d8f84ba8b303d8877243787a1103009941bdb"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/browscap.ini",
+      "size": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/config",
+      "size": 3276,
+      "sha256": "60099cf91bb1a5717fc1f2d23cf36a61d3bfb70d9489fbb6f4bae98c560bf3d5"
+    },
+    {
+      "path": "ChopChop_Data/il2cpp_data/etc/mono/mconfig/config.xml",
+      "size": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+    },
+    {
+      "path": "ChopChop_Data/level0",
+      "size": 4748,
+      "sha256": "9c155240836d68e11298eaaab96b7f213010af5f88a7600dcc79e4d01ba75cd1"
+    },
+    {
+      "path": "ChopChop_Data/resources.assets",
+      "size": 858720,
+      "sha256": "11f19c529ecd1128880ecdae5be74eed7bbf60e2a683489f486944c2d2596545"
+    },
+    {
+      "path": "ChopChop_Data/resources.assets.resS",
+      "size": 2453956,
+      "sha256": "1b04b300881097ed104375d3f1db745961bd72584c9bb384e3a030b49bd15987"
+    },
+    {
+      "path": "ChopChop_Data/sharedassets0.assets",
+      "size": 4828,
+      "sha256": "79008d42dfafed87a46504f7f61d3a5410b5aee45fb0561532bd10208297d614"
+    },
+    {
+      "path": "ChopChop_Data/sharedassets0.resource",
+      "size": 7486080,
+      "sha256": "62915deeec4ccda0642c0f2c00f76cd6c20f3acf217aeccd085dca26c5956b0b"
+    },
+    {
+      "path": "GameAssembly.dll",
+      "size": 23857152,
+      "sha256": "169a249ff000221284f10266e6ae48e581449e6f32715a96b5a0e959704f21e0"
+    },
+    {
+      "path": "UnityCrashHandler64.exe",
+      "size": 1250392,
+      "sha256": "3f0ada245e25d84b51a2f321fa70700a215e62a2cb4da9add725581e993235a3"
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "size": 28095064,
+      "sha256": "cdafcc0fc94f38423d6900743b58bd23713e272f9976c3a30de2f52032665892"
+    },
+    {
+      "path": "baselib.dll",
+      "size": 491008,
+      "sha256": "5e50e239f056d5a863fca404ac010a2297d460b0ec2fe0c9e3b65d13cf480b08"
+    }
+  ]
+}
