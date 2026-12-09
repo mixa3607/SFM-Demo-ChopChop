@@ -88,9 +88,28 @@ With explicit user authorization, isolated oracle subagents audited candidate ou
 - Pass 2 (post-fix): confirmed all Wave 1/2/4 fixes clean (0 new silent bugs); caught 3 `StackStructRecovery.Writes` regressions (`DropReward.OnStateEnter`, `DropReward.DropOneReward`, `ClickToPlaceHelper.OnDrawGizmos` / `CollectableItem.AnimateItem`) — fixed in Step A.
 - Pass 3 (final Step A verification): **all 4 Step A regressions confirmed fixed** — `DropReward.OnStateEnter` (`CLEAN`), `CollectableItem.AnimateItem` (`CLEAN`, exact `(180f, 180f, 180f)`), `ClickToPlaceHelper.OnDrawGizmos` (vector math `CLEAN`, exact `(0.3f, 0.3f, 0.3f)`), and `DropReward.DropOneReward` (`dropGroup._drops.GetEnumerator()` restored and all 3 scatter axes exact; only pre-existing base-position `.y`/`.z` artifacts remain).
 
-## Conclusions and next steps
+### Upstream `SamboyCoding/Cpp2IL@b5ad444` Comparison on Chop Chop (`Unity 2020.3.17f1`, IL2CPP `v27.1`)
 
-- The candidate patch (`out/candidate.patch`) delivers a **93.6%** reduction in `NoteDecompilerIssue` on Chop Chop `Assembly-CSharp` and **86.6%** on `UOP1.StateMachine`, while strictly improving the private Unity `2022.3` baseline (`-470` NDI Full / `-191` Focus) with all **435 / 435** NUnit tests passing.
-- **Decision needed**:
-  1. Promote `out/candidate.patch` into `vendor/cpp2il/sources` (push/pin new commit in `mixa3607/Cpp2IL`), rebuild `vendor/cpp2il/install/`, and regenerate `extracted/cpp2il/output/` + `extracted/decompiled-cs/output/` before starting Stage 2 (`reconstructed-cs`).
-  2. Optional follow-up (separate task): `export_ida_hints.py` single-`jmp` thunk follow on `il2cpp_resolve_icall` (`InternalCalls::Resolve`) and inlined `SetCallbacks` interface-lookup-to-delegate recovery in `GameInput.cs`.
+| Assembly & Metric | Upstream `b5ad444` | Fork `a64cf93` (`--ida-hints`) | Fork `82587a2` (standalone) | Fork `82587a2` (`--ida-hints`) |
+| --- | ---: | ---: | ---: | ---: |
+| **`Assembly-CSharp.dll` (349 files)** | | | | |
+| `NoteDecompilerIssue` *(fork reports unresolved stores)* | 9,975 | 11,187 | **734** | **712 (-92.9%)** |
+| `ilspy_error` | 3 | 0 | **0** | **0 (-100%)** |
+| `il_expected_mismatch` | 13,100 | 6,736 | **1,057** | **905 (-93.1%)** |
+| `il_unknown_type` | 7,552 | 1,548 | **129** | **128 (-98.3%)** |
+| `empty_if` | 1,776 | 0 | **2** | **2 (-99.9%)** |
+| `unsafe_as` / `null_init_deref` | 47 / 44 | 0 / 0 | **0 / 0** | **0 / 0 (-100%)** |
+| `discarded_out` / `ptr_deref_cast` | 40 / 21 | 23 / 2 | **2 / 2** | **2 / 2 (-95% / -90%)** |
+| Roslyn unblocked semantic errors | 12,254 | 5,015 | **1,003** | **865 (-92.9%)** |
+| Roslyn clean files (`0` syn/sem) | 129 / 349 (37.0%) | 169 / 349 (48.4%) | **245 / 349 (70.2%)** | **266 / 349 (76.2%)** |
+| **`UOP1.StateMachine.dll` (15 files)** | | | | |
+| `NoteDecompilerIssue` | 391 | 426 | **65** | **57 (-85.4%)** |
+| `il_expected_mismatch` / `il_unknown_type` | 556 / 262 | 230 / 29 | **36 / 4** | **32 / 4 (-94% / -98%)** |
+| `empty_if` | 40 | 0 | **0** | **0 (-100%)** |
+| Roslyn unblocked semantic errors | 447 | 111 | **22** | **19 (-95.7%)** |
+| Roslyn clean files (`0` syn/sem) | 7 / 15 (46.7%) | 7 / 15 (46.7%) | **9 / 15 (60.0%)** | **10 / 15 (66.7%)** |
+
+## Conclusions and promotion
+
+- Promoted into `vendor/cpp2il/sources` as commit `82587a2dca5acd621853f1f3fe808ab1104e2219` (`development`), pinned in `vendor/cpp2il/fetch.sh`, rebuilt `vendor/cpp2il/install/`, and regenerated `extracted/cpp2il/output/` and `extracted/decompiled-cs/output/`.
+- Optional follow-up (separate task): `export_ida_hints.py` single-`jmp` thunk follow on `il2cpp_resolve_icall` (`InternalCalls::Resolve`) and inlined `SetCallbacks` interface-lookup-to-delegate recovery in `GameInput.cs`.
