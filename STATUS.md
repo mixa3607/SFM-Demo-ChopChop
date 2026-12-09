@@ -13,13 +13,13 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ### Stage 1a — Binary & code extraction
 - [x] `extracted/il2cpp-metadata`
-- [x] `extracted/ida-db`
+- [x] `extracted/ida-db` — *deviation*: `extracted/ida-db/output/` (`*.i64`) is gitignored and not stored in Git LFS
 - [x] `extracted/cpp2il`
 - [x] `extracted/decompiled-cs`
 
 ### Stage 1b — Independent extracts
 - [x] `extracted/unity-assets`
-- [x] `extracted/bepinex-libs`
+- [x] `extracted/bepinex-libs` — *deviation*: not packed/stored in Git LFS (`output.tar` omitted); profile execution uses Windows NTFS `profiles.localDir` (see `research/2026-12-10-bepinex-libs-timeout/`)
 
 ## Stage 2 — Source Loop (Replayable until Unity Handoff)
 
