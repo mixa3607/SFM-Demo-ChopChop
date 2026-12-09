@@ -1,4 +1,13 @@
 reconstruct:
   userAssemblies:
     - Assembly-CSharp
-  icfAliases: []
+    - UOP1.StateMachine
+  icfAliases:
+    - native: DG.Tweening.Core.DOSetter.Invoke
+      aliases:
+        - UnityEngine.Events.UnityAction.Invoke
+      reason: MSVC /OPT:ICF merges generic DOSetter<T>.Invoke with UnityAction<T>.Invoke
+    - native: UnityEngine.AudioSettings.AudioConfigurationChangeHandler.Invoke
+      aliases:
+        - UnityEngine.Events.UnityAction.Invoke
+      reason: MSVC /OPT:ICF merges AudioConfigurationChangeHandler.Invoke(bool) with UnityAction<bool>.Invoke (0x1802dce90)
