@@ -55,16 +55,32 @@ internal static class AddressablesCatalogReader
         return new AddressablesCatalogData(internalIds, providerIds, buckets, entries, keysByEntryIndex);
     }
 
-    public static string ResolveGroupName(int depKeyIndex, AddressablesCatalogData catalog)
+    public static string? ResolveBundleId(int depKeyIndex, AddressablesCatalogData catalog)
     {
         if (depKeyIndex < 0 || depKeyIndex >= catalog.Buckets.Count)
-            return "Default Local Group";
+            return null;
 
         var depEntries = catalog.Buckets[depKeyIndex].Entries;
         if (depEntries.Length == 0)
+            return null;
+
+        var entryIndex = depEntries[0];
+        if (entryIndex < 0 || entryIndex >= catalog.Entries.Count)
+            return null;
+
+        var internalIdIndex = catalog.Entries[entryIndex].InternalIdIndex;
+        if (internalIdIndex < 0 || internalIdIndex >= catalog.InternalIds.Length)
+            return null;
+
+        return catalog.InternalIds[internalIdIndex];
+    }
+
+    public static string ResolveGroupName(int depKeyIndex, AddressablesCatalogData catalog)
+    {
+        var bundleId = ResolveBundleId(depKeyIndex, catalog);
+        if (string.IsNullOrEmpty(bundleId))
             return "Default Local Group";
 
-        var bundleId = catalog.InternalIds[catalog.Entries[depEntries[0]].InternalIdIndex];
         var markerIdx = -1;
         foreach (var marker in new[] { "_assets_", "_scenes_" })
         {

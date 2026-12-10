@@ -14,6 +14,11 @@ import {
   removePluginAndMeta,
 } from "../fs_ops.ts";
 import { unpackUnityPackage } from "../package_resources.ts";
+import {
+  ensureSpritePackageInManifest,
+  fixOggMetaQuality,
+  patchProjectSettingsForRgbmLightmaps,
+} from "../project_fixes.ts";
 
 Deno.test("deterministicGuid produces stable 32-char lowercase hex GUIDs", async () => {
   const first = await deterministicGuid("sfm-cs:Assets/Scripts/UOP1.StateMachine/State.cs");
@@ -261,6 +266,219 @@ Deno.test("ensureUrpProjectSettings writes URPProjectSettings.asset idempotently
     await Deno.writeTextFile(settingsPath, `${content}# preserved\n`);
     assertEquals(await ensureUrpProjectSettings(temp, 99, false), false);
     assertMatch(await Deno.readTextFile(settingsPath), /# preserved/);
+  } finally {
+    await Deno.remove(temp, { recursive: true });
+  }
+});
+
+Deno.test("patchProjectSettingsForRgbmLightmaps patches empty encoding quality idempotently and preserves EOL", async () => {
+  const temp = await Deno.makeTempDir({ prefix: "sfm-bootstrap-rgbm-" });
+  try {
+    const assetsDir = join(temp, "Assets", "Scenes", "Level1");
+    const settingsDir = join(temp, "ProjectSettings");
+    const settingsPath = join(settingsDir, "ProjectSettings.asset");
+    await ensureDir(assetsDir);
+    await ensureDir(settingsDir);
+
+    const baseSettingsLf = [
+      "PlayerSettings:",
+      "  mobileMTRendering: {}",
+      "  m_BuildTargetGroupLightmapEncodingQuality: []",
+      "  m_BuildTargetGroupLightmapSettings: []",
+      "",
+    ].join("\n");
+    await Deno.writeTextFile(settingsPath, baseSettingsLf);
+
+    // No RGBM lightmaps (m_LightmapFormat: 0) -> no-op
+    await Deno.writeTextFile(join(assetsDir, "Lightmap-0.asset"), "Texture2D:\n  m_LightmapFormat: 0\n");
+    assertEquals(await patchProjectSettingsForRgbmLightmaps(temp, false), {
+      rgbmDetected: false,
+      patched: false,
+    });
+    assertEquals(await Deno.readTextFile(settingsPath), baseSettingsLf);
+
+    // Add an RGBM lightmap (.texture2D) -> dryRun reports patch without modifying file
+    await Deno.writeTextFile(
+      join(assetsDir, "Lightmap-0_comp_light.texture2D"),
+      "Texture2D:\n  m_LightmapFormat: 2\n  _typelessdata: deadbeef\n",
+    );
+    assertEquals(await patchProjectSettingsForRgbmLightmaps(temp, true), {
+      rgbmDetected: true,
+      patched: true,
+    });
+    assertEquals(await Deno.readTextFile(settingsPath), baseSettingsLf);
+
+    // Apply patch (LF)
+    assertEquals(await patchProjectSettingsForRgbmLightmaps(temp, false), {
+      rgbmDetected: true,
+      patched: true,
+    });
+    const expectedLf = [
+      "PlayerSettings:",
+      "  mobileMTRendering: {}",
+      "  m_BuildTargetGroupLightmapEncodingQuality:",
+      "  - m_BuildTarget: Standalone",
+      "    m_EncodingQuality: 1",
+      "  m_BuildTargetGroupLightmapSettings: []",
+      "",
+    ].join("\n");
+    assertEquals(await Deno.readTextFile(settingsPath), expectedLf);
+
+    // Second run is idempotent
+    assertEquals(await patchProjectSettingsForRgbmLightmaps(temp, false), {
+      rgbmDetected: true,
+      patched: false,
+    });
+    assertEquals(await Deno.readTextFile(settingsPath), expectedLf);
+
+    // CRLF preservation with .exr.meta RGBM lightmap
+    await Deno.remove(join(assetsDir, "Lightmap-0_comp_light.texture2D"));
+    await Deno.writeTextFile(join(assetsDir, "Lightmap-0.exr.meta"), "TextureImporter:\r\n  m_LightmapFormat: 2\r\n");
+    const baseSettingsCrlf = baseSettingsLf.replaceAll("\n", "\r\n");
+    await Deno.writeTextFile(settingsPath, baseSettingsCrlf);
+
+    assertEquals(await patchProjectSettingsForRgbmLightmaps(temp, false), {
+      rgbmDetected: true,
+      patched: true,
+    });
+    assertEquals(await Deno.readTextFile(settingsPath), expectedLf.replaceAll("\n", "\r\n"));
+  } finally {
+    await Deno.remove(temp, { recursive: true });
+  }
+});
+
+Deno.test("fixOggMetaQuality updates exact quality: 0 lines to 0.75 while preserving non-zero values and EOL", async () => {
+  const temp = await Deno.makeTempDir({ prefix: "sfm-bootstrap-ogg-" });
+  try {
+    const audioDir = join(temp, "Assets", "Audio");
+    await ensureDir(audioDir);
+
+    const zeroOggLf = join(audioDir, "Music.ogg.meta");
+    const zeroOggCrlf = join(audioDir, "Sfx.ogg.meta");
+    const customOgg = join(audioDir, "Voice.ogg.meta");
+    const nonAudioOgg = join(audioDir, "Data.ogg.meta");
+
+    const zeroLfContent = [
+      "fileFormatVersion: 2",
+      "AudioImporter:",
+      "  defaultSettings:",
+      "    compressionFormat: 1",
+      "    quality: 0",
+      "  output:",
+      "    outputSettings:",
+      "      quality: 0",
+      "",
+    ].join("\n");
+    const zeroCrlfContent = [
+      "fileFormatVersion: 2",
+      "AudioImporter:",
+      "  defaultSettings:",
+      "    quality: 0",
+      "",
+    ].join("\r\n");
+    const customContent = [
+      "fileFormatVersion: 2",
+      "AudioImporter:",
+      "  defaultSettings:",
+      "    quality: 0.5",
+      "  output:",
+      "    outputSettings:",
+      "      quality: 0.75",
+      "",
+    ].join("\n");
+    const nonAudioContent = "fileFormatVersion: 2\nDefaultImporter:\n  quality: 0\n";
+
+    await Deno.writeTextFile(zeroOggLf, zeroLfContent);
+    await Deno.writeTextFile(zeroOggCrlf, zeroCrlfContent);
+    await Deno.writeTextFile(customOgg, customContent);
+    await Deno.writeTextFile(nonAudioOgg, nonAudioContent);
+
+    // Dry run counts without writing
+    assertEquals(await fixOggMetaQuality(temp, true), 2);
+    assertEquals(await Deno.readTextFile(zeroOggLf), zeroLfContent);
+
+    // Apply fix
+    assertEquals(await fixOggMetaQuality(temp, false), 2);
+    assertEquals(await Deno.readTextFile(zeroOggLf), zeroLfContent.replaceAll("quality: 0", "quality: 0.75"));
+    assertEquals(await Deno.readTextFile(zeroOggCrlf), zeroCrlfContent.replaceAll("quality: 0", "quality: 0.75"));
+    assertEquals(await Deno.readTextFile(customOgg), customContent);
+    assertEquals(await Deno.readTextFile(nonAudioOgg), nonAudioContent);
+
+    // Second run is a no-op
+    assertEquals(await fixOggMetaQuality(temp, false), 0);
+  } finally {
+    await Deno.remove(temp, { recursive: true });
+  }
+});
+
+Deno.test("ensureSpritePackageInManifest auto-adds com.unity.2d.sprite when sprites exist", async () => {
+  const temp = await Deno.makeTempDir({ prefix: "sfm-bootstrap-sprite-" });
+  try {
+    const texDir = join(temp, "Assets", "Textures");
+    const editorDir = join(temp, "Assets", "Editor");
+    const pkgDir = join(temp, "Packages");
+    const manifestPath = join(pkgDir, "manifest.json");
+    await ensureDir(texDir);
+    await ensureDir(editorDir);
+    await ensureDir(pkgDir);
+
+    const initialManifest = {
+      dependencies: {
+        "com.unity.addressables": "1.19.4",
+        "com.unity.modules.ui": "1.0.0",
+      },
+    };
+    await Deno.writeTextFile(manifestPath, JSON.stringify(initialManifest, null, 2) + "\n");
+
+    // Non-sprite texture and Editor-only sprite -> no-op
+    await Deno.writeTextFile(join(texDir, "Albedo.png.meta"), "TextureImporter:\n  textureType: 0\n");
+    await Deno.writeTextFile(join(editorDir, "Gizmo.png.meta"), "TextureImporter:\n  textureType: 8\n");
+    assertEquals(await ensureSpritePackageInManifest(temp, false), {
+      spritesDetected: false,
+      added: false,
+    });
+    assertEquals(JSON.parse(await Deno.readTextFile(manifestPath)), initialManifest);
+
+    // Add a real Sprite asset -> dryRun reports addition without modifying manifest
+    await Deno.writeTextFile(join(texDir, "HudIcon.png.meta"), "TextureImporter:\n  textureType: 8\n");
+    assertEquals(await ensureSpritePackageInManifest(temp, true), {
+      spritesDetected: true,
+      added: true,
+    });
+    assertEquals(JSON.parse(await Deno.readTextFile(manifestPath)), initialManifest);
+
+    // Apply addition -> inserted in sorted order without clobbering existing packages
+    assertEquals(await ensureSpritePackageInManifest(temp, false), {
+      spritesDetected: true,
+      added: true,
+    });
+    const updated = JSON.parse(await Deno.readTextFile(manifestPath));
+    assertEquals(Object.keys(updated.dependencies), [
+      "com.unity.2d.sprite",
+      "com.unity.addressables",
+      "com.unity.modules.ui",
+    ]);
+    assertEquals(updated.dependencies["com.unity.2d.sprite"], "1.0.0");
+
+    // Second run is a no-op
+    assertEquals(await ensureSpritePackageInManifest(temp, false), {
+      spritesDetected: true,
+      added: false,
+    });
+
+    // Existing custom version is never overwritten
+    const pinnedManifest = {
+      dependencies: {
+        "com.unity.2d.sprite": "1.0.1",
+        "com.unity.modules.ui": "1.0.0",
+      },
+    };
+    await Deno.writeTextFile(manifestPath, JSON.stringify(pinnedManifest, null, 2) + "\n");
+    assertEquals(await ensureSpritePackageInManifest(temp, false), {
+      spritesDetected: true,
+      added: false,
+    });
+    assertEquals(JSON.parse(await Deno.readTextFile(manifestPath)), pinnedManifest);
   } finally {
     await Deno.remove(temp, { recursive: true });
   }

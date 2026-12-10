@@ -1751,6 +1751,68 @@ public sealed class ReconstructionCheckTests(SyntheticReconstructFixture fixture
         Assert.Contains("AttributeTargets.Delegate", attrSource);
     }
 
+    [Fact]
+    public async Task ConstantFalsePreprocessorAndDecompilerTriviaEvasionFailCheck()
+    {
+        var fullType = "Game.World.TalkPoint";
+        var candidatePath = Path.Combine(_temp, "Candidate.cs");
+        var factsPath = Path.Combine(_temp, "native-facts.json");
+
+        await File.WriteAllTextAsync(candidatePath, """
+            using UnityEngine;
+
+            namespace Game.World;
+
+            public class TalkPoint : MonoBehaviour
+            {
+                public Transform Talk1Point;
+                public Transform Talk2Point;
+
+                public TalkPoint()
+                {
+            #if false
+                    Cpp2ILHelpers_Disabled.NoteDecompilerIssue_Disabled("failed to decompile");
+            #endif
+            #if FALSE
+                    // DisabledLoad: fallback
+            #endif
+                }
+            }
+            """, TestContext.Current.CancellationToken);
+
+        await File.WriteAllTextAsync(factsPath, $$"""
+            {
+              "schemaVersion": 2,
+              "fullType": "{{fullType}}",
+              "methods": [
+                {
+                  "address": {{SyntheticReconstructFixture.TalkPointCtorVa}},
+                  "name": "Game.World.TalkPoint$$.ctor",
+                  "size": 32,
+                  "callees": [],
+                  "strings": [],
+                  "exclusion": null,
+                  "fieldAccesses": [],
+                  "floatConstants": []
+                }
+              ]
+            }
+            """, TestContext.Current.CancellationToken);
+
+        var result = await RunCheckAsync(candidatePath, fullType, factsPath, null, _fixture.RepoRoot);
+        Assert.NotEqual(0, result.ExitCode);
+        using var doc = JsonDocument.Parse(result.StandardOutput);
+        Assert.False(doc.RootElement.GetProperty("passed").GetBoolean());
+        var rules = doc.RootElement.GetProperty("artifacts")
+            .EnumerateArray()
+            .Select(e => e.GetProperty("rule").GetString()!)
+            .ToList();
+
+        Assert.Contains("DisabledPreprocessorBlock", rules);
+        Assert.Contains("DecompilerEvasionTrivia", rules);
+        Assert.Equal(2, rules.Count(r => r == "DisabledPreprocessorBlock"));
+    }
+
     private static Task<BufferedCommandResult> RunCheckAsync(
         string candidatePath,
         string fullType,

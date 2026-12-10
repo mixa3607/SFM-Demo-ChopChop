@@ -424,6 +424,118 @@ public sealed class UnityShaderAndYamlToolsTests : IDisposable
         Assert.Contains($"m_TableCollectionNameGuidString: {newAudioGuid}", remappedPrefab, StringComparison.Ordinal);
     }
 
+    [Fact]
+    public async Task DecodeAddressablesInfersPackSeparatelyFromDistinctBundlesPerGroup()
+    {
+        var projectDir = Path.Combine(_temp, "aa-packmode");
+        var prefabsDir = Path.Combine(projectDir, "Assets", "Prefabs");
+        Directory.CreateDirectory(prefabsDir);
+
+        foreach (var file in new[] { "A.prefab", "B.prefab", "C.prefab", "D.prefab" })
+            await File.WriteAllTextAsync(Path.Combine(prefabsDir, file), "%YAML 1.1\n", TestContext.Current.CancellationToken);
+
+        var catalogPath = Path.Combine(_temp, "catalog-packmode.json");
+        var manifestPath = Path.Combine(_temp, "manifest-packmode.json");
+        await File.WriteAllTextAsync(catalogPath, BuildMultiEntryCatalogJson(
+        [
+            ("{RuntimePath}\\StandaloneWindows64\\separate_assets_a_1111.bundle", "Assets/Prefabs/A.prefab"),
+            ("{RuntimePath}\\StandaloneWindows64\\separate_assets_b_2222.bundle", "Assets/Prefabs/B.prefab"),
+            ("{RuntimePath}\\StandaloneWindows64\\together_assets_all_3333.bundle", "Assets/Prefabs/C.prefab"),
+            ("{RuntimePath}\\StandaloneWindows64\\together_assets_all_3333.bundle", "Assets/Prefabs/D.prefab"),
+        ]), TestContext.Current.CancellationToken);
+
+        var result = await RunUnityCliAsync(
+            _temp,
+            "decode-addressables",
+            "--catalog", catalogPath,
+            "--project", projectDir,
+            "--out-manifest", manifestPath);
+        Assert.Equal(0, result.ExitCode);
+
+        using var doc = JsonDocument.Parse(await File.ReadAllTextAsync(manifestPath, TestContext.Current.CancellationToken));
+        var groups = doc.RootElement.GetProperty("groups")
+            .EnumerateArray()
+            .ToDictionary(
+                g => g.GetProperty("name").GetString()!,
+                g => (
+                    Mode: g.GetProperty("bundleMode").GetString()!,
+                    Bundles: g.GetProperty("distinctBundleCount").GetInt32()),
+                StringComparer.Ordinal);
+
+        Assert.Equal(("PackSeparately", 2), groups["separate"]);
+        Assert.Equal(("PackTogether", 1), groups["together"]);
+    }
+
+    private static string BuildMultiEntryCatalogJson((string BundleId, string AssetPath)[] items)
+    {
+        var internalIds = new List<string>();
+        var bundleEntryIndex = new Dictionary<string, (int EntryIdx, int BucketIdx)>(StringComparer.Ordinal);
+        var entries = new List<(int InternalId, int Provider, int DepKey, int PrimaryKey)>();
+        var buckets = new List<(string Key, int EntryIdx)>();
+
+        foreach (var (bundleId, _) in items)
+        {
+            if (bundleEntryIndex.ContainsKey(bundleId))
+                continue;
+
+            var idIdx = internalIds.Count;
+            internalIds.Add(bundleId);
+            var entryIdx = entries.Count;
+            var bucketIdx = buckets.Count;
+            buckets.Add(($"bundle_{bucketIdx}", entryIdx));
+            entries.Add((idIdx, 0, -1, bucketIdx));
+            bundleEntryIndex[bundleId] = (entryIdx, bucketIdx);
+        }
+
+        foreach (var (bundleId, assetPath) in items)
+        {
+            var idIdx = internalIds.Count;
+            internalIds.Add(assetPath);
+            var entryIdx = entries.Count;
+            var primaryBucketIdx = buckets.Count;
+            buckets.Add((assetPath, entryIdx));
+            entries.Add((idIdx, 1, bundleEntryIndex[bundleId].BucketIdx, primaryBucketIdx));
+        }
+
+        using var keyMs = new MemoryStream();
+        WriteI32(keyMs, buckets.Count);
+        var keyOffsets = new int[buckets.Count];
+        for (var i = 0; i < buckets.Count; i++)
+        {
+            keyOffsets[i] = (int)keyMs.Position;
+            WriteAsciiKey(keyMs, buckets[i].Key);
+        }
+
+        using var bucketMs = new MemoryStream();
+        WriteI32(bucketMs, buckets.Count);
+        for (var i = 0; i < buckets.Count; i++)
+        {
+            WriteI32(bucketMs, keyOffsets[i]);
+            WriteI32(bucketMs, 1);
+            WriteI32(bucketMs, buckets[i].EntryIdx);
+        }
+
+        using var entryMs = new MemoryStream();
+        WriteI32(entryMs, entries.Count);
+        foreach (var e in entries)
+            WriteEntry(entryMs, e.InternalId, e.Provider, e.DepKey, e.PrimaryKey);
+
+        return JsonSerializer.Serialize(new
+        {
+            m_ProviderIds = new[]
+            {
+                "UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider",
+                "UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider",
+            },
+            m_InternalIds = internalIds,
+            m_InternalIdPrefixes = Array.Empty<string>(),
+            m_KeyDataString = Convert.ToBase64String(keyMs.ToArray()),
+            m_BucketDataString = Convert.ToBase64String(bucketMs.ToArray()),
+            m_EntryDataString = Convert.ToBase64String(entryMs.ToArray()),
+            m_ExtraDataString = "",
+        });
+    }
+
     private static Task<BufferedCommandResult> RunUnityCliAsync(string workingDir, params string[] unityArgs)
     {
         var args = new List<string> { typeof(Program).Assembly.Location, "unity" };

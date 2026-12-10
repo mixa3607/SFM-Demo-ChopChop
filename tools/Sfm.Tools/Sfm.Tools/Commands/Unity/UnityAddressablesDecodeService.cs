@@ -18,9 +18,15 @@ internal sealed record UnityAddressablesEntry(
     string Address,
     List<string> Labels);
 
+internal sealed record UnityAddressablesGroup(
+    string Name,
+    string BundleMode,
+    int DistinctBundleCount);
+
 internal sealed record UnityAddressablesManifest(
     string? LocalizationSettingsPath,
-    List<UnityAddressablesEntry> Entries);
+    List<UnityAddressablesEntry> Entries,
+    List<UnityAddressablesGroup> Groups);
 
 internal sealed record UnityAddressablesDecodeResult(
     string CatalogPath,
@@ -74,6 +80,7 @@ internal sealed partial class UnityAddressablesDecodeService(ILogger<UnityAddres
 
         var entriesByAssetPath = new Dictionary<string, (string Group, string Address, SortedSet<string> Labels)>(
             StringComparer.Ordinal);
+        var bundlesByGroup = new Dictionary<string, HashSet<string>>(StringComparer.OrdinalIgnoreCase);
         var catalogToNewGuid = new Dictionary<string, string>(StringComparer.Ordinal);
         var unmatchedSamples = new List<string>();
         var seenUnmatched = new HashSet<string>(StringComparer.Ordinal);
@@ -102,6 +109,19 @@ internal sealed partial class UnityAddressablesDecodeService(ILogger<UnityAddres
             if (!baseId.StartsWith("Assets/", StringComparison.OrdinalIgnoreCase))
                 continue;
 
+            var group = AddressablesCatalogReader.ResolveGroupName(entry.DependencyKeyIndex, catalog);
+            var bundleId = AddressablesCatalogReader.ResolveBundleId(entry.DependencyKeyIndex, catalog);
+            if (!string.IsNullOrEmpty(bundleId))
+            {
+                if (!bundlesByGroup.TryGetValue(group, out var bundles))
+                {
+                    bundles = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                    bundlesByGroup[group] = bundles;
+                }
+
+                bundles.Add(bundleId.Replace('\\', '/'));
+            }
+
             if (!TryResolveAssetPath(baseId, assetIndex, out var matchedAssetPath, out var usedAudioFallback))
             {
                 if (seenUnmatched.Add(baseId) && unmatchedSamples.Count < 50)
@@ -115,7 +135,6 @@ internal sealed partial class UnityAddressablesDecodeService(ILogger<UnityAddres
             var primaryKey = entry.PrimaryKeyIndex >= 0 && entry.PrimaryKeyIndex < catalog.Buckets.Count
                 ? catalog.Buckets[entry.PrimaryKeyIndex].Key.ToString() ?? matchedAssetPath
                 : matchedAssetPath;
-            var group = AddressablesCatalogReader.ResolveGroupName(entry.DependencyKeyIndex, catalog);
 
             if (!entriesByAssetPath.TryGetValue(matchedAssetPath, out var acc))
             {
@@ -148,8 +167,20 @@ internal sealed partial class UnityAddressablesDecodeService(ILogger<UnityAddres
                 Labels: kv.Value.Labels.ToList()))
             .ToList();
 
+        var manifestGroups = manifestEntries
+            .Select(e => e.Group)
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .OrderBy(g => g, StringComparer.Ordinal)
+            .Select(groupName =>
+            {
+                var distinctBundles = bundlesByGroup.TryGetValue(groupName, out var bundles) ? bundles.Count : 0;
+                var bundleMode = distinctBundles > 1 ? "PackSeparately" : "PackTogether";
+                return new UnityAddressablesGroup(groupName, bundleMode, distinctBundles);
+            })
+            .ToList();
+
         var locSettingsPath = FindLocalizationSettingsPath(projectDir, assetsDir);
-        var manifest = new UnityAddressablesManifest(locSettingsPath, manifestEntries);
+        var manifest = new UnityAddressablesManifest(locSettingsPath, manifestEntries, manifestGroups);
 
         if (!options.DryRun)
         {

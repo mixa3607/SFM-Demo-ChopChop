@@ -15,6 +15,11 @@ import {
   patchManifestJson,
   removePluginAndMeta,
 } from "./fs_ops.ts";
+import {
+  ensureSpritePackageInManifest,
+  fixOggMetaQuality,
+  patchProjectSettingsForRgbmLightmaps,
+} from "./project_fixes.ts";
 import { type RebindReport, runSfmRebind, syncDirectory } from "./unity_runner.ts";
 
 export interface PrepareResult {
@@ -25,6 +30,9 @@ export interface PrepareResult {
   packagesMerged: number;
   pluginsRemoved: string[];
   urpProjectSettingsCreated: boolean;
+  rgbmLightmapSettingsPatched: boolean;
+  oggMetasQualityFixed: number;
+  spritePackageAdded: boolean;
   localRebinds: RebindReport[];
 }
 
@@ -174,6 +182,28 @@ export async function runPreparePhase(
     );
   }
 
+  const rgbmResult = await patchProjectSettingsForRgbmLightmaps(
+    config.targetDir,
+    config.dryRun,
+    config.exportedProjectDir,
+  );
+  if (rgbmResult.patched) {
+    logger.info(
+      "Detected RGBM lightmaps; patched ProjectSettings/ProjectSettings.asset (Standalone lightmap encoding = Normal).",
+    );
+  } else if (rgbmResult.rgbmDetected) {
+    logger.info(
+      "Detected RGBM lightmaps; ProjectSettings/ProjectSettings.asset already configures lightmap encoding.",
+    );
+  }
+
+  const oggMetasQualityFixed = await fixOggMetaQuality(
+    config.targetDir,
+    config.dryRun,
+    config.exportedProjectDir,
+  );
+  logger.info(`Updated quality: 0 -> 0.75 in ${oggMetasQualityFixed} .ogg.meta file(s)`);
+
   const primaryDest = resolve(config.targetDir, config.primaryAssemblyDest);
   let primaryScriptsCopied = 0;
   let primaryScriptsSkipped = 0;
@@ -226,6 +256,16 @@ export async function runPreparePhase(
   );
   logger.info(`Patched Packages/manifest.json (${configured} configured, ${updated} updated)`);
 
+  const spritePkgResult = await ensureSpritePackageInManifest(
+    config.targetDir,
+    config.dryRun,
+    config.exportedProjectDir,
+    config.packages,
+  );
+  if (spritePkgResult.added) {
+    logger.info("Detected Sprite assets; added com.unity.2d.sprite@1.0.0 to Packages/manifest.json");
+  }
+
   const pluginsRemoved: string[] = [];
   for (const relDll of config.removePlugins) {
     if (await removePluginAndMeta(config.targetDir, relDll, config.dryRun)) {
@@ -242,6 +282,9 @@ export async function runPreparePhase(
     packagesMerged: configured,
     pluginsRemoved,
     urpProjectSettingsCreated,
+    rgbmLightmapSettingsPatched: rgbmResult.patched,
+    oggMetasQualityFixed,
+    spritePackageAdded: spritePkgResult.added,
     localRebinds,
   };
 }

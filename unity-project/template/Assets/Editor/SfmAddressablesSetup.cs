@@ -29,10 +29,19 @@ public static class SfmAddressablesSetup
     }
 
     [Serializable]
+    private sealed class ManifestGroup
+    {
+        public string name;
+        public string bundleMode;
+        public int distinctBundleCount;
+    }
+
+    [Serializable]
     private sealed class ManifestRoot
     {
         public string localizationSettingsPath;
         public ManifestEntry[] entries;
+        public ManifestGroup[] groups;
     }
 
     [MenuItem("SFM/Apply Addressables Manifest")]
@@ -65,6 +74,7 @@ public static class SfmAddressablesSetup
         bool requireLoc = !string.IsNullOrEmpty(manifest.localizationSettingsPath);
         bool registeredLoc = TryRegisterLocalizationSettings(manifest.localizationSettingsPath);
 
+        var groupBundleModes = BuildGroupBundleModeMap(manifest.groups);
         var groups = new Dictionary<string, AddressableAssetGroup>(StringComparer.OrdinalIgnoreCase);
         int added = 0;
         int skipped = 0;
@@ -104,14 +114,35 @@ public static class SfmAddressablesSetup
             added++;
         }
 
-        foreach (var g in groups.Values)
+        int packSeparatelyGroups = 0;
+        foreach (var kv in groups)
+        {
+            var g = kv.Value;
+            if (groupBundleModes.TryGetValue(kv.Key, out var targetMode))
+            {
+                var schema = g.GetSchema<BundledAssetGroupSchema>();
+                if (schema != null)
+                {
+                    if (schema.BundleMode != targetMode)
+                    {
+                        schema.BundleMode = targetMode;
+                        EditorUtility.SetDirty(schema);
+                    }
+
+                    if (targetMode == BundledAssetGroupSchema.BundlePackingMode.PackSeparately)
+                        packSeparatelyGroups++;
+                }
+            }
+
             EditorUtility.SetDirty(g);
+        }
+
         EditorUtility.SetDirty(settings);
 
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
         var localesGroup = groups.TryGetValue("Localization-Locales", out var lg) ? lg.entries.Count : -1;
-        Debug.Log($"[SfmAddressables] Applied manifest: groups={groups.Count}, entriesAdded={added}, skipped={skipped}, labelsApplied={labelsApplied}, localesGroupEntries={localesGroup}, localizationRegistered={registeredLoc}");
+        Debug.Log($"[SfmAddressables] Applied manifest: groups={groups.Count}, packSeparatelyGroups={packSeparatelyGroups}, entriesAdded={added}, skipped={skipped}, labelsApplied={labelsApplied}, localesGroupEntries={localesGroup}, localizationRegistered={registeredLoc}");
 
         if (Application.isBatchMode)
             EditorApplication.Exit(skipped > 0 || (requireLoc && !registeredLoc) ? 1 : 0);
@@ -156,6 +187,37 @@ public static class SfmAddressablesSetup
         var localeName = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(match.Groups[2].Value.Trim().ToLowerInvariant());
         var localeCode = match.Groups[3].Value.Trim();
         return $"Localization-{kind}-Tables-{localeName} ({localeCode})";
+    }
+
+    private static Dictionary<string, BundledAssetGroupSchema.BundlePackingMode> BuildGroupBundleModeMap(
+        ManifestGroup[] manifestGroups)
+    {
+        var map = new Dictionary<string, BundledAssetGroupSchema.BundlePackingMode>(StringComparer.OrdinalIgnoreCase);
+        if (manifestGroups == null)
+            return map;
+
+        foreach (var mg in manifestGroups)
+        {
+            if (mg == null || string.IsNullOrWhiteSpace(mg.name))
+                continue;
+
+            var groupName = CanonicalizeGroupName(mg.name);
+            BundledAssetGroupSchema.BundlePackingMode mode;
+            if (string.Equals(mg.bundleMode, "PackSeparately", StringComparison.OrdinalIgnoreCase))
+                mode = BundledAssetGroupSchema.BundlePackingMode.PackSeparately;
+            else if (string.Equals(mg.bundleMode, "PackTogetherByLabel", StringComparison.OrdinalIgnoreCase))
+                mode = BundledAssetGroupSchema.BundlePackingMode.PackTogetherByLabel;
+            else if (string.Equals(mg.bundleMode, "PackTogether", StringComparison.OrdinalIgnoreCase))
+                mode = BundledAssetGroupSchema.BundlePackingMode.PackTogether;
+            else if (mg.distinctBundleCount > 1)
+                mode = BundledAssetGroupSchema.BundlePackingMode.PackSeparately;
+            else
+                mode = BundledAssetGroupSchema.BundlePackingMode.PackTogether;
+
+            map[groupName] = mode;
+        }
+
+        return map;
     }
 
     private static AddressableAssetGroup GetOrCreateGroup(
