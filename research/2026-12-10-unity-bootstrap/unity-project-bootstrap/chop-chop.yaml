@@ -1,0 +1,47 @@
+unityProjectBootstrap:
+  packages:
+    com.unity.addressables: "1.19.4"
+    com.unity.animation.rigging: "1.0.3"
+    com.unity.burst: "1.4.9"
+    com.unity.cinemachine: "2.7.8"
+    com.unity.inputsystem: "1.1.1"
+    com.unity.localization: "1.0.5"
+    com.unity.mathematics: "1.2.1"
+    com.unity.polybrush: "1.0.2"
+    com.unity.render-pipelines.universal: "10.6.0"
+    com.unity.textmeshpro: "3.0.6"
+    com.unity.timeline: "1.4.8"
+    com.unity.ugui: "1.0.0"
+
+  localAssemblies:
+    - name: UOP1.StateMachine
+      destDir: Assets/Scripts/UOP1.StateMachine
+      stubDll: Assets/Plugins/UOP1.StateMachine.dll
+      references: []
+      autoReferenced: true
+
+  externalPlugins:
+    - source: vendor/unity-plugins/install/dotween/DOTween.dll
+      dest: Assets/Plugins/DOTween.dll
+      preserveMeta: true
+
+  rebindPlugins:
+    - dll: Assets/Plugins/UnityEngine.UI.dll
+    - dll: Assets/Plugins/Cinemachine.dll
+    - dll: Assets/Plugins/Unity.Timeline.dll
+    - dll: Assets/Plugins/Unity.TextMeshPro.dll
+    - dll: Assets/Plugins/Unity.Localization.dll
+    - dll: Assets/Plugins/Unity.Animation.Rigging.dll
+    - dll: Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll
+    - dll: Assets/Plugins/Unity.InputSystem.dll
+    - dll: Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll
+    - dll: Assets/Plugins/Unity.Polybrush.dll
+
+  removePlugins:
+    - Assets/Plugins/Unity.Addressables.dll
+    - Assets/Plugins/Unity.ResourceManager.dll
+    - Assets/Plugins/Unity.Burst.dll
+    - Assets/Plugins/Unity.Mathematics.dll
+    - Assets/Plugins/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+    - Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll
+    - Assets/Plugins/clipper_library.dll

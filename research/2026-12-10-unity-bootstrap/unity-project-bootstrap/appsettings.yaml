@@ -1,0 +1,26 @@
+unityProjectBootstrap:
+  targetDir: null
+  exportedProjectDir: extracted/unity-assets/output/unity-project/ExportedProject
+  loweredRoot: extracted/lowered-cs/output
+  templateDir: unity-project/template
+  primaryAssembly: Assembly-CSharp
+  primaryAssemblyDest: Assets/Scripts/Assembly-CSharp
+  excludeFiles:
+    - Cpp2ILInjected/**
+    - "*.csproj"
+    - bin/**
+    - obj/**
+  packages: {}
+  localAssemblies: []
+  rebindPlugins: []
+  removePlugins: []
+  externalPlugins: []
+  remapShaders: true
+  dummyShaderDirs:
+    - Assets/Shader
+  remapComputes: false
+  dummyComputeDirs: []
+  unityExe: null
+  sfmToolsDll: null
+  phase: all
+  dryRun: false

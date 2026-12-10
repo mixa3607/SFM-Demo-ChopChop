@@ -71,3 +71,13 @@ flowchart LR
   - `removePlugins`: zero-ref stub DLLs deleted outright.
   - `externalPlugins`: non-UPM binary plugins replaced in-place preserving `.dll.meta` (`DOTween.dll`).
 - **Reproducible runner (`unity-project/bootstrap.sh`)**: executes Phases 1–4 against `unityProject.localDir`, leaving the NTFS orphan repo ready for its first compiling commit.
+
+## 6. Prototype Verification (`unity-project-bootstrap`)
+
+Implemented the prototype Deno tool in [`unity-project-bootstrap/`](unity-project-bootstrap/) (config section `unityProjectBootstrap`, layered via `Sfm.Tools config dump`) and the generic external plugin fetcher in [`vendor/unity-plugins/`](../../vendor/unity-plugins/README.md) (`DOTween.dll` `v1.2.420`, SHA-256 verified).
+
+End-to-end execution into `D:\PROJECTS\GITHUB\mixa3607--SFM-Demo-ChopChop`:
+- **Phase 1 (`prepare`, 41s)**: synced 3.5 GB `ExportedProject` + `unity-project/template`, overlaid 347 `Assembly-CSharp` files keeping `.cs.meta` GUIDs (skipped 2: `Assembly-CSharp.csproj`, `Cpp2ILInjected/Cpp2ILHelpers.cs`), installed `UOP1.StateMachine` + `.asmdef`, rebound **167/167** `UOP1.StateMachine.dll` refs (`0 unresolved`, 91 files modified), replaced `DOTween.dll` preserving `.dll.meta`, patched `Packages/manifest.json` (12 UPM packages), removed 7 zero-ref stub DLLs.
+- **Phase 2 (`resolve-packages`, 23s)**: Unity `2020.3.17f1` batchmode populated `Library/PackageCache/` with 53 packages (0 UPM resolution errors after pinning `com.unity.inputsystem: "1.1.1"` — added explicit UPM resolution-error check on `batch-compile.log`).
+- **Phase 3 (`rebind`, 37s)**: after fixing `UnityRebindService.cs` to fallback-index `#if`-guarded package scripts (such as `InputSystemUIInputModule.cs` under `#if UNITY_INPUT_SYSTEM_ENABLE_UI`), rebound **4,241/4,241** script refs across all 10 UPM stub DLLs (`0 unresolved`, 468 files modified) plus **79** dummy shaders to real URP/TMP package shaders, and removed all 10 stub DLLs.
+- **Phase 4 (`verify-compile`, 5m 19s)**: Unity `2020.3.17f1` full batchmode import and C# compilation exited **`0`** with **`0` C# errors** (`444` CS0649/etc. warnings). Built `Assembly-CSharp.dll` (377 KB), `UOP1.StateMachine.dll` (11.7 KB), and `Assembly-CSharp-Editor.dll` (20.4 KB).

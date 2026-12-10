@@ -1,0 +1,8 @@
+plugins:
+  - name: dotween
+    version: "1.2.420"
+    source: https://github.com/Demigiant/dotween/tree/v1.2.420
+    files:
+      - url: https://raw.githubusercontent.com/Demigiant/dotween/f3cac0c636e07e4b9f8564dbdf442eea1583dd38/_DOTween.Assembly/bin/DOTween.dll
+        sha256: 4472f61351a871033a0f9935de360f34e5a33e5db5fce8a9262601b4ed59d78d
+        dest: DOTween.dll
