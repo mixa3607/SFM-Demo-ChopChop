@@ -4,6 +4,17 @@ Source-First Modding (`SFM`) is a Windows + WSL2 workshop for recovering compili
 
 This repository is currently configured for the target declared in [`game.yaml`](game.yaml); live pipeline progress is tracked in [`STATUS.md`](STATUS.md).
 
+## Clean-room demo & audit results
+
+This repository demonstrates the full SFM pipeline end-to-end against the compiled IL2CPP Windows build of *Chop Chop* under a strict **clean-room boundary**: upstream `UnityTechnologies/open-project-1` was never inspected while decompiling, reconstructing, rebuilding the Unity project, or authoring mods. Only after locking the finished repository was a full post-mortem diff audit run against upstream source.
+
+- **Deliverables:** a standalone compiling Unity Editor project ([`unity-project/`](unity-project/README.md)) that builds a playable `StandaloneWindows64` player, plus two live-verified BepInEx IL2CPP mods in [`profiles/demo/profile.yaml`](profiles/demo/profile.yaml) — code-only [`Sfm.Mods.ChefFu`](mods/mixa3607--SfmMods/src/Mods.ChefFu/README.md) and AssetBundle-backed [`Sfm.Mods.ChefsWardrobe`](mods/mixa3607--SfmMods/src/Mods.ChefsWardrobe/README.md).
+- **Verified fidelity ([full audit report](research/2026-12-11-upstream-audit/README.md)):**
+  - **0 blockers (`P4`)** and **0 regressions affecting IL2CPP runtime modding**.
+  - **C# & shaders:** `363/363` runtime types recovered (`0` logic defects across all `110` gameplay/`UOP1.StateMachine` files; `100%` of raw Cpp2IL errors healed by LLM reconstruction), and `16/16` custom URP shaders + `514/514` matched materials at `D0` math parity.
+  - **Data & content:** `100%` runtime parity across all `15/15` shipped scenes (`0` broken scripts), `106/106` prefabs, `481/481` ScriptableObjects, `10/10` Timelines, `878/878` Addressables entries, `495/495` localization strings, and `24/24` `AnimationEvent`s.
+  - **Honest gaps (Editor authoring / rebuilt-player fidelity only):** missing RGBM lightmap encoding flag in `ProjectSettings` (root cause of reduced baked-shadow contrast), two LLM-dropped null/validity guards (`InventorySO.IngredientsAvailability`, `SceneLoader.UnloadPreviousScene`), one lost `AvatarMask` (`PigChefAttackMask`), plus unavoidable build-time stripping of Editor scripts, ShaderGraph node graphs, FBX sources, and Prefab Variants.
+
 ## High-level flow
 
 ```mermaid
