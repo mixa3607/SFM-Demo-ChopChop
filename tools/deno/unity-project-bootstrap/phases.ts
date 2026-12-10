@@ -166,6 +166,7 @@ export async function runPreparePhase(
       config.dryRun,
       logger,
       signal,
+      sub === "Assets" ? config.excludeAssets : [],
     );
   }
 

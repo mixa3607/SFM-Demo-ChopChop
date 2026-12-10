@@ -46,12 +46,18 @@ export async function syncDirectory(
   dryRun: boolean,
   logger: Logger,
   signal?: AbortSignal,
+  excludes: readonly string[] = [],
 ): Promise<void> {
   logger.info(`Syncing ${src} -> ${dest}`);
   if (dryRun) return;
   await ensureDir(dest);
   // Use -rlt (avoid ext4 -> NTFS drvfs chmod/chown overhead) for fast incremental sync.
-  await runChecked("rsync", ["-rlt", "--exclude=.git", `${src}/`, `${dest}/`], { signal });
+  const args = ["-rlt", "--exclude=.git"];
+  for (const pattern of excludes) {
+    args.push(`--exclude=${pattern}`);
+  }
+  args.push(`${src}/`, `${dest}/`);
+  await runChecked("rsync", args, { signal });
 }
 
 export async function detectUnityExe(config: UnityBootstrapConfig): Promise<string> {

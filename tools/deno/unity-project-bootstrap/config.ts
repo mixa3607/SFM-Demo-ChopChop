@@ -46,6 +46,7 @@ const sectionSchema = z.strictObject({
   primaryAssembly: z.string().trim().min(1).default("Assembly-CSharp"),
   primaryAssemblyDest: relativePath.default("Assets/Scripts/Assembly-CSharp"),
   excludeFiles: z.array(z.string().trim().min(1)).default([]),
+  excludeAssets: z.array(z.string().trim().min(1)).default([]),
   packages: z.record(z.string().trim().min(1), z.string().trim().min(1)).default({}),
   localAssemblies: z.array(localAssemblySchema).default([]),
   externalPlugins: z.array(externalPluginSchema).default([]),
@@ -99,6 +100,7 @@ export interface UnityBootstrapConfig {
   primaryAssembly: string;
   primaryAssemblyDest: string;
   excludeFiles: string[];
+  excludeAssets: string[];
   packages: Record<string, string>;
   localAssemblies: LocalAssemblySpec[];
   externalPlugins: ExternalPluginSpec[];
@@ -154,6 +156,7 @@ export async function loadConfig(
     primaryAssembly: section.primaryAssembly,
     primaryAssemblyDest: section.primaryAssemblyDest,
     excludeFiles: section.excludeFiles,
+    excludeAssets: section.excludeAssets,
     packages: section.packages,
     localAssemblies: section.localAssemblies,
     externalPlugins: section.externalPlugins.map((ext) => ({

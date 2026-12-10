@@ -8,6 +8,9 @@ unityProjectBootstrap:
     - "*.csproj"
     - bin/**
     - obj/**
+  excludeAssets:
+    - StreamingAssets/aa
+    - StreamingAssets/aa.meta
   packages: {}
   localAssemblies: []
   externalPlugins: []
