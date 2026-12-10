@@ -106,16 +106,17 @@ internal sealed class CSharp9LowerService(ILogger<CSharp9LowerService> logger)
                 var name = Path.GetFileName(dll);
                 if (dummySkip.Contains(name) || name.StartsWith("System.", StringComparison.OrdinalIgnoreCase))
                     continue;
+                var module = ModuleDefinition.FromFile(dll);
+                var patched = CandidateCompiler.RestoreMissingDefaultMembers(module);
                 if (string.Equals(name, "UnityEngine.CoreModule.dll", StringComparison.OrdinalIgnoreCase))
+                    patched |= CandidateCompiler.RestoreStrippedAttributePropertyGetters(module);
+
+                if (patched)
                 {
-                    var module = ModuleDefinition.FromFile(dll);
-                    if (CandidateCompiler.RestoreStrippedAttributePropertyGetters(module))
-                    {
-                        using var ms = new MemoryStream();
-                        module.Write(ms);
-                        refs.Add(MetadataReference.CreateFromImage(ms.ToArray()));
-                        continue;
-                    }
+                    using var ms = new MemoryStream();
+                    module.Write(ms);
+                    refs.Add(MetadataReference.CreateFromImage(ms.ToArray()));
+                    continue;
                 }
 
                 refs.Add(MetadataReference.CreateFromFile(dll));
