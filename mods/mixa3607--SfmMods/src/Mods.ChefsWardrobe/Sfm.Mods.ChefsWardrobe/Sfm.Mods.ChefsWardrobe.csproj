@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsBepinExTarget>true</IsBepinExTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <BepinExCoreReference
+      Include="BepInEx.Core;BepInEx.Unity.Common;BepInEx.Unity.IL2CPP;Il2CppInterop.Runtime;Il2CppInterop.Common;0Harmony" />
+    <BepinExInteropReference
+      Include="Assembly-CSharp;Il2Cppmscorlib;Unity.Localization;Unity.TextMeshPro;UnityEngine;UnityEngine.AssetBundleModule;UnityEngine.AudioModule;UnityEngine.CoreModule;UnityEngine.ParticleSystemModule;UnityEngine.PhysicsModule;UnityEngine.UI" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Sfm.Mods.Shared/Sfm.Mods.Shared.csproj">
+      <Private>false</Private>
+    </ProjectReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="assets\**\*" CopyToPublishDirectory="PreserveNewest" Condition="Exists('assets')" />
+  </ItemGroup>
+
+</Project>

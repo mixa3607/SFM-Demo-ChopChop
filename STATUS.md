@@ -37,5 +37,5 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Stage 3 — Ongoing Work
 
-- [x] **Unity project** (`unity-project/sources`, pinned at `f7606c5` on branch `unity-project`) — Addressables, Localization, Timeline, all 16 custom URP shaders, StandaloneWindows64 player build + live verification, and domain-organized scripts/art completed
-- [ ] **Runtime mods & profiles** (`mods/`, `profiles/`) — active development (independent of Unity handoff)
+- [x] **Unity project** (`unity-project/sources`, pinned at `38448db` on branch `unity-project`) — Addressables, Localization, Timeline, all 16 custom URP shaders, StandaloneWindows64 player build + live verification, domain-organized scripts/art, and `ChefsWardrobe` AssetBundle pipeline completed
+- [x] **Runtime mods & profiles** (`mods/`, `profiles/`) — `Sfm.Mods.Shared`, `Sfm.Mods.ChefFu` (parkour, combat overdrive, toggleable `UOP1.StateMachine` HUD), `Sfm.Mods.ChefsWardrobe` (reproducible Unity `2020.3.17f1` AssetBundle + resurrected `CustomizationTab` + Beach pickups + save-file guard), `Sfm.Mods.ConfigReloader` IL2CPP IMGUI fix, and `profiles/demo` verified live in `ChopChop.exe`

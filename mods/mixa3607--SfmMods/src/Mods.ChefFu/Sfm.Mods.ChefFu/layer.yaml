@@ -1,0 +1,5 @@
+name: sfm-mods-cheffu
+root: /mods/mixa3607--SfmMods/src/Mods.ChefFu/Sfm.Mods.ChefFu/bin/publish
+operations:
+  - mode: copy
+    path: /

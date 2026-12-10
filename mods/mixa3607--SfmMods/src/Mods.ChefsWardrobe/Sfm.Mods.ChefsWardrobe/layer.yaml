@@ -1,0 +1,5 @@
+name: sfm-mods-chefswardrobe
+root: /mods/mixa3607--SfmMods/src/Mods.ChefsWardrobe/Sfm.Mods.ChefsWardrobe/bin/publish
+operations:
+  - mode: copy
+    path: /
