@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_Footsteps_Soil_A
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 1
+    audioClips:
+    - {fileID: 8300000, guid: 8e6860b15e06f754a8001ef247e6d88e, type: 3}
+    - {fileID: 8300000, guid: 334b93f4028a4bd4687ae5dba5550ab3, type: 3}
+    - {fileID: 8300000, guid: a5622163a1cf018468da5d32f014222d, type: 3}
+    - {fileID: 8300000, guid: f5eaa1cd413b2554fb3b905bea7242e1, type: 3}
+    - {fileID: 8300000, guid: 47c246d9c545ba0449d77d879951147a, type: 3}
+    - {fileID: 8300000, guid: dd425067c92938b4ea100006ce200cc4, type: 3}
+    - {fileID: 8300000, guid: dce70a6067b7912478bc85522a3ed350, type: 3}
+    - {fileID: 8300000, guid: 0dcfc0f90b31a004289e61d6cffd1705, type: 3}
+    - {fileID: 8300000, guid: 8e0e5e89a19c7da4e99fcd5e19b6e645, type: 3}
+    - {fileID: 8300000, guid: bc1b92c7ffed3a04f82b36e035f041a2, type: 3}
+    - {fileID: 8300000, guid: ff4d3f1b43aafaf49ade4e982710473b, type: 3}
+    - {fileID: 8300000, guid: 8e35f89b82fe24b48b96724e9ce036a1, type: 3}
+    - {fileID: 8300000, guid: 5e12f891ce980164a9d9ddf0582e9970, type: 3}
+    - {fileID: 8300000, guid: 7b82e673a200d174b85e873012873426, type: 3}
+    - {fileID: 8300000, guid: 346cfa0b702fcb8458bd72519f864b3c, type: 3}
+    - {fileID: 8300000, guid: 194767d465175594da9e4e78a41dacac, type: 3}
+    - {fileID: 8300000, guid: ecdc891c164307b47acc1aff9cb3351b, type: 3}
+    - {fileID: 8300000, guid: 3c149261b5bc1d84a90123552c1ba526, type: 3}
+    - {fileID: 8300000, guid: e4bcc15e899f4014e9e9f89d8d32e74c, type: 3}
+    - {fileID: 8300000, guid: 84db17dc84b4df943b37637275c847e0, type: 3}
+    - {fileID: 8300000, guid: 628efc5e2efcdbb4da06c1e9f2ce161c, type: 3}
+    - {fileID: 8300000, guid: 310c6d0c4cec0a24ba9ad1adb1f75d86, type: 3}
+    - {fileID: 8300000, guid: 9f9d94383465a6244a3cdf74a252fdb8, type: 3}
+    - {fileID: 8300000, guid: 5f6bc2568fbb69d4db663a0a322005a3, type: 3}
+    - {fileID: 8300000, guid: d28bb72247c01414a92ae23e4ca12def, type: 3}
+    - {fileID: 8300000, guid: 89d089e144becad4d88729b7d6d6bd9b, type: 3}
+    - {fileID: 8300000, guid: ad0c5c27a75922144bc8b875676162fa, type: 3}

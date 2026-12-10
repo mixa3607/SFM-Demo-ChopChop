@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_TownsfolkTalkM
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 1
+    audioClips:
+    - {fileID: 8300000, guid: 2caf3b942b2907749a7bbe2a944117c8, type: 3}
+    - {fileID: 8300000, guid: a1427d7b5b65b744894430556668b2c8, type: 3}
+    - {fileID: 8300000, guid: 64682a4ceb32ed646a09003044e51756, type: 3}
+    - {fileID: 8300000, guid: 3369652180c13ab4195e5defefff4fe5, type: 3}
+    - {fileID: 8300000, guid: f308336a85efd224da1f812ca2b4b999, type: 3}
+    - {fileID: 8300000, guid: b02d2006aea424d459691038bc716734, type: 3}
+    - {fileID: 8300000, guid: fb7052742f1a8d74e844c34b96638780, type: 3}
+    - {fileID: 8300000, guid: 08191593010960a4db8baa926780827a, type: 3}
+    - {fileID: 8300000, guid: 09333071471f1fb4db81826b6d83a18a, type: 3}

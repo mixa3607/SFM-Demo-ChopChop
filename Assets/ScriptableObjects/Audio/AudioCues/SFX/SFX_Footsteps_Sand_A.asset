@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_Footsteps_Sand_A
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 1
+    audioClips:
+    - {fileID: 8300000, guid: ee1ad71126798bc4c8193084f480bbf1, type: 3}
+    - {fileID: 8300000, guid: b503cd2ccfee2e642914b466ea9da97a, type: 3}
+    - {fileID: 8300000, guid: 0e1a84dc78be59d4eacec514f38c8217, type: 3}
+    - {fileID: 8300000, guid: fe3b73ed0d5a21e438bc3eff4cacdaa3, type: 3}
+    - {fileID: 8300000, guid: e9980adc2e55e624db1858a2404d5cf4, type: 3}
+    - {fileID: 8300000, guid: ecda634e12f77794c814b9edabc0ec63, type: 3}
+    - {fileID: 8300000, guid: c000868cf535cf14d9d68d61b6eab6fd, type: 3}
+    - {fileID: 8300000, guid: 699fafef64f23734e90530548e7193af, type: 3}
+    - {fileID: 8300000, guid: fb45b1b1aff2a8b42b982505e2594d58, type: 3}
+    - {fileID: 8300000, guid: f85f034ed3e38384e80b8bee2dc37ee6, type: 3}
+    - {fileID: 8300000, guid: fd974a7a56e3c0f4e8221b17b7f688cf, type: 3}
+    - {fileID: 8300000, guid: 52628e3eb5e441e45aa85d4b9f471db6, type: 3}
+    - {fileID: 8300000, guid: 107f89d37b54a9a49add271e168269eb, type: 3}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_Talk
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 0
+    audioClips:
+    - {fileID: 8300000, guid: f74e602fd99cf1b42bfd625ee0bd0c00, type: 3}
+    - {fileID: 8300000, guid: 28e8e3e046247de41a5e810e7b67cfba, type: 3}
+    - {fileID: 8300000, guid: ba33099ed0d314a4bb61df4a229e8d8e, type: 3}
+    - {fileID: 8300000, guid: de5032766a83a1344b2c3e7478919dfb, type: 3}
+    - {fileID: 8300000, guid: 63d490b33aa9e2145a6375402475219f, type: 3}
+    - {fileID: 8300000, guid: b36a8196d2d951347b1ffca809744d14, type: 3}
+    - {fileID: 8300000, guid: 6e149c576900c95469b806964b1a7ddf, type: 3}
+    - {fileID: 8300000, guid: fea58d7ae5ae543498243c53aa533680, type: 3}
+    - {fileID: 8300000, guid: 86c890afe72c79645b5182e24f8b3870, type: 3}
+    - {fileID: 8300000, guid: 74de6ed16bdba6547ae88d18a030d1b4, type: 3}
+    - {fileID: 8300000, guid: 21cb220888c3c3445a4405ada46aa87f, type: 3}
+    - {fileID: 8300000, guid: 33de43e1e55e3a64aadd2e081566ef88, type: 3}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac8f866c1c81efdd0231b74489b6ff24, type: 3}
+  m_Name: JumpAscending
+  m_EditorClassIdentifier:
+  _actions:
+  - {fileID: 11400000, guid: 638c6d80fb5bd474190f76f3b4876393, type: 2}
+  - {fileID: 11400000, guid: ae7fb1f4bb1ea8a46800ef446a29592c, type: 2}
+  - {fileID: 11400000, guid: c3dd60111f82380469ef9ac76d2735ea, type: 2}
+  - {fileID: 11400000, guid: 2bf4c5a0845a3f04ca0c93a2299dfaca, type: 2}
+  - {fileID: 11400000, guid: 611d2502747621a4186cf6f3d8e36b2c, type: 2}
+  - {fileID: 11400000, guid: 0cbfd636b78726f4e9a02b01c86a9f36, type: 2}
+  - {fileID: 11400000, guid: a824b5447e4de3c48919271b46991663, type: 2}
+  - {fileID: 11400000, guid: 02dd2d5bc36752d448ea448dc367a68f, type: 2}
+  - {fileID: 11400000, guid: e63279a0d42f49c4db828391d1ec1399, type: 2}

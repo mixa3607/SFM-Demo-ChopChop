@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RockCritter_0
+  m_Controller: {fileID: 9100000, guid: e27fb4f4dc95b6546b5dfeed91f6766c, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: e0cf4d4ee0b540e45b5a9692e7b125b4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 931c18f93f8f0fa49b6bac96871929ce, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: ff50241a8e6120348bcf0c71f99969ab, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 43ec7ab73f273e44e8a9b2f5c516ab79, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 371f2c8ce74d79f4c8a00a399f3b1d34, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 96692325b4f044c498a5e07b51b89ec4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0e093e8b68bea784a81e5d5a35dc38bd, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f65a7e0ae69de4c49bc751b6dbc27c09, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b84fb8bb2c572ac4181e52c74a50d705, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f65a7e0ae69de4c49bc751b6dbc27c09, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1e148f61172e35040898ee2e05594a7d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 43ec7ab73f273e44e8a9b2f5c516ab79, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8fb007778c28d16498fd67d9cb351c9b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5bad193d0a21a634aa7269861069900a, type: 2}

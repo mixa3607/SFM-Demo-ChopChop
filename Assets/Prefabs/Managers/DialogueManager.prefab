@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: DialogueManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6583a8c65acc7c1ea0da6a34a63afcc0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _actorsList:
+  - {fileID: 11400000, guid: 8ba52304c650e1a478696fd996568154, type: 2}
+  - {fileID: 11400000, guid: 2133d27021173da43b82f2639ef591ff, type: 2}
+  - {fileID: 11400000, guid: 61d7d2583dd164b4b80b68a6e40d82c6, type: 2}
+  - {fileID: 11400000, guid: c68a0cc91f5e53e4ba7c707bd4b167f9, type: 2}
+  - {fileID: 11400000, guid: 5e8b20b188573394d9e6b138f652ef75, type: 2}
+  - {fileID: 11400000, guid: 1dfb0ca97db8f2d4685d772dc8ff4005, type: 2}
+  - {fileID: 11400000, guid: bb611942b2aebac44959a7c307306538, type: 2}
+  _inputReader: {fileID: 11400000, guid: 54eb706afd9295b4f95c9a06df1b90e6, type: 2}
+  _gameState: {fileID: 11400000, guid: 592c6d19bc2380a4683b5f2b8ce37879, type: 2}
+  _startDialogue: {fileID: 11400000, guid: 466487258a837e242b2f1a94071864fd, type: 2}
+  _makeDialogueChoiceEvent: {fileID: 11400000, guid: 13ad5256beece804db35d48a1c280b48, type: 2}
+  _openUIDialogueEvent: {fileID: 11400000, guid: 5caa797d216ac644dacde33e97f73fb1, type: 2}
+  _showChoicesUIEvent: {fileID: 11400000, guid: d4e385245d469e74a9077f17c72f4614, type: 2}
+  _endDialogueWithTypeEvent: {fileID: 11400000, guid: 53a85b03871d7974a8e5e3aa45ab3b1a, type: 2}
+  _continueWithStep: {fileID: 11400000, guid: 971225c02d69e4d4fad6cbc7e7a5b2e0, type: 2}
+  _playIncompleteDialogue: {fileID: 11400000, guid: a6eb72541dd35594cb3a64e4a29cc90f, type: 2}
+  _makeWinningChoice: {fileID: 11400000, guid: 640afd6f80de64a47823342509c71f1a, type: 2}
+  _makeLosingChoice: {fileID: 11400000, guid: ee824d039ccfb37428754a839747dab0, type: 2}

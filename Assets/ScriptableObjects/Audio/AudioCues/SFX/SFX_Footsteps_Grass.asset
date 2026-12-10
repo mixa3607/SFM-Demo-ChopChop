@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_Footsteps_Grass
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 1
+    audioClips:
+    - {fileID: 8300000, guid: 5a88b131e1617114fbb1a3289ff2b7ac, type: 3}
+    - {fileID: 8300000, guid: fced333b8ba4056419b46af5c95e32ef, type: 3}
+    - {fileID: 8300000, guid: 7bc0952f1e6606644a787025386aaa56, type: 3}
+    - {fileID: 8300000, guid: 884be460f735ae841b313e43178a2f2b, type: 3}
+    - {fileID: 8300000, guid: 1ba909a390e04114ca3cfabdc55e2a8a, type: 3}
+    - {fileID: 8300000, guid: ed39ef1f5f0f23444934dbd6798aa4d2, type: 3}
+    - {fileID: 8300000, guid: 4406d706586e85d40befc9480b882673, type: 3}
+    - {fileID: 8300000, guid: 9e436af7933f5b041a2e04e0561d53d1, type: 3}
+    - {fileID: 8300000, guid: 4d76a3f57493fc741a5fc1a8d7b01306, type: 3}
+    - {fileID: 8300000, guid: ad95313da160cde46a6ca67d728efac9, type: 3}
+    - {fileID: 8300000, guid: 126a3e41f64ab7b4592c6bf30687454d, type: 3}
+    - {fileID: 8300000, guid: f930a9ead396d3747872afe9624bd613, type: 3}
+    - {fileID: 8300000, guid: 57d71b81f2b170549b85ae5c0fd49c2e, type: 3}

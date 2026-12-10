@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30b0ee130e4deebca91cc1f0a974c672, type: 3}
+  m_Name: Lemonade
+  m_EditorClassIdentifier:
+  _guid: a53f72345d9984eab91fd05097415575
+  _name:
+    m_TableReference:
+      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+    m_TableEntryReference:
+      m_KeyId: 38508915711795200
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _previewImage: {fileID: 0}
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+    m_TableEntryReference:
+      m_KeyId: 38492819038396416
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _healthResorationValue: 0
+  _itemType: {fileID: 11400000, guid: e2ed2480a1be57743b435c7768a3ff84, type: 2}
+  _prefab: {fileID: 1709254077376921, guid: e3545c9d1acf67e4192f92cb173b604f, type: 2}

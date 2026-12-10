@@ -71,3 +71,6 @@ ProjectSettings/**/*.asset !filter !diff !merge text eol=lf
 Assets/MonoBehaviour/**/*.asset !filter !diff !merge text eol=lf
 Assets/Game/Data/**/*.asset !filter !diff !merge text eol=lf
 Assets/Resources/**/*.asset !filter !diff !merge text eol=lf
+Assets/ScriptableObjects/**/*.asset !filter !diff !merge text eol=lf
+Assets/LocalizationFiles/**/*.asset !filter !diff !merge text eol=lf
+Assets/Settings/**/*.asset !filter !diff !merge text eol=lf

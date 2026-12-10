@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c13eb1fd756b8a4870f1afdb633f6fed, type: 3}
+  m_Name: QuestManager
+  m_EditorClassIdentifier:
+  _questlines:
+  - {fileID: 11400000, guid: 0ae376616ee2da8479e653f6163ba1f3, type: 2}
+  - {fileID: 11400000, guid: 6df8b660043fda64e8588a46ef05f477, type: 2}
+  - {fileID: 11400000, guid: f6c27e0d94dccc7419bfbb9ac20fe15c, type: 2}
+  - {fileID: 11400000, guid: f853b53cf8c804b4cb86d05c0e89ac4a, type: 2}
+  - {fileID: 11400000, guid: 54deaad4a092a16479d7bbe7aaf66847, type: 2}
+  - {fileID: 11400000, guid: 352ced0541dc781438908e4a0ac12507, type: 2}
+  _inventory: {fileID: 11400000, guid: 4cd3202a40880b94dac3b5eb02a7acba, type: 2}
+  _winningItem: {fileID: 11400000, guid: 4d0885efb9381c341902f4287b9694e8, type: 2}
+  _losingItem: {fileID: 11400000, guid: 21ea3344eaf0354498580d5828730cd5, type: 2}
+  _continueWithStepEvent: {fileID: 11400000, guid: 971225c02d69e4d4fad6cbc7e7a5b2e0, type: 2}
+  _endDialogueEvent: {fileID: 11400000, guid: 53a85b03871d7974a8e5e3aa45ab3b1a, type: 2}
+  _makeWinningChoiceEvent: {fileID: 11400000, guid: 640afd6f80de64a47823342509c71f1a, type: 2}
+  _makeLosingChoiceEvent: {fileID: 11400000, guid: ee824d039ccfb37428754a839747dab0, type: 2}
+  _playCompletionDialogueEvent: {fileID: 11400000, guid: c3f3a9711916ffe4795e8fa33dc6eb9c, type: 2}
+  _playIncompleteDialogueEvent: {fileID: 11400000, guid: a6eb72541dd35594cb3a64e4a29cc90f, type: 2}
+  _startWinningCutscene: {fileID: 11400000, guid: 02a188cdc145ca6408d18982bc744ce6, type: 2}
+  _startLosingCutscene: {fileID: 11400000, guid: e385da05f8aeef54381c0a4c932ac27f, type: 2}
+  _giveItemEvent: {fileID: 11400000, guid: d236d8e706cb2ca4ea1634cd26fc5d27, type: 2}
+  _rewardItemEvent: {fileID: 11400000, guid: 4d67bdc1708fcaa439b72675e51fbf96, type: 2}
+  saveSystem: {fileID: 11400000, guid: 3bb2d7da192ecbb4189c089dcccc1076, type: 2}

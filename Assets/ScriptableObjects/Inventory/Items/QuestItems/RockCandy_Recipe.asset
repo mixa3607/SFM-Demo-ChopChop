@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33323182b11cd3107c1ec194e6a8d204, type: 3}
+  m_Name: RockCandy_Recipe
+  m_EditorClassIdentifier:
+  _guid: edcc6c62dfac27e4585e6c798791a382
+  _name:
+    m_TableReference:
+      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+    m_TableEntryReference:
+      m_KeyId: 75408678873587712
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _previewImage: {fileID: 21300000, guid: c52b2ff6899f2da46ab81792a045dccf, type: 2}
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+    m_TableEntryReference:
+      m_KeyId: 75392589250813952
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _healthResorationValue: 0
+  _itemType: {fileID: 11400000, guid: cc5d8019ec468fa49888f9b490781478, type: 2}
+  _prefab: {fileID: 0}
+  _ingredientsList:
+  - _item: {fileID: 11400000, guid: 1b4e466cd0c832f41974fdcc8b44f7c1, type: 2}
+    Amount: 1
+  - _item: {fileID: 11400000, guid: 1473edac3913d634bb6ef332d23b6890, type: 2}
+    Amount: 1
+  _resultingDish: {fileID: 11400000, guid: f26c80a3e8e6f7242b41c428eb9ff072, type: 2}

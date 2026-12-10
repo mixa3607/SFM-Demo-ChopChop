@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fe0bb4025477648bf74cf143fab9324, type: 3}
+  m_Name: PlantCritter_TransitionTable
+  m_EditorClassIdentifier:
+  _transitions:
+  - FromState: {fileID: 11400000, guid: 84eac1bf02d638643b51db7655b8f1f4, type: 2}
+    ToState: {fileID: 11400000, guid: 86c4ebd73c71963459138b6d9df6644e, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 81dcb5fcbafedbf4fb9b4a6a37c4130c, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 86c4ebd73c71963459138b6d9df6644e, type: 2}
+    ToState: {fileID: 11400000, guid: 4bbf91ce3a8ab6549983ed96710e522d, type: 2}
+    Conditions:
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: 89bb5ad2cb693e4418575192a0284fdb, type: 2}
+      Operator: 0
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 66a7519c021c2c64b8531c9747d88168, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 4bbf91ce3a8ab6549983ed96710e522d, type: 2}
+    ToState: {fileID: 11400000, guid: 86c4ebd73c71963459138b6d9df6644e, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 89bb5ad2cb693e4418575192a0284fdb, type: 2}
+      Operator: 1
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: 66a7519c021c2c64b8531c9747d88168, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 4bbf91ce3a8ab6549983ed96710e522d, type: 2}
+    ToState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    Conditions:
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: 89bb5ad2cb693e4418575192a0284fdb, type: 2}
+      Operator: 0
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: e12f5fc80d502bc409d64561ee2f060c, type: 2}
+      Operator: 0
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: 83ed72ccbb62b0e4baa045c8094e806c, type: 2}
+      Operator: 0
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: ad8e3cfae21642846bc454e702a0f032, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    ToState: {fileID: 11400000, guid: 86175379c96d90b46b6885aedf496abc, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 52cc76d4c440efa4484bee19b2749670, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    ToState: {fileID: 11400000, guid: 4bbf91ce3a8ab6549983ed96710e522d, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 89bb5ad2cb693e4418575192a0284fdb, type: 2}
+      Operator: 1
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: e12f5fc80d502bc409d64561ee2f060c, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 86175379c96d90b46b6885aedf496abc, type: 2}
+    ToState: {fileID: 11400000, guid: 3f04ad1a1a9cc0d4faa3c69a94949827, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 7963a7a7780a7c141814936d70e0229a, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 3f04ad1a1a9cc0d4faa3c69a94949827, type: 2}
+    ToState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: f6167457c9c972446a19cecd8a86ad82, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    ToState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 00f86f1e3f9888343a4f47a3772cc997, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    ToState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 2fa11a0a4aebd6d4ca699085794b449a, type: 2}
+      Operator: 0
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: e12f5fc80d502bc409d64561ee2f060c, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    ToState: {fileID: 11400000, guid: 4616154cf6b68e04ea3b84a688883cbb, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 010c98affae27c14eabcd3583bf885df, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 4616154cf6b68e04ea3b84a688883cbb, type: 2}
+    ToState: {fileID: 11400000, guid: 78caaa162ea030844abe51f9095c97a0, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 5f32f3bbcc6ae1249a4e1b88ae3f24d7, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 4bbf91ce3a8ab6549983ed96710e522d, type: 2}
+    ToState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 00f86f1e3f9888343a4f47a3772cc997, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 3f04ad1a1a9cc0d4faa3c69a94949827, type: 2}
+    ToState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 00f86f1e3f9888343a4f47a3772cc997, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 86175379c96d90b46b6885aedf496abc, type: 2}
+    ToState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 00f86f1e3f9888343a4f47a3772cc997, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 168d497ace651b04eaec700687fdd700, type: 2}
+    ToState: {fileID: 11400000, guid: 4616154cf6b68e04ea3b84a688883cbb, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 010c98affae27c14eabcd3583bf885df, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 86175379c96d90b46b6885aedf496abc, type: 2}
+    ToState: {fileID: 11400000, guid: 4616154cf6b68e04ea3b84a688883cbb, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 010c98affae27c14eabcd3583bf885df, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 540bad7dc899cac45a99a2df1c1c1785, type: 2}
+    ToState: {fileID: 11400000, guid: 4bbf91ce3a8ab6549983ed96710e522d, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 2fa11a0a4aebd6d4ca699085794b449a, type: 2}
+      Operator: 0
+    - ExpectedResult: 1
+      Condition: {fileID: 11400000, guid: e12f5fc80d502bc409d64561ee2f060c, type: 2}
+      Operator: 0
+  - FromState: {fileID: 11400000, guid: 3f04ad1a1a9cc0d4faa3c69a94949827, type: 2}
+    ToState: {fileID: 11400000, guid: 4616154cf6b68e04ea3b84a688883cbb, type: 2}
+    Conditions:
+    - ExpectedResult: 0
+      Condition: {fileID: 11400000, guid: 010c98affae27c14eabcd3583bf885df, type: 2}
+      Operator: 0

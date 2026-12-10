@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: InventoryManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.475743, y: -10.206712, z: -4.8572383}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca1526c4853b6de09ef326110058f79b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _currentInventory: {fileID: 11400000, guid: 4cd3202a40880b94dac3b5eb02a7acba, type: 2}
+  _saveSystem: {fileID: 11400000, guid: 3bb2d7da192ecbb4189c089dcccc1076, type: 2}
+  _cookRecipeEvent: {fileID: 11400000, guid: 1628300d6a13bdc43aae0e889f5cec4a, type: 2}
+  _useItemEvent: {fileID: 11400000, guid: 1dfc411ec868b6446a7f7c4456859885, type: 2}
+  _equipItemEvent: {fileID: 11400000, guid: dc702a72a0a73fb4db89e6882afa2043, type: 2}
+  _rewardItemEvent: {fileID: 11400000, guid: 4d67bdc1708fcaa439b72675e51fbf96, type: 2}
+  _giveItemEvent: {fileID: 11400000, guid: d236d8e706cb2ca4ea1634cd26fc5d27, type: 2}
+  _addItemEvent: {fileID: 11400000, guid: 9c9a0b97bd9cb734d94fa8bfe891eec3, type: 2}
+  _removeItemEvent: {fileID: 11400000, guid: c1df57605f6a052469b490fd32c87d1a, type: 2}

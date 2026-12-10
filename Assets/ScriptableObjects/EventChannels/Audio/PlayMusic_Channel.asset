@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceabc58c7b4e60393a54cbaa7c476a4f, type: 3}
+  m_Name: PlayMusic_Channel
+  m_EditorClassIdentifier:
+  _guid: 51854f522e1d88442a90b878b27ea839
+  description: Requests to play a song travel on this channel. The AudioManager picks them up and fades in the new song.

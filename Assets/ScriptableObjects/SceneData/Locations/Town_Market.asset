@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
+  m_Name: Town_Market
+  m_EditorClassIdentifier:
+  _guid: 225926d1405c84f4399317b70b0e94b7
+  description:
+  sceneType: 0
+  sceneReference:
+    m_AssetGUID: 0641128c808cd8245b65056040f8e4d6
+    m_SubObjectName:
+    m_SubObjectType:
+  musicTrack: {fileID: 11400000, guid: c66b13e00d903424cb1b7cccc0eea977, type: 2}
+  locationName:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1

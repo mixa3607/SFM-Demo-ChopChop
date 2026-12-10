@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c934178a06d830684212877033a804af, type: 3}
+  m_Name: S4-Q1-QL4
+  m_EditorClassIdentifier:
+  _guid: 6399425d00d3d184b83bf64febb562e0
+  _actor: {fileID: 11400000, guid: bb611942b2aebac44959a7c307306538, type: 2}
+  _dialogueBeforeStep: {fileID: 11400000, guid: c6c5eb23f4171db4f853396e85f8a8b0, type: 2}
+  _completeDialogue: {fileID: 11400000, guid: 99b63e6940449284eb23dab9084d4a18, type: 2}
+  _incompleteDialogue: {fileID: 11400000, guid: 7db0635033678b44dbcc9524df2bcbcf, type: 2}
+  _type: 1
+  _item: {fileID: 11400000, guid: 423294d757a2b5f49ba24ed78cece33e, type: 2}
+  _hasReward: 1
+  _rewardItem: {fileID: 11400000, guid: bde62c375d925224f9957443a3590fa3, type: 2}
+  _rewardItemCount: 1
+  _isDone: 0
+  _endStepEvent: {fileID: 0}

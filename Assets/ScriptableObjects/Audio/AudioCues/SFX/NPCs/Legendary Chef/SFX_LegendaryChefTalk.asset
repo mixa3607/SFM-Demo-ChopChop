@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_LegendaryChefTalk
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 1
+    audioClips:
+    - {fileID: 8300000, guid: ff7d2465173875a46b092577d488dfc2, type: 3}
+    - {fileID: 8300000, guid: 7b6bd7e82b3b2e2459ec7fbd008286b5, type: 3}
+    - {fileID: 8300000, guid: 54869b2bd8607e0459a94a4a6e830c93, type: 3}
+    - {fileID: 8300000, guid: c4919f3134fabd94193490965cefde66, type: 3}
+    - {fileID: 8300000, guid: f912f75a67f88f14d86838956a40e432, type: 3}
+    - {fileID: 8300000, guid: 9439ef411539c6b4eb31e782bd6c25ab, type: 3}
+    - {fileID: 8300000, guid: a4fdc033cb0ddb54c90e200ce8ea08e4, type: 3}

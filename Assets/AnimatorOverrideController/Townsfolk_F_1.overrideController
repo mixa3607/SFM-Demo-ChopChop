@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Townsfolk_F_1
+  m_Controller: {fileID: 9100000, guid: 585e04b22b70db844902648efc3dd4af, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 567f28de8663da7459ee8cd7b23d394e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2ce06d7b4bff88a45b6c14ec6b37c5bd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6da672b392f10ca4aab829667d56a28f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b9174f3e6b014f14d8f90727f9b63da8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5ec59fb54bdedd241b39d2dbc87d4f93, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e27ff6f370624f248b975c4a2d2e4971, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5640f0f2768fee549ba98387ef5d279a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ed9c09748d5930847b0e4ecb08989a9f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a8fe1bf4e53b88d478c1f24d333cf189, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ea3b1893731907e4281e56df40fd0c7e, type: 2}

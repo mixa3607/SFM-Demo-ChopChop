@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c7506f9989b3da024f498de1e48f89, type: 3}
+  m_Name: Q1-QL4
+  m_EditorClassIdentifier:
+  _guid: 49d3b696f23bb1a42b920c18d4bbfd8f
+  _idQuest: 1
+  _steps:
+  - {fileID: 11400000, guid: 6cdf3317d6af7434a9fa8408606f7768, type: 2}
+  - {fileID: 11400000, guid: 149b7d6b7233c594b835566066ee593a, type: 2}
+  - {fileID: 11400000, guid: c30942027167c7e49b2d02c65ac09ceb, type: 2}
+  - {fileID: 11400000, guid: 3bf694a2553f6e843b49a7e378670688, type: 2}
+  _isDone: 0
+  _endQuestEvent: {fileID: 0}

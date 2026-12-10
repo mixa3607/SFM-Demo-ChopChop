@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c686e16e5da3ce7a7b8c3fc2292ee3b6, type: 3}
+  m_Name: Dish
+  m_EditorClassIdentifier:
+  _actionName:
+    m_TableReference:
+      m_TableCollectionName: GUID:457af5455987a4876acc4332c3a761e5
+    m_TableEntryReference:
+      m_KeyId: 7281953546072064
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _typeColor: {r: 0.67609215, g: 0.7410676, b: 0.8679245, a: 1}
+  _type: 4
+  _actionType: 1
+  _tabType: {fileID: 11400000, guid: 2209568e1aaf9e94399a3c785016059e, type: 2}

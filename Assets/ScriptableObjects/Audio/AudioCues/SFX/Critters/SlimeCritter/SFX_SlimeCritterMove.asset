@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10deaf3ea3fee8d645dc46fcc67feb6f, type: 3}
+  m_Name: SFX_SlimeCritterMove
+  m_EditorClassIdentifier:
+  looping: 0
+  _audioClipGroups:
+  - sequenceMode: 1
+    audioClips:
+    - {fileID: 8300000, guid: d832356bbbb407d479e4562b0801e99e, type: 3}
+    - {fileID: 8300000, guid: 8e0b1da3f4cb7684486dcc61cbcbc19e, type: 3}
+    - {fileID: 8300000, guid: 5174b44a0c4339249b393a83391d914b, type: 3}
+    - {fileID: 8300000, guid: 14ff21cea7fbbe043a36d5f70013baa5, type: 3}
+    - {fileID: 8300000, guid: b21c50e9936bf1242b7a01e6c6b6241d, type: 3}
+    - {fileID: 8300000, guid: dee23598e0447f44d8b35c1624a2ed89, type: 3}
+    - {fileID: 8300000, guid: b82244de368e4384fb732af27554f2b1, type: 3}
+    - {fileID: 8300000, guid: cfe6a537577e43b44a02e7cce83395ac, type: 3}
+    - {fileID: 8300000, guid: 706c9467cb530724d94346b0085c11c9, type: 3}
+    - {fileID: 8300000, guid: 91aac5e50d5782d4086ea9049833f264, type: 3}
+    - {fileID: 8300000, guid: 2e0513fc37abbd644942d21c6f03f5fb, type: 3}
+    - {fileID: 8300000, guid: e6de161e54f8f034cbcfd43be99773c9, type: 3}
+    - {fileID: 8300000, guid: a038874aa5cfb0d4c97596563a341fb7, type: 3}
+    - {fileID: 8300000, guid: 033671218b03ae340ab05e9bacd557e2, type: 3}
+    - {fileID: 8300000, guid: bef2ba4ee5fb274429e197e5c8423ae1, type: 3}
+    - {fileID: 8300000, guid: 128be8b4e90ae0d4ba4c1c5aa124c49d, type: 3}
+    - {fileID: 8300000, guid: ed95d569bdce342438a04f99585fca39, type: 3}
+    - {fileID: 8300000, guid: 8a23dd934e3bd4d41b77eda14c511551, type: 3}
+    - {fileID: 8300000, guid: b2a1c414790469f4ca5231dd73215416, type: 3}
+    - {fileID: 8300000, guid: 6de6aaac6b3584e46a240750ed6ec20e, type: 3}

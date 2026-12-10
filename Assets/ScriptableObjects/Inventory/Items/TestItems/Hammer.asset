@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30b0ee130e4deebca91cc1f0a974c672, type: 3}
+  m_Name: Hammer
+  m_EditorClassIdentifier:
+  _guid: 8b1e94c4f92884d8091fd1396cd68e3a
+  _name:
+    m_TableReference:
+      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+    m_TableEntryReference:
+      m_KeyId: 38495894931234816
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _previewImage: {fileID: 21300000, guid: 623128a60d848e240b796ad514d4f67e, type: 2}
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+    m_TableEntryReference:
+      m_KeyId: 38479410477654016
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 1
+  _healthResorationValue: 0
+  _itemType: {fileID: 11400000, guid: 4e487eea91bd533468d1b05b8f90572f, type: 2}
+  _prefab: {fileID: 1709254077376921, guid: b77beca09dfe1ab499deee8b3d830184, type: 2}

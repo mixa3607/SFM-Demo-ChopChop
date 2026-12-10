@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: 26e9b892c76db21468325f25cb5a8b37
+timeCreated: 1796848560
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Baloo Tammudu 2
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 2038313abab9497499b22a4efedca665, type: 3}
+  - {fileID: 12800000, guid: 525ccc03af250c347bf9024bea7cc2b6, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

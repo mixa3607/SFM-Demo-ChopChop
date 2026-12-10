@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac8f866c1c81efdd0231b74489b6ff24, type: 3}
+  m_Name: MoveAround
+  m_EditorClassIdentifier:
+  _actions:
+  - {fileID: 11400000, guid: 44e2ed89063006741a6b867c3d89aa64, type: 2}
+  - {fileID: 11400000, guid: 92d5b3a92b26daf469e3c36c2332c8da, type: 2}
+  - {fileID: 11400000, guid: e2cdd36eb95e4f6478818e5321f47857, type: 2}
