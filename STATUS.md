@@ -29,8 +29,8 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Hard-Lock #2 — Unity Handoff
 
-- [ ] Static pipeline frozen at baseline Git tag
-- [ ] Standalone Unity Editor repository bootstrapped and pinned at `unity-project/sources`
+- [x] Static pipeline frozen at baseline Git tag (`unity-baseline-v1.0`)
+- [x] Standalone Unity Editor repository bootstrapped and pinned at `unity-project/sources` (`f630cbc` on orphan branch `unity-project`)
 
 > [!IMPORTANT]
 > Once Unity Handoff is completed, Stages 0–2 are hard-locked for the Unity project. Do not regenerate `extracted/` expecting changes to flow into `unity-project/sources`; ongoing Unity fixes belong directly in the standalone Unity repository.

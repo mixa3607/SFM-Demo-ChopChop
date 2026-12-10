@@ -22,3 +22,8 @@
 	path = vendor/ilspy/sources
 	url = https://github.com/icsharpcode/ILSpy.git
 	branch = master
+[submodule "unity-project/sources"]
+	path = unity-project/sources
+	url = git@github.com:mixa3607/SFM-Demo-ChopChop.git
+	branch = unity-project
+	update = none
