@@ -37,5 +37,5 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Stage 3 — Ongoing Work
 
-- [ ] **Unity project** (`unity-project/sources`) — active development in standalone Git LFS repository
+- [x] **Unity project** (`unity-project/sources`, pinned at `f7606c5` on branch `unity-project`) — Addressables, Localization, Timeline, all 16 custom URP shaders, StandaloneWindows64 player build + live verification, and domain-organized scripts/art completed
 - [ ] **Runtime mods & profiles** (`mods/`, `profiles/`) — active development (independent of Unity handoff)
