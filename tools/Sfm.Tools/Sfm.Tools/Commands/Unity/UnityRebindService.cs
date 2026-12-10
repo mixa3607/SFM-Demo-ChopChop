@@ -49,7 +49,7 @@ internal sealed partial class UnityRebindService(ILogger<UnityRebindService> log
 
     private static readonly HashSet<string> YamlExtensions = new(StringComparer.OrdinalIgnoreCase)
     {
-        ".unity", ".prefab", ".asset", ".controller", ".mat", ".anim", ".overrideController",
+        ".unity", ".prefab", ".asset", ".controller", ".mat", ".anim", ".overrideController", ".playable", ".signal",
     };
 
     [GeneratedRegex(@"^\s*Shader\s+""([^""]+)""", RegexOptions.Multiline)]

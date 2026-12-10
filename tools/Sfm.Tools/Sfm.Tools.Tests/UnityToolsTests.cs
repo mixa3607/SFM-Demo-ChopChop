@@ -224,6 +224,44 @@ public sealed class UnityToolsTests : IDisposable
         Assert.Contains($"{{fileID: 11500000, guid: {guardedGuid}, type: 3}}", updated, StringComparison.Ordinal);
     }
 
+    [Fact]
+    public async Task RebindScansTimelinePlayableAssets()
+    {
+        var projectDir = Path.Combine(_temp, "rebind-playable");
+        var pluginsDir = Path.Combine(projectDir, "Assets", "Plugins");
+        var scriptsDir = Path.Combine(projectDir, "Assets", "Scripts");
+        var timelinesDir = Path.Combine(projectDir, "Assets", "Timelines");
+        Directory.CreateDirectory(pluginsDir);
+        Directory.CreateDirectory(scriptsDir);
+        Directory.CreateDirectory(timelinesDir);
+
+        const string dllGuid = "11111111111111111111111111111111";
+        const string scriptGuid = "22222222222222222222222222222222";
+        const int widgetFileId = 778011167; // Demo.Sub.Widget
+
+        var dllMetaPath = Path.Combine(pluginsDir, "TimelineLib.dll.meta");
+        await File.WriteAllTextAsync(dllMetaPath, $"fileFormatVersion: 2\nguid: {dllGuid}\n", TestContext.Current.CancellationToken);
+        await File.WriteAllTextAsync(Path.Combine(scriptsDir, "Widget.cs"), "namespace Demo.Sub { public class Widget {} }\n", TestContext.Current.CancellationToken);
+        await File.WriteAllTextAsync(Path.Combine(scriptsDir, "Widget.cs.meta"), $"fileFormatVersion: 2\nguid: {scriptGuid}\n", TestContext.Current.CancellationToken);
+
+        var playablePath = Path.Combine(timelinesDir, "Cutscene.playable");
+        await File.WriteAllTextAsync(playablePath, $$"""
+            %YAML 1.1
+            --- !u!114 &11400000
+            MonoBehaviour:
+              m_Script: {fileID: {{widgetFileId}}, guid: {{dllGuid}}, type: 3}
+            """, TestContext.Current.CancellationToken);
+
+        var apply = await RunUnityCliAsync(
+            "rebind",
+            "--project", projectDir,
+            "--dll-meta", dllMetaPath,
+            "--fail-on-unresolved");
+        Assert.Equal(0, apply.ExitCode);
+        var updated = await File.ReadAllTextAsync(playablePath, TestContext.Current.CancellationToken);
+        Assert.Contains($"{{fileID: 11500000, guid: {scriptGuid}, type: 3}}", updated, StringComparison.Ordinal);
+    }
+
     private static Task<BufferedCommandResult> RunUnityCliAsync(params string[] unityArgs)
     {
         var args = new List<string> { typeof(Program).Assembly.Location, "unity" };
