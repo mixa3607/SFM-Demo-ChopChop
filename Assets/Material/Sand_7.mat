@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Sand_7
-  m_Shader: {fileID: 4800000, guid: ef4f6e8e95d60054ca44dba0f25f4867, type: 3}
+  m_Shader: {fileID: 4800000, guid: 2b42aa940ff0c094092a658faec47b41, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0

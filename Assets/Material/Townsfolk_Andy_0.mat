@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Townsfolk_Andy_0
-  m_Shader: {fileID: 4800000, guid: f50e74b736b96134ab4c16cdc2c4a2ea, type: 3}
+  m_Shader: {fileID: 4800000, guid: a4ed7727fa3516f4b8e9d7d9befdd548, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0

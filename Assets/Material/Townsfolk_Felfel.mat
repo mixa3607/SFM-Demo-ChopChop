@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Townsfolk_Felfel
-  m_Shader: {fileID: 4800000, guid: 007cdeca192e3644d957885bbdb05598, type: 3}
+  m_Shader: {fileID: 4800000, guid: a4ed7727fa3516f4b8e9d7d9befdd548, type: 3}
   m_ShaderKeywords:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0

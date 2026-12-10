@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: SpectacleGlass
-  m_Shader: {fileID: 4800000, guid: b8d732c93b93b5f49bb317b8825b5e8e, type: 3}
+  m_Shader: {fileID: 4800000, guid: 58c777004303f68439ddaf8d8e085d3f, type: 3}
   m_ShaderKeywords:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0

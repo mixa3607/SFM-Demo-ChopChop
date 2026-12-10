@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Fire_0
-  m_Shader: {fileID: 4800000, guid: cbb6a355484cf884fbfa07a9861f59d3, type: 3}
+  m_Shader: {fileID: 4800000, guid: 37b35d13b563eec4c81e3f185fee2b1c, type: 3}
   m_ShaderKeywords: _ALPHATEST_ON _COLORADDSUBDIFF_ON
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0

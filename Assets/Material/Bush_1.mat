@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Bush_1
-  m_Shader: {fileID: 4800000, guid: 6f5f0a521455a624083e61bcfa3719a5, type: 3}
+  m_Shader: {fileID: 4800000, guid: 5760380082d450343989516b51a011a9, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1

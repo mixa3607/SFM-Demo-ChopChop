@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Landmasses_7
-  m_Shader: {fileID: 4800000, guid: 2a51c588268dae047b09a71942ede819, type: 3}
+  m_Shader: {fileID: 4800000, guid: 68b501dbe9ac4a24abc9700cf353ef7c, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0

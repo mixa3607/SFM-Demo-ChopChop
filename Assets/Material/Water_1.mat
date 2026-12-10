@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Water_1
-  m_Shader: {fileID: 4800000, guid: 2f47deae55ed56e4f924afb6ad07d5f3, type: 3}
+  m_Shader: {fileID: 4800000, guid: e8e189673da5bfa40af2ed87603e2246, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1

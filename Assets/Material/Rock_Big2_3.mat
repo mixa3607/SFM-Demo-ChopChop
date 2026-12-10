@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Rock_Big2_3
-  m_Shader: {fileID: 4800000, guid: 18aa65fa6d90f264083ba1dd3cebe40b, type: 3}
+  m_Shader: {fileID: 4800000, guid: 08ef89487db2ead4a804183187065a09, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1

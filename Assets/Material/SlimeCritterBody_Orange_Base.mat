@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: SlimeCritterBody_Orange_Base
-  m_Shader: {fileID: 4800000, guid: d16205b8e4c509e49951041aae47bf7f, type: 3}
+  m_Shader: {fileID: 4800000, guid: c9cf8c2ea3fff7549b34c94a3836ed1a, type: 3}
   m_ShaderKeywords:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1

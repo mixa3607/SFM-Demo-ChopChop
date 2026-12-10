@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: TreeBig_2
-  m_Shader: {fileID: 4800000, guid: 72302ea9cf9b13d458625870819185bf, type: 3}
+  m_Shader: {fileID: 4800000, guid: 08ef89487db2ead4a804183187065a09, type: 3}
   m_ShaderKeywords: HAS_WIND_ON
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1
