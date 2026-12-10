@@ -2,6 +2,9 @@ using System;
 using System.IO;
 using System.Linq;
 using UnityEditor;
+using UnityEditor.AddressableAssets;
+using UnityEditor.AddressableAssets.Build;
+using UnityEditor.AddressableAssets.Settings;
 using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
@@ -289,6 +292,20 @@ public static class SfmBuildTools
                 target = BuildTarget.StandaloneWindows64,
                 options = BuildOptions.CompressWithLz4HC,
             };
+
+            if (AddressableAssetSettingsDefaultObject.SettingsExists)
+            {
+                Debug.Log("[SfmBuild] Building Addressables player content...");
+                AddressableAssetSettings.BuildPlayerContent(out AddressablesPlayerBuildResult addrResult);
+                if (!string.IsNullOrEmpty(addrResult.Error))
+                {
+                    Debug.LogError($"[SfmBuild] Addressables build FAILED: {addrResult.Error}");
+                    if (Application.isBatchMode)
+                        EditorApplication.Exit(1);
+                    return;
+                }
+                Debug.Log($"[SfmBuild] Addressables built cleanly in {addrResult.Duration:F1}s (output='{addrResult.OutputPath}').");
+            }
 
             Debug.Log($"[SfmBuild] Building StandaloneWindows64 ({backend}, {scenes.Length} scenes, LZ4HC) -> {outExe}");
             report = BuildPipeline.BuildPlayer(options);
