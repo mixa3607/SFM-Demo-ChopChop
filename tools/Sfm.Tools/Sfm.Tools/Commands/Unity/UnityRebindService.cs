@@ -1,5 +1,6 @@
 using System.Text;
 using System.Text.RegularExpressions;
+using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
 using Microsoft.Extensions.Logging;
@@ -393,15 +394,24 @@ internal sealed partial class UnityRebindService(ILogger<UnityRebindService> log
     {
         var stem = Path.GetFileNameWithoutExtension(filePath);
         var src = File.ReadAllText(filePath, Encoding.UTF8);
-        var tree = CSharpSyntaxTree.ParseText(src, CSharpParseOptions.Default.WithLanguageVersion(LanguageVersion.Preview));
+        var parseOptions = CSharpParseOptions.Default.WithLanguageVersion(LanguageVersion.Preview);
+        var tree = CSharpSyntaxTree.ParseText(src, parseOptions);
         var root = tree.GetRoot();
+        var topLevelClasses = GetTopLevelClasses(root);
 
-        foreach (var typeDecl in root.DescendantNodes().OfType<ClassDeclarationSyntax>())
+        if (topLevelClasses.Count == 0 && src.Contains("#if", StringComparison.Ordinal))
         {
-            // Unity MonoScript assets only bind top-level classes (not nested types).
-            if (typeDecl.Parent is not (CompilationUnitSyntax or BaseNamespaceDeclarationSyntax))
-                continue;
+            var symbols = ExtractDirectiveSymbols(root);
+            if (symbols.Count > 0)
+            {
+                tree = CSharpSyntaxTree.ParseText(src, parseOptions.WithPreprocessorSymbols(symbols));
+                root = tree.GetRoot();
+                topLevelClasses = GetTopLevelClasses(root);
+            }
+        }
 
+        foreach (var typeDecl in topLevelClasses)
+        {
             var ns = GetNamespace(typeDecl);
             var typeName = typeDecl.Identifier.ValueText;
             var fid = UnityPackageTools.ComputeUnityDllFileId(ns, typeName);
@@ -424,6 +434,25 @@ internal sealed partial class UnityRebindService(ILogger<UnityRebindService> log
                     fid, ns, typeName, existing.FilePath, candidate.FilePath);
             }
         }
+    }
+
+    private static List<ClassDeclarationSyntax> GetTopLevelClasses(SyntaxNode root) =>
+        root.DescendantNodes()
+            .OfType<ClassDeclarationSyntax>()
+            .Where(typeDecl => typeDecl.Parent is CompilationUnitSyntax or BaseNamespaceDeclarationSyntax)
+            .ToList();
+
+    private static HashSet<string> ExtractDirectiveSymbols(SyntaxNode root)
+    {
+        var symbols = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var directive in root.DescendantNodes(descendIntoTrivia: true)
+                     .OfType<BranchingDirectiveTriviaSyntax>())
+        {
+            foreach (var id in directive.DescendantNodes().OfType<IdentifierNameSyntax>())
+                symbols.Add(id.Identifier.ValueText);
+        }
+
+        return symbols;
     }
 
     private static string GetNamespace(ClassDeclarationSyntax typeDecl)
