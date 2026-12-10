@@ -25,7 +25,8 @@ opencode:
   providers: {}
 
 unityProject:
-  repo: null
+  repo: git@github.com:mixa3607/SFM-Demo-ChopChop.git
+  branch: unity-project
   localDir: null
 
 profiles:
