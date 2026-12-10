@@ -1,0 +1,430 @@
+{
+  "total": 102,
+  "andrestraks": {
+    "ok": 0,
+    "fail": 102,
+    "sec": 3.32,
+    "errors": [
+      [
+        "Shader_Graphs__Slash/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/Shader_Graphs__Slash/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "Shader_Graphs__Slash/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/Shader_Graphs__Slash/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "Shader_Graphs__Slash/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/Shader_Graphs__Slash/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "Shader_Graphs__Slash/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/Shader_Graphs__Slash/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "Shader_Graphs__Slash/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/Shader_Graphs__Slash/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "Shader_Graphs__Slash/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/Shader_Graphs__Slash/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Fire/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Fire/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Fire/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Fire/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Fire/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Fire/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Fire/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Fire/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Fire/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Fire/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Fire/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Fire/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Glass/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Glass/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Glass/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Glass/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Glass/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Glass/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Glass/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Glass/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Glass/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Glass/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Glass/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Glass/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__ObstructedCharacter_Dither/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__ObstructedCharacter_Dither/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__ObstructedCharacter_Dither/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__ObstructedCharacter_Dither/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__ObstructedCharacter_Dither/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__ObstructedCharacter_Dither/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__ObstructedCharacter_Dither/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__ObstructedCharacter_Dither/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__ObstructedCharacter_Dither/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__ObstructedCharacter_Dither/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__ObstructedCharacter_Dither/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__ObstructedCharacter_Dither/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Smoke/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Smoke/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Smoke/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Smoke/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Smoke/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Smoke/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Smoke/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Smoke/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Smoke/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Smoke/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Smoke/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Smoke/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_DetailMaskTint/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_DetailMaskTint/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_DetailMaskTint/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_DetailMaskTint/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_DetailMaskTint/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_DetailMaskTint/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_DetailMaskTint/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_DetailMaskTint/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_DetailMaskTint/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_DetailMaskTint/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_DetailMaskTint/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_DetailMaskTint/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Glow/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Glow/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Glow/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Glow/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Glow/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Glow/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Glow/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Glow/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Glow/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Glow/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Glow/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Glow/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground_VertexColour/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground_VertexColour/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground_VertexColour/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground_VertexColour/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground_VertexColour/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground_VertexColour/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground_VertexColour/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground_VertexColour/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground_VertexColour/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground_VertexColour/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Ground_VertexColour/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Ground_VertexColour/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p0_ps_HAS_WIND_ON.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p0_ps_HAS_WIND_ON.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p0_vs_HAS_WIND_ON.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p0_vs_HAS_WIND_ON.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p1_ps_HAS_WIND_ON.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p1_ps_HAS_WIND_ON.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p1_vs_HAS_WIND_ON.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p1_vs_HAS_WIND_ON.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p2_ps_HAS_WIND_ON.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p2_ps_HAS_WIND_ON.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p2_vs_HAS_WIND_ON.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p2_vs_HAS_WIND_ON.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_RandomPositionTint/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_RandomPositionTint/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Shaking/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Shaking/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Shaking/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Shaking/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Shaking/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Shaking/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Shaking/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Shaking/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Shaking/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Shaking/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Shaking/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Shaking/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Slime/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Slime/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Slime/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Slime/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Slime/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Slime/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Slime/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Slime/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Slime/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Slime/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Slime/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Slime/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Wind/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Wind/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Wind/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Wind/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Wind/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Wind/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Wind/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Wind/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Wind/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Wind/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Toon_Wind/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Toon_Wind/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Rivers/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Rivers/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Rivers/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Rivers/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Rivers/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Rivers/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Rivers/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Rivers/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Rivers/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Rivers/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Rivers/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Rivers/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Sea/p0_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Sea/p0_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Sea/p0_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Sea/p0_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Sea/p1_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Sea/p1_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Sea/p1_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Sea/p1_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Sea/p2_ps_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Sea/p2_ps_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ],
+      [
+        "UOP1__Water_Sea/p2_vs_base.dxbc",
+        "HlslDecompiler: cannot decompile /home/mixa3607/REPOS/mixa3607/SFM-Demo-ChopChop/research/2026-12-10-shader-recovery/dxbc/UOP1__Water_Sea/p2_vs_base.dxbc: InvalidOperationException: Nullable object must have a value."
+      ]
+    ]
+  },
+  "3dmigoto": {
+    "ok": 102,
+    "fail": 0,
+    "sec": 2.68,
+    "errors": []
+  },
+  "etnlgd": {
+    "ok": 102,
+    "fail": 0,
+    "sec": 2.52,
+    "errors": []
+  }
+}
