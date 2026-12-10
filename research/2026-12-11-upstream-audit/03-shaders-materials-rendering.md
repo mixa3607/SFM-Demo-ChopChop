@@ -2,8 +2,8 @@
 
 - **Audit Scope**: Custom shaders (`Assets/Shader/` vs `Assets/Shaders/`), URP pipeline & renderer configuration (`Assets/Settings/Graphics/`, `Assets/Timelines/Tracks/`, `ProjectSettings/GraphicsSettings.asset`, `ProjectSettings/QualitySettings.asset`, `ProjectSettings/ProjectSettings.asset`), scene lighting & lightmaps (`Beach.unity`, `Beach_Night.unity`, `Locations.lighting`), all materials (`538` `.mat` files vs `247` upstream), and Post-Processing Volumes (`PostProcessing.asset`, `PostUnderwater.asset`).
 - **Baselines**:
-  - **Upstream (ground truth)**: `/mnt/d/PROJECTS/GITHUB/UnityTechnologies--open-project-1/UOP1_Project/` (`URP 10.6.0`)
-  - **Recovered (ours)**: `/mnt/d/PROJECTS/GITHUB/mixa3607--SFM-Demo-ChopChop/` (`URP 10.6.0`)
+  - **Upstream (ground truth)**: `UnityTechnologies/open-project-1@608eac98` (`UOP1_Project/`, `URP 10.6.0`)
+  - **Recovered (ours)**: `mixa3607/SFM-Demo-ChopChop@1d62829` (`unity-project` branch, `URP 10.6.0`)
 - **Rubric**: Drift `D0` (exact/equivalent) → `D4` (missing/broken); Pain `P0` (zero) → `P4` (blocker).
 
 ---

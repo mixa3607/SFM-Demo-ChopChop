@@ -1,7 +1,7 @@
 # Upstream Diff Audit 01: C# Gameplay, Characters & StateMachine
 
-- **Upstream (ground truth)**: `/mnt/d/PROJECTS/GITHUB/UnityTechnologies--open-project-1/UOP1_Project/Assets/Scripts/`
-- **Recovered (clean-room)**: `/mnt/d/PROJECTS/GITHUB/mixa3607--SFM-Demo-ChopChop/Assets/Scripts/`
+- **Upstream (ground truth)**: `UnityTechnologies/open-project-1@608eac98` (`UOP1_Project/Assets/Scripts/`)
+- **Recovered (clean-room)**: `mixa3607/SFM-Demo-ChopChop@1d62829` (`unity-project` branch, `Assets/Scripts/`)
 - **Scope**: 100% of files across `StateMachine/` (22), `Characters/` (86), `Input/` (2), `Camera/` (1), `Animation/` (1), `Effects/` (5), `Gameplay/` (3), and `Interaction/` (2).
 
 ## Executive Verdict

@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-11  
 **Baseline audited:**
-- Main repository (`master`): `8a41c18`
+- Main repository (`master`): `96b5682`
 - Recovered Unity project (`unity-project`): `1d62829`
 - Upstream ground truth (`UnityTechnologies/open-project-1`): `608eac98` (*Chop Chop* v1.0, Unity `2020.3.17f1`)
 
