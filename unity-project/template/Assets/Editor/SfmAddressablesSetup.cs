@@ -1,0 +1,197 @@
+#if SFM_HAS_ADDRESSABLES
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using System.Text.RegularExpressions;
+using UnityEditor;
+using UnityEditor.AddressableAssets;
+using UnityEditor.AddressableAssets.Settings;
+using UnityEditor.AddressableAssets.Settings.GroupSchemas;
+using UnityEngine;
+#if SFM_HAS_LOCALIZATION
+using UnityEngine.Localization.Settings;
+#endif
+
+public static class SfmAddressablesSetup
+{
+    private static readonly Regex LocalizationTableGroupRegex = new Regex(
+        @"^localization-(string|asset)-tables-(.+?)\(([^)]+)\)$",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    [Serializable]
+    private sealed class ManifestEntry
+    {
+        public string group;
+        public string assetPath;
+        public string address;
+        public string[] labels;
+    }
+
+    [Serializable]
+    private sealed class ManifestRoot
+    {
+        public string localizationSettingsPath;
+        public ManifestEntry[] entries;
+    }
+
+    [MenuItem("SFM/Apply Addressables Manifest")]
+    public static void ApplyManifest()
+    {
+        var manifestPath = Path.GetFullPath(Path.Combine("Logs", "sfm-addressables-manifest.json"));
+        if (!File.Exists(manifestPath))
+        {
+            Fail($"Manifest not found at {manifestPath}");
+            return;
+        }
+
+        var manifest = JsonUtility.FromJson<ManifestRoot>(File.ReadAllText(manifestPath));
+        if (manifest == null || manifest.entries == null)
+        {
+            Fail("Failed to parse manifest JSON.");
+            return;
+        }
+
+        var settings = AddressableAssetSettingsDefaultObject.GetSettings(true);
+        if (settings == null)
+        {
+            Fail("Failed to create/load AddressableAssetSettings.");
+            return;
+        }
+
+        // Use Asset Database (Fast Mode) in Editor PlayMode so scenes/assets load without a prior Addressables build.
+        settings.ActivePlayModeDataBuilderIndex = 0;
+
+        bool requireLoc = !string.IsNullOrEmpty(manifest.localizationSettingsPath);
+        bool registeredLoc = TryRegisterLocalizationSettings(manifest.localizationSettingsPath);
+
+        var groups = new Dictionary<string, AddressableAssetGroup>(StringComparer.OrdinalIgnoreCase);
+        int added = 0;
+        int skipped = 0;
+        int labelsApplied = 0;
+
+        foreach (var item in manifest.entries)
+        {
+            var guid = AssetDatabase.AssetPathToGUID(item.assetPath);
+            if (string.IsNullOrEmpty(guid))
+            {
+                skipped++;
+                Debug.LogWarning($"[SfmAddressables] Missing asset GUID for '{item.assetPath}'");
+                continue;
+            }
+
+            var groupName = CanonicalizeGroupName(item.group);
+            var group = GetOrCreateGroup(settings, groups, groupName);
+            var entry = settings.CreateOrMoveEntry(guid, group, group.ReadOnly, false);
+            if (entry == null)
+            {
+                skipped++;
+                continue;
+            }
+
+            entry.address = item.address;
+            if (item.labels != null)
+            {
+                foreach (var label in item.labels)
+                {
+                    if (string.IsNullOrEmpty(label)) continue;
+                    settings.AddLabel(label, false);
+                    entry.SetLabel(label, true, true, false);
+                    labelsApplied++;
+                }
+            }
+
+            added++;
+        }
+
+        foreach (var g in groups.Values)
+            EditorUtility.SetDirty(g);
+        EditorUtility.SetDirty(settings);
+
+        AssetDatabase.SaveAssets();
+        AssetDatabase.Refresh();
+        var localesGroup = groups.TryGetValue("Localization-Locales", out var lg) ? lg.entries.Count : -1;
+        Debug.Log($"[SfmAddressables] Applied manifest: groups={groups.Count}, entriesAdded={added}, skipped={skipped}, labelsApplied={labelsApplied}, localesGroupEntries={localesGroup}, localizationRegistered={registeredLoc}");
+
+        if (Application.isBatchMode)
+            EditorApplication.Exit(skipped > 0 || (requireLoc && !registeredLoc) ? 1 : 0);
+    }
+
+    private static bool TryRegisterLocalizationSettings(string localizationSettingsPath)
+    {
+        if (string.IsNullOrEmpty(localizationSettingsPath))
+            return false;
+
+#if SFM_HAS_LOCALIZATION
+        var locSettings = AssetDatabase.LoadAssetAtPath<LocalizationSettings>(localizationSettingsPath);
+        if (locSettings != null)
+        {
+            EditorBuildSettings.AddConfigObject("com.unity.localization.settings", locSettings, true);
+            return true;
+        }
+
+        Debug.LogWarning($"[SfmAddressables] LocalizationSettings asset not found at '{localizationSettingsPath}'");
+        return false;
+#else
+        Debug.LogWarning("[SfmAddressables] localizationSettingsPath specified, but com.unity.localization is not installed.");
+        return false;
+#endif
+    }
+
+    // Canonicalize Localization group names to match Unity.Localization AddressableGroupRules on case-insensitive NTFS.
+    private static string CanonicalizeGroupName(string rawName)
+    {
+        if (string.IsNullOrWhiteSpace(rawName))
+            return rawName;
+        if (string.Equals(rawName, "localization-locales", StringComparison.OrdinalIgnoreCase))
+            return "Localization-Locales";
+        if (string.Equals(rawName, "localization-assets-shared", StringComparison.OrdinalIgnoreCase))
+            return "Localization-Assets-Shared";
+
+        var match = LocalizationTableGroupRegex.Match(rawName);
+        if (!match.Success)
+            return rawName;
+
+        var kind = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(match.Groups[1].Value.ToLowerInvariant());
+        var localeName = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(match.Groups[2].Value.Trim().ToLowerInvariant());
+        var localeCode = match.Groups[3].Value.Trim();
+        return $"Localization-{kind}-Tables-{localeName} ({localeCode})";
+    }
+
+    private static AddressableAssetGroup GetOrCreateGroup(
+        AddressableAssetSettings settings,
+        Dictionary<string, AddressableAssetGroup> cache,
+        string groupName)
+    {
+        if (cache.TryGetValue(groupName, out var group))
+            return group;
+
+        foreach (var existing in settings.groups)
+        {
+            if (existing != null && string.Equals(existing.Name, groupName, StringComparison.OrdinalIgnoreCase))
+            {
+                cache[groupName] = existing;
+                return existing;
+            }
+        }
+
+        group = settings.CreateGroup(
+            groupName,
+            false,
+            false,
+            false,
+            null,
+            typeof(ContentUpdateGroupSchema),
+            typeof(BundledAssetGroupSchema));
+        cache[groupName] = group;
+        return group;
+    }
+
+    private static void Fail(string message)
+    {
+        Debug.LogError($"[SfmAddressables] {message}");
+        if (Application.isBatchMode)
+            EditorApplication.Exit(1);
+    }
+}
+#endif

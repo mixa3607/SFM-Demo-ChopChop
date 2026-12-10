@@ -47,14 +47,17 @@ bootstrap phase.
 ## Phases and invariants
 
 - **`prepare`**: incrementally syncs `ExportedProject/{Assets,Packages,ProjectSettings}` and `unity-project/template`
-  into `targetDir` (never modifying `.git`), overlays `primaryAssembly` scripts preserving existing `.cs.meta` GUIDs,
-  installs `localAssemblies` with `.asmdef` and deterministic `.meta` GUIDs and rebinds/removes their stub DLLs,
+  into `targetDir` (never modifying `.git`), optionally seeds `ProjectSettings/URPProjectSettings.asset` when
+  `urpMaterialVersion` is set and the file is absent, overlays `primaryAssembly` scripts preserving existing `.cs.meta`
+  GUIDs, installs `localAssemblies` with `.asmdef` and deterministic `.meta` GUIDs and rebinds/removes their stub DLLs,
   replaces `externalPlugins` in-place preserving `.meta` GUIDs, merges `packages` into `Packages/manifest.json`, and
   deletes `removePlugins`.
 - **`resolve-packages`**: runs `Tools/unity.sh compile` once to populate `Library/PackageCache` and fails fast if Unity
   Package Manager logs package resolution errors.
-- **`rebind`**: runs `Sfm.Tools unity rebind` across `rebindPlugins` (plus `BuiltInPackages` from Unity `Editor/Data`
-  and optional dummy shader/compute remapping), then deletes rebound stub DLLs and their `.meta` files.
+- **`rebind`**: unpacks configured `unpackPackageResources` (preserving `asset` and `asset.meta` while rejecting path
+  traversal), runs `Sfm.Tools unity rebind` across `rebindPlugins` (plus `BuiltInPackages` from Unity `Editor/Data`,
+  optional dummy shader/compute remapping, and optional `--dedup-dummy-shaders`), deletes rebound stub DLLs and their
+  `.meta` files, and optionally runs `Sfm.Tools unity fix-serialize-refs` when `fixSerializeRefV1` is enabled.
 - **`verify-compile`**: runs `Tools/unity.sh compile` and summarizes `Logs/batch-compile.log` via
   `Sfm.Tools unity parse-log`.
 

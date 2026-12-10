@@ -121,3 +121,36 @@ export async function patchManifestJson(
   }
   return { configured: Object.keys(packages).length, updated };
 }
+
+export function buildUrpProjectSettingsAsset(materialVersion: number): string {
+  return `%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 61
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 247994e1f5a72c2419c26a37e9334c01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_LastMaterialVersion: ${materialVersion}
+`;
+}
+
+export async function ensureUrpProjectSettings(
+  targetDir: string,
+  materialVersion: number,
+  dryRun: boolean,
+): Promise<boolean> {
+  const settingsPath = join(targetDir, "ProjectSettings", "URPProjectSettings.asset");
+  if (await exists(settingsPath)) return false;
+  if (!dryRun) {
+    await ensureDir(join(targetDir, "ProjectSettings"));
+    await Deno.writeTextFile(settingsPath, buildUrpProjectSettingsAsset(materialVersion));
+  }
+  return true;
+}

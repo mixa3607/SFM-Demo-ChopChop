@@ -16,11 +16,15 @@ unityProjectBootstrap:
   externalPlugins: []
   rebindPlugins: []
   removePlugins: []
+  unpackPackageResources: []
   remapShaders: true
   dummyShaderDirs:
     - Assets/Shader
+  dedupDummyShaders: false
   remapComputes: false
   dummyComputeDirs: []
+  fixSerializeRefV1: false
+  urpMaterialVersion: null
   unityExe: null
   sfmToolsDll: null
   phase: all

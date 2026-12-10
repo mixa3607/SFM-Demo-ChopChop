@@ -45,3 +45,12 @@ unityProjectBootstrap:
     - Assets/Plugins/Unity.RenderPipeline.Universal.ShaderLibrary.dll
     - Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll
     - Assets/Plugins/clipper_library.dll
+
+  unpackPackageResources:
+    - packagePrefix: com.unity.textmeshpro@
+      unitypackageGlob: "*Essential*.unitypackage"
+      includePrefix: Assets/TextMesh Pro/Shaders
+
+  dedupDummyShaders: true
+  fixSerializeRefV1: true
+  urpMaterialVersion: 4

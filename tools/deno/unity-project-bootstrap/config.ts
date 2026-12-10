@@ -37,10 +37,25 @@ const externalPluginSchema = z.strictObject({
   preserveMeta: z.boolean().default(true),
 });
 
+const packagePrefixSchema = z
+  .string()
+  .trim()
+  .min(1)
+  .refine(
+    (value) => !value.includes("/") && !value.includes("\\") && !value.includes(".."),
+    "Expected a package directory name prefix without path separators or '..'",
+  );
+
+const unpackPackageResourceSchema = z.strictObject({
+  packagePrefix: packagePrefixSchema,
+  unitypackageGlob: z.string().trim().min(1),
+  includePrefix: relativePath,
+});
+
 export const phaseSchema = z.enum(["all", "prepare", "resolve-packages", "rebind", "verify-compile"]);
 export type BootstrapPhase = z.infer<typeof phaseSchema>;
 
-const sectionSchema = z.strictObject({
+export const bootstrapSectionSchema = z.strictObject({
   targetDir: z.string().trim().min(1).nullable().optional(),
   templateDir: z.string().trim().min(1),
   primaryAssembly: z.string().trim().min(1).default("Assembly-CSharp"),
@@ -52,10 +67,14 @@ const sectionSchema = z.strictObject({
   externalPlugins: z.array(externalPluginSchema).default([]),
   rebindPlugins: z.array(rebindPluginSchema).default([]),
   removePlugins: z.array(relativePath).default([]),
+  unpackPackageResources: z.array(unpackPackageResourceSchema).default([]),
   remapShaders: z.boolean().default(true),
   dummyShaderDirs: z.array(relativePath).default(["Assets/Shader"]),
+  dedupDummyShaders: z.boolean().default(false),
   remapComputes: z.boolean().default(false),
   dummyComputeDirs: z.array(relativePath).default([]),
+  fixSerializeRefV1: z.boolean().default(false),
+  urpMaterialVersion: z.number().int().positive().nullable().optional(),
   unityExe: z.string().trim().min(1).nullable().optional(),
   sfmToolsDll: z.string().trim().min(1).nullable().optional(),
   phase: phaseSchema.default("all"),
@@ -78,12 +97,13 @@ const schema = z.object({
     branch: z.string().trim().min(1).nullable().optional(),
     localDir: z.string().trim().min(1).nullable().optional(),
   }).optional(),
-  unityProjectBootstrap: sectionSchema,
+  unityProjectBootstrap: bootstrapSectionSchema,
 });
 
 export type LocalAssemblySpec = z.infer<typeof localAssemblySchema>;
 export type RebindPluginSpec = z.infer<typeof rebindPluginSchema>;
 export type ExternalPluginSpec = z.infer<typeof externalPluginSchema>;
+export type UnpackPackageResourceSpec = z.infer<typeof unpackPackageResourceSchema>;
 
 export interface UnityBootstrapConfig {
   repoRoot: string;
@@ -106,10 +126,14 @@ export interface UnityBootstrapConfig {
   externalPlugins: ExternalPluginSpec[];
   rebindPlugins: RebindPluginSpec[];
   removePlugins: string[];
+  unpackPackageResources: UnpackPackageResourceSpec[];
   remapShaders: boolean;
   dummyShaderDirs: string[];
+  dedupDummyShaders: boolean;
   remapComputes: boolean;
   dummyComputeDirs: string[];
+  fixSerializeRefV1: boolean;
+  urpMaterialVersion: number | null;
   unityExe: string | null;
   sfmToolsDll: string;
   phase: BootstrapPhase;
@@ -165,10 +189,14 @@ export async function loadConfig(
     })),
     rebindPlugins: section.rebindPlugins,
     removePlugins: section.removePlugins,
+    unpackPackageResources: section.unpackPackageResources,
     remapShaders: section.remapShaders,
     dummyShaderDirs: section.dummyShaderDirs,
+    dedupDummyShaders: section.dedupDummyShaders,
     remapComputes: section.remapComputes,
     dummyComputeDirs: section.dummyComputeDirs,
+    fixSerializeRefV1: section.fixSerializeRefV1,
+    urpMaterialVersion: section.urpMaterialVersion ?? null,
     unityExe: section.unityExe ?? null,
     sfmToolsDll: section.sfmToolsDll ?? defaultSfmToolsDll(repoRoot),
     phase: section.phase,

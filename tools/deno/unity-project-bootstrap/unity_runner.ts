@@ -81,13 +81,13 @@ export async function detectUnityExe(config: UnityBootstrapConfig): Promise<stri
   );
 }
 
-export async function runSfmRebind(
+async function runSfmJsonCommand(
   config: UnityBootstrapConfig,
   label: string,
-  extraArgs: string[],
+  subcommandArgs: string[],
   signal?: AbortSignal,
 ): Promise<RebindReport> {
-  const args = [config.sfmToolsDll, "unity", "rebind", "--project", config.targetDir, ...extraArgs];
+  const args = [config.sfmToolsDll, ...subcommandArgs];
   if (config.dryRun) args.push("--dry-run");
   const result = await runChecked("dotnet", args, { allowNonZero: true, signal });
   let summary: Record<string, unknown> = {};
@@ -97,6 +97,27 @@ export async function runSfmRebind(
     summary = { rawStdout: result.stdout.slice(0, 2000), rawStderr: result.stderr.slice(0, 2000) };
   }
   return { label, exitCode: result.code, summary };
+}
+
+export function runSfmRebind(
+  config: UnityBootstrapConfig,
+  label: string,
+  extraArgs: string[],
+  signal?: AbortSignal,
+): Promise<RebindReport> {
+  return runSfmJsonCommand(config, label, ["unity", "rebind", "--project", config.targetDir, ...extraArgs], signal);
+}
+
+export function runSfmFixSerializeRefs(
+  config: UnityBootstrapConfig,
+  signal?: AbortSignal,
+): Promise<RebindReport> {
+  return runSfmJsonCommand(
+    config,
+    "fix-serialize-refs",
+    ["unity", "fix-serialize-refs", "--project", config.targetDir],
+    signal,
+  );
 }
 
 export async function runUnityCompile(
