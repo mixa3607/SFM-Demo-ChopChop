@@ -16,7 +16,7 @@ SFM targets **Windows x64 Unity IL2CPP** games on a **Windows + WSL2** host:
 ## Onboarding a game baseline
 
 1. **Configure [`game.yaml`](../game.yaml)**:
-   - Set `game.name`, `game.version`, `game.exeName`, `game.dataDir`, and `game.unityVersion`.
+   - Set `game.name`, `game.version`, `game.exeName`, `game.dataDir`, `game.unityVersion`, and `game.langVersion`.
    - Adjust `mcp.idaPro.url` and `datasets.*` only if your layout differs from the defaults.
 2. **Freeze the original game files** in `original/files/`:
    - Generate `original/manifest.json` with `./original/init-manifest.sh`, define `original/layer.yaml` (see [`original/README.md`](../original/README.md)), and verify with `./original/check.sh`.

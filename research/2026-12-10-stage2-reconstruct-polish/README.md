@@ -66,6 +66,10 @@ Tracks every `class-reconstruct` and `class-polish` batch configuration, outcome
   - 2x `DG/Tweening` (`DOTweenCYInstruction` using public `TweenExtensions` instead of inlined `internal` fields of `DOTween.dll`, `DOTweenModuleUtils` 5-arg `Type.GetMethod`).
   - 3x benign `ambiguity` notes (`AudioConfigurationSO` COMDAT-folded `Priority` getter/setter, `FallCatcher` recovering inlined `Damageable.Kill()`, `MenuSelectionHandler` implicit null-check).
 
-## Note for Next Step (`lowered-cs`)
+## Lowering (`extracted/lowered-cs`)
 
-- *Chop Chop* targets `Unity 2020.3.17f1` (**C# 8.0**), whereas `Sfm.Tools lower` currently targets **C# 9.0** (Unity 2022.3). Review/decide C# 8.0 vs C# 9.0 lowering requirements before running `extracted/lowered-cs`.
+- Added `game.langVersion: "8.0"` to `game.yaml` and generalized `Sfm.Tools lower` (`CSharpLowerService` + version-gated `ISyntaxLoweringPass` passes + `--lang-version`).
+- Materialized via `./extracted/lowered-cs/extract.sh` targeting C# `8.0`:
+  - `Assembly-CSharp`: `passed=true`, 348 files (15 modified: 12 `file-scoped-namespace`, 3 `primary-constructor`), 0 C# 8.0 syntax errors, 0 semantic errors.
+  - `UOP1.StateMachine`: `passed=true`, 14 files (12 modified: 12 `file-scoped-namespace`), 0 C# 8.0 syntax errors, 0 semantic errors.
+- **Stage 2 is 100% complete.**

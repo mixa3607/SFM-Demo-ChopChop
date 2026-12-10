@@ -4,6 +4,7 @@ game:
   exeName: ChopChop
   dataDir: ChopChop_Data
   unityVersion: "2020.3.17f1"
+  langVersion: "8.0"
 
 mcp:
   idaPro:

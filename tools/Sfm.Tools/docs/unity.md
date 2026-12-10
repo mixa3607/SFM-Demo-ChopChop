@@ -1,6 +1,6 @@
 # `unity` — Unity GUID rebinding and log parsing
 
-In-place Unity YAML GUID rebinding and compiler log diagnostics. C# 9.0 syntax lowering lives under [`lower`](lower.md).
+In-place Unity YAML GUID rebinding and compiler log diagnostics. C# syntax lowering lives under [`lower`](lower.md).
 
 ## Commands
 
