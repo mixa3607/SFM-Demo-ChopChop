@@ -72,9 +72,9 @@ flowchart LR
   - `externalPlugins`: non-UPM binary plugins replaced in-place preserving `.dll.meta` (`DOTween.dll`).
 - **Reproducible runner (`unity-project/bootstrap.sh`)**: executes Phases 1–4 against `unityProject.localDir`, leaving the NTFS orphan repo ready for its first compiling commit.
 
-## 6. Prototype Verification (`unity-project-bootstrap`)
+## 6. Promotion & Verification (`unity-project-bootstrap`)
 
-Implemented the prototype Deno tool in [`unity-project-bootstrap/`](unity-project-bootstrap/) (config section `unityProjectBootstrap`, layered via `Sfm.Tools config dump`) and the generic external plugin fetcher in [`vendor/unity-plugins/`](../../vendor/unity-plugins/README.md) (`DOTween.dll` `v1.2.420`, SHA-256 verified).
+Promoted from research to [`tools/deno/unity-project-bootstrap/`](../../tools/deno/unity-project-bootstrap/README.md) with game-specific settings in [`config/unity-project-bootstrap.yaml`](../../config/unity-project-bootstrap.yaml), shared dataset roots (`datasets.exportedProjectDir`, `datasets.loweredRoot`) in [`game.yaml`](../../game.yaml), and external plugin acquisition in [`vendor/unity-plugins/`](../../vendor/unity-plugins/README.md) (`DOTween.dll` `v1.2.420`, SHA-256 verified).
 
 End-to-end execution into `D:\PROJECTS\GITHUB\mixa3607--SFM-Demo-ChopChop`:
 - **Phase 1 (`prepare`, 41s)**: synced 3.5 GB `ExportedProject` + `unity-project/template`, overlaid 347 `Assembly-CSharp` files keeping `.cs.meta` GUIDs (skipped 2: `Assembly-CSharp.csproj`, `Cpp2ILInjected/Cpp2ILHelpers.cs`), installed `UOP1.StateMachine` + `.asmdef`, rebound **167/167** `UOP1.StateMachine.dll` refs (`0 unresolved`, 91 files modified), replaced `DOTween.dll` preserving `.dll.meta`, patched `Packages/manifest.json` (12 UPM packages), removed 7 zero-ref stub DLLs.

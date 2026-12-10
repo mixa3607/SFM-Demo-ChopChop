@@ -1,8 +1,8 @@
-import { parseCommonCli, runCli, withSignalAbort } from "../../../tools/deno/lib/cli.ts";
+import { parseCommonCli, runCli, withSignalAbort } from "../lib/cli.ts";
 import { runUnityBootstrap } from "./bootstrap.ts";
 import { loadConfig } from "./config.ts";
 
-const usage = `Usage: deno run --config ../../../../tools/deno/deno.json --allow-read --allow-write --allow-env --allow-run cli.ts [options]
+const usage = `Usage: deno task run [options]
 
 Bootstrap a standalone Unity Editor project from extracted/unity-assets, extracted/lowered-cs,
 unity-project/template, and vendor/unity-plugins, then resolve UPM packages, rebind plugin GUIDs,

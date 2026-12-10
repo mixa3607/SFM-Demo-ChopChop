@@ -1,7 +1,5 @@
 unityProjectBootstrap:
   targetDir: null
-  exportedProjectDir: extracted/unity-assets/output/unity-project/ExportedProject
-  loweredRoot: extracted/lowered-cs/output
   templateDir: unity-project/template
   primaryAssembly: Assembly-CSharp
   primaryAssemblyDest: Assets/Scripts/Assembly-CSharp
@@ -12,9 +10,9 @@ unityProjectBootstrap:
     - obj/**
   packages: {}
   localAssemblies: []
+  externalPlugins: []
   rebindPlugins: []
   removePlugins: []
-  externalPlugins: []
   remapShaders: true
   dummyShaderDirs:
     - Assets/Shader
