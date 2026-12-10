@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: CreditsFinishRollingEvent
   m_EditorClassIdentifier:
-  _guid: f56548c67fade294485faf93a4ba6742
+  _guid: 5dfd331b5c8156147a1ca062f74e1ec1
   description: This event is called when a rolling of an credits finished.

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: Forest
   m_EditorClassIdentifier:
-  _guid: d102ba8fe3b291249aeb9de4b95c1904
+  _guid: 5d95f79521e19ea4da444c96c8344332
   description:
   sceneType: 0
   sceneReference:
-    m_AssetGUID: 64585765faee8c446aef91d5a46a55f9
+    m_AssetGUID: 242a65ce1255c4c4c82d35382345f36d
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 11400000, guid: 8991bc7aa3a1c5c408c578cc48a6e336, type: 2}

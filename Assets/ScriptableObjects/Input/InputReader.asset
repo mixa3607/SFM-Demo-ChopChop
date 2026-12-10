@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f76af4c02a41040f6cb04817d56ac67, type: 3}
   m_Name: InputReader
   m_EditorClassIdentifier:
-  _guid: 945ec0365077176418488737deed54be
+  _guid: 54eb706afd9295b4f95c9a06df1b90e6
   description: Centralised location where all input is read. Any object in need of reading input can reference this SO and just hook into its event delegates.
   _gameStateManager: {fileID: 11400000, guid: 592c6d19bc2380a4683b5f2b8ce37879, type: 2}

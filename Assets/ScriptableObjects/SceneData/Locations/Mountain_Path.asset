@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: Mountain_Path
   m_EditorClassIdentifier:
-  _guid: 23c02ca61c99f4244854ea282a8b86f0
+  _guid: 8df1502540ed63c45a87ec9985783e2b
   description:
   sceneType: 0
   sceneReference:
-    m_AssetGUID: e0e126273a41560478edee1d4da8e864
+    m_AssetGUID: 2da080694a50b024797019f884b935d1
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 11400000, guid: 2e8777dbdcc7f004cb6fd2992319ace2, type: 2}

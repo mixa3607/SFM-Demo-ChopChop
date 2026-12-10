@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: UI Misc Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: UI Misc
-  m_TableCollectionNameGuidString: 457af5455987a4876acc4332c3a761e5
+  m_TableCollectionNameGuidString: 0f5ee44af6ffc47408d387bbce7762c3
   m_Entries:
   - m_Id: 17967341568
     m_Key: Quit_Popup_Title
@@ -277,8 +277,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1621267730345

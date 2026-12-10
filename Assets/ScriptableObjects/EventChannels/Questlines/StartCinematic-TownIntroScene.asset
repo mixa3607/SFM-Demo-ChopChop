@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: StartCinematic-TownIntroScene
   m_EditorClassIdentifier:
-  _guid: 96aceb088027f75418664fec5c2e5e78
+  _guid: ac5a820af2bce92478112774daa28988
   description: 'Start the cinematic intro in town. '

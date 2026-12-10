@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 789c1323dd096e34d26ce11c8d3ff137, type: 3}
   m_Name: ColdStartup_Channel
   m_EditorClassIdentifier:
-  _guid: 8ebfc71cf11d0ed48b2207c447690115
+  _guid: d9a213b54211e3a4a9365feb0be571eb
   description: Raised by the EditorInitializer Prefab to notify the SceneLoader that the user has pressed Play in the editor from a Location scene.

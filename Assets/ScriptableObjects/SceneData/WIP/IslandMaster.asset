@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: IslandMaster
   m_EditorClassIdentifier:
-  _guid: 1ff6553b6414ee9458033450beb689e4
+  _guid: a476624e7e055b54095f88d53a9958e3
   description: Just a WIP scene, not used in the game
   sceneType: 0
   sceneReference:

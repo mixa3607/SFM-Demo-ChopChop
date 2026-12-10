@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: SaveSettingsEvent
   m_EditorClassIdentifier:
-  _guid: e6ff8a48cab21e046a6cdb61bab35111
+  _guid: 2d55d97d2e5df4b41a3ab14f07d8b841
   description:

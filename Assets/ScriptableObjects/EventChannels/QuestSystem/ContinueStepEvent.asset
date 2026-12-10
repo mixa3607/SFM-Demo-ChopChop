@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: ContinueStepEvent
   m_EditorClassIdentifier:
-  _guid: 6711182c372e2e94a8bd3fd1868223ec
+  _guid: 971225c02d69e4d4fad6cbc7e7a5b2e0
   description: "Event called when a choice button is clicked with the action \"Continue step\" \nThis event tells the Quest manager to check for for the validity of the step. "

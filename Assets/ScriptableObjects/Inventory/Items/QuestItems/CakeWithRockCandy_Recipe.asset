@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33323182b11cd3107c1ec194e6a8d204, type: 3}
   m_Name: CakeWithRockCandy_Recipe
   m_EditorClassIdentifier:
-  _guid: 3ba31338989564e47ad2cf2c0e694ff3
+  _guid: 19832824bfd475849bdb291a4d0c1ab0
   _name:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 78317786027122688
       m_Key:
@@ -24,7 +24,7 @@ MonoBehaviour:
   _previewImage: {fileID: 21300000, guid: e6ba7d77019f98a4594958678c746d8e, type: 2}
   _description:
     m_TableReference:
-      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+      m_TableCollectionName: GUID:68ade75d99670f04dbe68c1e934409c2
     m_TableEntryReference:
       m_KeyId: 75406938593943552
       m_Key:

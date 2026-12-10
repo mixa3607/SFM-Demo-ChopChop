@@ -12,17 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: Beach
   m_EditorClassIdentifier:
-  _guid: 2f386bbc670c05145834a0f9c7d55798
+  _guid: 022e86d224c18a647bca9b4ae5e56015
   description:
   sceneType: 0
   sceneReference:
-    m_AssetGUID: dfaf60263d5c5dc4e80e2793f4328b32
+    m_AssetGUID: ef5a56b9d9b69404b96f366cbf851b8c
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 11400000, guid: 189bdd1d25863d543aa60b093126f853, type: 2}
   locationName:
     m_TableReference:
-      m_TableCollectionName: GUID:5f392fa78068846188a7ed5595276c8f
+      m_TableCollectionName: GUID:832cfdee071040140a22f8bf501cbffe
     m_TableEntryReference:
       m_KeyId: 10467926016
       m_Key:

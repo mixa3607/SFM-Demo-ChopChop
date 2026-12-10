@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Actors Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: Actors
-  m_TableCollectionNameGuidString: 9c592d2d4c7fc459f94a645873569195
+  m_TableCollectionNameGuidString: 35d815f0357395243bd816a715b7eb89
   m_Entries:
   - m_Id: 87619184212434944
     m_Key: PigChef
@@ -81,8 +81,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1605193945319

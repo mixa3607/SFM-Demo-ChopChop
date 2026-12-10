@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: WhiteboxingMaster_v1
   m_EditorClassIdentifier:
-  _guid: 4620b6ca9d28c0e4ea0cc6e286a66cc8
+  _guid: a9184e7a931c14644a24a6bdb858057c
   description:
   sceneType: 0
   sceneReference:

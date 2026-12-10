@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7dce06aee6952a184a694e6ae260235e, type: 3}
   m_Name: InflictDamageEvent
   m_EditorClassIdentifier:
-  _guid: be921b398c68d450e9e3c55dde697149
+  _guid: abb797db39620674da330ee6f1fb436b
   description:

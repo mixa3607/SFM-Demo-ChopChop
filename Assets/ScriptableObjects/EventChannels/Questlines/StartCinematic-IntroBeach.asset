@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: StartCinematic-IntroBeach
   m_EditorClassIdentifier:
-  _guid: e21b416760b2dd446808e5b73e721fb3
+  _guid: 0be474bc3eeb23044933c8df2742f331
   description: Start the cinematic when Hamlet arrives on the boat

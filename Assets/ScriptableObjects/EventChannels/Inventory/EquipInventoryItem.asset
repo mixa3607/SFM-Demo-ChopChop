@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7464b75d4421aac540e66c5f343ce88e, type: 3}
   m_Name: EquipInventoryItem
   m_EditorClassIdentifier:
-  _guid: 0cef922101fd44b25a2d96f2972d5f50
+  _guid: dc702a72a0a73fb4db89e6882afa2043
   description:

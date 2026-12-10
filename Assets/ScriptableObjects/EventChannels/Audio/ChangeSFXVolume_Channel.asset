@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f1fdb86e4c0896f62e19d35e5ba443d, type: 3}
   m_Name: ChangeSFXVolume_Channel
   m_EditorClassIdentifier:
-  _guid: 4f26356559fe2254fb6d1f23601bd896
+  _guid: 4a91e65eb77422541adcde5c2384c2a6
   description:

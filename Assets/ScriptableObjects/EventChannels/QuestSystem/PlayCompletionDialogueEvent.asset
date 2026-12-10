@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: PlayCompletionDialogueEvent
   m_EditorClassIdentifier:
-  _guid: dc2da1754c28ab9499cb6c7d72465e69
+  _guid: c3f3a9711916ffe4795e8fa33dc6eb9c
   description:

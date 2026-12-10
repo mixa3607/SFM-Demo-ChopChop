@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e67c8036a34c87a1149938983b938e26, type: 3}
   m_Name: GameplayCameraTransform
   m_EditorClassIdentifier:
-  _guid: bc205269957643647a8b5f98f028f9fb
+  _guid: 2a91dbfa0b6d1f346896b5da0f2022e5
   description: Transform of the GameplayCamera. The CameraSystem provides this in its OnEnable.
   isSet: 0
   _value: {fileID: 0}

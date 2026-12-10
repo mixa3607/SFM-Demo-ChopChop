@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 789c1323dd096e34d26ce11c8d3ff137, type: 3}
   m_Name: LoadMenu_Channel
   m_EditorClassIdentifier:
-  _guid: 33cec85652903d245b99985f9cec9841
+  _guid: 8c400d30e438e0542a3cdf189fc5bebf
   description: Raised to request the loading of a new Menu scene, when going back to Main Menu or when the game moves from initiatlization to Main Menu at the beginning

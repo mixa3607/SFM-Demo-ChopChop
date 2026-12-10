@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: OnSceneReady
   m_EditorClassIdentifier:
-  _guid: b729e40fc41dd8b4ea7aaf5c857f7186
+  _guid: 7678c51e37beb9540b1a1f0236fc7457
   description: Raised by the SceneLoader script when the scene is loaded and set active

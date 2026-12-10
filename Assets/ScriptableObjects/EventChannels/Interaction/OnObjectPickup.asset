@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7464b75d4421aac540e66c5f343ce88e, type: 3}
   m_Name: OnObjectPickup
   m_EditorClassIdentifier:
-  _guid: f3027c4528b8e794f940a4696506f0c3
+  _guid: 9c9a0b97bd9cb734d94fa8bfe891eec3
   description:

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c91e15c6470392496dc6e3815ad3303a, type: 3}
   m_Name: ToggleLoadingScreen
   m_EditorClassIdentifier:
-  _guid: ce8db9fc090944349ba225edb81028d4
+  _guid: 5e27fca1a5ae33a4b8c84198fba199fe
   description:

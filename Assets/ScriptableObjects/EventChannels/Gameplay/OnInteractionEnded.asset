@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: OnInteractionEnded
   m_EditorClassIdentifier:
-  _guid: c499d87f35465124f8fb2751b150430d
+  _guid: 62d5543525ead7e4fadf5ed1ff4ada7b
   description:

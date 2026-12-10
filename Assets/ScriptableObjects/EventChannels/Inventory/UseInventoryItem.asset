@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7464b75d4421aac540e66c5f343ce88e, type: 3}
   m_Name: UseInventoryItem
   m_EditorClassIdentifier:
-  _guid: cbe9057614db5422a97c4c250c742f06
+  _guid: 1dfc411ec868b6446a7f7c4456859885
   description:

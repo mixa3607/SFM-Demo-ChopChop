@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Inventory Item Description Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: Inventory Item Description
-  m_TableCollectionNameGuidString: 63bf683e4210c4e48a201dfa773125d5
+  m_TableCollectionNameGuidString: 68ade75d99670f04dbe68c1e934409c2
   m_Entries:
   - m_Id: 24381302830690304
     m_Key: Knife
@@ -141,8 +141,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1605702393274

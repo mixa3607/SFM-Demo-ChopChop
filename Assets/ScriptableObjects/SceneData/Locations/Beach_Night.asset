@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: Beach_Night
   m_EditorClassIdentifier:
-  _guid: 7f8ed3292b055484c81ecef146e54693
+  _guid: 69f1842ba8578a44eb463501b5a69a81
   description:
   sceneType: 1
   sceneReference:
-    m_AssetGUID: 2b208cb05dafb3a4cbeca8c493e4a6e2
+    m_AssetGUID: 6e2aa46bdf4d3c0419e1139971604183
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 11400000, guid: af92cd713d206034a92199fe023ebcbf, type: 2}

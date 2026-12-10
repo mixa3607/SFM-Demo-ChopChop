@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7464b75d4421aac540e66c5f343ce88e, type: 3}
   m_Name: GiveItemEvent
   m_EditorClassIdentifier:
-  _guid: c54b320c4205f1c49b296b878daf2097
+  _guid: d236d8e706cb2ca4ea1634cd26fc5d27
   description:

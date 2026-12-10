@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f1fdb86e4c0896f62e19d35e5ba443d, type: 3}
   m_Name: ChangeMusicVolume_Channel
   m_EditorClassIdentifier:
-  _guid: 13e4f5dfe966e1447ba01306e125c0c0
+  _guid: 12479a61570ca1b4ea68150cccdb1687
   description:

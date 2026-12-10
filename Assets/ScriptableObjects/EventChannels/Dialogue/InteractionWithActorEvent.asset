@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b15317084c83f6b4fc631d9923998711, type: 3}
   m_Name: InteractionWithActorEvent
   m_EditorClassIdentifier:
-  _guid: 5f20ccd3e97527a44a6bf34644f85011
+  _guid: 8c0d2ff1dc513224789a9c94e55b40f0
   description:

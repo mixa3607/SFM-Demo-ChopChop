@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: StartCinematic-SweetDishTasting
   m_EditorClassIdentifier:
-  _guid: 4d7d2082d811bcb44bbbbd181f56c418
+  _guid: 02a188cdc145ca6408d18982bc744ce6
   description: Start the cinematic for sweet dish tasting by the Legendary Chef

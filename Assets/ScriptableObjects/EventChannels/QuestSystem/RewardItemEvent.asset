@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f86896419fdfc55db0e53b8178703161, type: 3}
   m_Name: RewardItemEvent
   m_EditorClassIdentifier:
-  _guid: adbab396c0719094cb093a5c0f710083
+  _guid: 4d67bdc1708fcaa439b72675e51fbf96
   description:

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b15317084c83f6b4fc631d9923998711, type: 3}
   m_Name: StartTalking
   m_EditorClassIdentifier:
-  _guid: bff3df361fa61684386f84b5b062875a
+  _guid: d33aeeaf038ebd449a59925324f8c349
   description:

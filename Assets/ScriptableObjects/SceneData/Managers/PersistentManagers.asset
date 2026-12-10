@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eabe205d7ca8625c45e2dc19375c6bd8, type: 3}
   m_Name: PersistentManagers
   m_EditorClassIdentifier:
-  _guid: c2119785ce96367428081d6eee0d932b
+  _guid: 6a901086c29a5b04795e2c66f3842328
   description: The scene that contains all the persistent managers in the game like scene loader and Audio manager etc...
   sceneType: 3
   sceneReference:
-    m_AssetGUID: 969b7f174e8c76843aa3fcdbade0487b
+    m_AssetGUID: a37a97d503c5a654f860366d624f46fb
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 0}

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Scene Names Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: Scene Names
-  m_TableCollectionNameGuidString: 5f392fa78068846188a7ed5595276c8f
+  m_TableCollectionNameGuidString: 832cfdee071040140a22f8bf501cbffe
   m_Entries:
   - m_Id: 10467926016
     m_Key: Beach
@@ -29,8 +29,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1604934374449

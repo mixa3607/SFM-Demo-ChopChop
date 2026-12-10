@@ -2,10 +2,12 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1045 &1
 EditorBuildSettings:
-  serializedVersion: 2
   m_ObjectHideFlags: 0
+  serializedVersion: 2
   m_Scenes:
   - enabled: 1
     path: Assets/Scenes/Initialization.unity
     guid: 60137a954b9900043bbdec7f20407aa0
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: a3623f5cddf7c5e4eb1908417368fdac, type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: d658f48d69800724c8b303d83b674fa9, type: 2}

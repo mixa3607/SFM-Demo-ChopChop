@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: ContinueGameEvent
   m_EditorClassIdentifier:
-  _guid: c6438460769bc46b7a96bd3c7233a68a
+  _guid: c850a63348a4385418f6ef59e494f58a
   description:

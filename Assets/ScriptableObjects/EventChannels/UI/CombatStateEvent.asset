@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c91e15c6470392496dc6e3815ad3303a, type: 3}
   m_Name: CombatStateEvent
   m_EditorClassIdentifier:
-  _guid: 3c3f87199559eb0418616aedad568b71
+  _guid: 09d35a812d89d40459361c05a6395f77
   description:

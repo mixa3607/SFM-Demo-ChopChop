@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: MakeLosingChoiceEvent
   m_EditorClassIdentifier:
-  _guid: 1668df705c9a7a1408c4668ece6b5302
+  _guid: ee824d039ccfb37428754a839747dab0
   description:

@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30b0ee130e4deebca91cc1f0a974c672, type: 3}
   m_Name: SpecialSpoon
   m_EditorClassIdentifier:
-  _guid: 3e353820f321eb9469633db094e0c048
+  _guid: 6bf11de2e0e9bb947b20b74378444715
   _name:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 75396619091959808
       m_Key:
@@ -24,7 +24,7 @@ MonoBehaviour:
   _previewImage: {fileID: 21300000, guid: d9c2bf2078e28b34c9871b92e2643b58, type: 2}
   _description:
     m_TableReference:
-      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+      m_TableCollectionName: GUID:68ade75d99670f04dbe68c1e934409c2
     m_TableEntryReference:
       m_KeyId: 75380578760646656
       m_Key:

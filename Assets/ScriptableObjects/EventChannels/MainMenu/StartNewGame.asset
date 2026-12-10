@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: StartNewGame
   m_EditorClassIdentifier:
-  _guid: 2d8265bc91f6244e49560195fe2ca5e9
+  _guid: b42d330ebe37aad4eafd338c4b108057
   description:

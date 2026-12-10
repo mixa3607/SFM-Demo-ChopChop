@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01fed56c270eb71b6032ee6376c25600, type: 3}
   m_Name: PathTaken
   m_EditorClassIdentifier:
-  _guid: a9ec09853cba047a8a58f5881053cfc6
+  _guid: efdf92f493eeb614b84863bccc61b87c
   description: Contains a reference to the last PathSO taken by the player during gameplay, which is set by LocationExit scripts. It is used by the SpawnSystem to determine the LocationEntrance when spawning the player in a new scene.
   lastPathTaken: {fileID: 0}

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b954ae94ce086d2e0b2293c26983c7ca, type: 3}
   m_Name: EndDialogueEvent
   m_EditorClassIdentifier:
-  _guid: b8f14d59bc3b10e4f9bdf1e65c3c6280
+  _guid: 2bc6fc461efca85459e977906b2f2ca7
   description:

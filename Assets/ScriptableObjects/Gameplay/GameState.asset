@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9be37ae8fd8ccc722575650eabcf80e1, type: 3}
   m_Name: GameState
   m_EditorClassIdentifier:
-  _guid: 159f9c22d98e249ceb08f2c5de2311a4
+  _guid: 592c6d19bc2380a4683b5f2b8ce37879
   description: Holds the current game state, and fires an event to notify when Combat state is entered or left
   _currentGameState: 6
   _previousGameState: 0

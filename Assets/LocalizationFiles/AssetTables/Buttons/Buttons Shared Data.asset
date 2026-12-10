@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Buttons Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: Buttons
-  m_TableCollectionNameGuidString: 7e97a5d681d6e4480b18b504a66e69b2
+  m_TableCollectionNameGuidString: fec7f2b87e0e9e94db418f4928728467
   m_Entries:
   - m_Id: 8945393664
     m_Key: Inventory
@@ -25,8 +25,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1606906671726

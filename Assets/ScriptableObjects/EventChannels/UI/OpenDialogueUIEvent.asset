@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97fb239cc216f549c6b9507b2f90ecb9, type: 3}
   m_Name: OpenDialogueUIEvent
   m_EditorClassIdentifier:
-  _guid: d987db4881d794f2da0013a89588d890
+  _guid: 5caa797d216ac644dacde33e97f73fb1
   description:

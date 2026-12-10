@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7464b75d4421aac540e66c5f343ce88e, type: 3}
   m_Name: AddInventoryItemEvent
   m_EditorClassIdentifier:
-  _guid: 582b52ca2b84a41528fe274eea1ced6a
+  _guid: 702ab7a6c62be4f44a73eac6cd01a081
   description:

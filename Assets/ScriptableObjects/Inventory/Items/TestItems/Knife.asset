@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30b0ee130e4deebca91cc1f0a974c672, type: 3}
   m_Name: Knife
   m_EditorClassIdentifier:
-  _guid: ad74ee36e7b46fa418ce40cece6b730d
+  _guid: 7325ba96bea0524439c888eecf34df01
   _name:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 24397351017934848
       m_Key:
@@ -24,7 +24,7 @@ MonoBehaviour:
   _previewImage: {fileID: 21300000, guid: 3bca6e1c8f59ee343a87dd0d993fb432, type: 2}
   _description:
     m_TableReference:
-      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+      m_TableCollectionName: GUID:68ade75d99670f04dbe68c1e934409c2
     m_TableEntryReference:
       m_KeyId: 24381302830690304
       m_Key:

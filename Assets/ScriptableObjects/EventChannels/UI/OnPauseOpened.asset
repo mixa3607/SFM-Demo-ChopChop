@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c91e15c6470392496dc6e3815ad3303a, type: 3}
   m_Name: OnPauseOpened
   m_EditorClassIdentifier:
-  _guid: 995da9391d4589044a8819eeb09bab8f
+  _guid: a9b3032582e0c1149bf82b5941ead488
   description:

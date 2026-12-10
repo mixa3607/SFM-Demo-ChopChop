@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c01974f846b0dc15ed92e61c545ea60, type: 3}
   m_Name: ToggleInteractUI
   m_EditorClassIdentifier:
-  _guid: 818cc55cb05226248bdb15ace58eab84
+  _guid: b5c33662f55cdc04b9557c03767d8879
   description:

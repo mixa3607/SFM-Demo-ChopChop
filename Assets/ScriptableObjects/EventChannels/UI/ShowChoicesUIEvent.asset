@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 084d936c63f3e146b8a18b1e970a1308, type: 3}
   m_Name: ShowChoicesUIEvent
   m_EditorClassIdentifier:
-  _guid: a4e5e48a0f3430c4197b317e650727c6
+  _guid: d4e385245d469e74a9077f17c72f4614
   description:

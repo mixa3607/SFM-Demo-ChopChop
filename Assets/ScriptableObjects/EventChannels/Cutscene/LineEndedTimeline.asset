@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: LineEndedTimeline
   m_EditorClassIdentifier:
-  _guid: 8c589a71a937d334db35937f7b5bb25e
+  _guid: 6fbe7628da333d24fb23e51dd327adfc
   description:

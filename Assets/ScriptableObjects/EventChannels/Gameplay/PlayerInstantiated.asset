@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b757958e35a3f9feea090e55ab4bc852, type: 3}
   m_Name: PlayerInstantiated
   m_EditorClassIdentifier:
-  _guid: 2723b3f59f7ede3498fe7e385d2bb6ee
+  _guid: c74f6d9cef0aa6b4aad966ec69bca346
   description: Raised by the SpawnSystem each time the player is instantiated, including after changing location.

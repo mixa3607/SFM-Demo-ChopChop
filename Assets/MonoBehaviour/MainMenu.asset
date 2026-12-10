@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a567d92960c12f68ddcd2fbc14e5587, type: 3}
   m_Name: MainMenu
   m_EditorClassIdentifier:
-  _guid: 431ff81b74b48fb4d9301fb76ca633dd
+  _guid: 2dbdd00615a48b8468060eda9c5559b8
   description: Main/title menu, the only menu that exists as a standalone scene
   sceneType: 1
   sceneReference:
-    m_AssetGUID: df490f8a21305b549b67b8301af79724
+    m_AssetGUID: 04668ffa3bdb39941bfdcd517e1ab231
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 11400000, guid: abf31e1bb887591439cc2b8982b566ac, type: 2}

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceabc58c7b4e60393a54cbaa7c476a4f, type: 3}
   m_Name: PlaySFX_Channel
   m_EditorClassIdentifier:
-  _guid: c3c796b7c31ad3647a3fbae42e74764e
+  _guid: ce7d5e7e6120c5f488323d527cfe2d49
   description: SFX request travel on this channel. The AudioManager will pick them up and activate as many SoundEmitters from the pool as needed to play all the sounds that make the AudioCue requested in the event.

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: Town_Inner
   m_EditorClassIdentifier:
-  _guid: 57fc3dc5008bccc48a36cfc0e7fbcaaf
+  _guid: a391a9409ea36144cb82db33ecc0a3db
   description:
   sceneType: 0
   sceneReference:
-    m_AssetGUID: c5d9eca142485be458a92b89d3b36aa3
+    m_AssetGUID: 193c7109f0cb7094b93c2dada9d9fdb6
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 11400000, guid: c66b13e00d903424cb1b7cccc0eea977, type: 2}

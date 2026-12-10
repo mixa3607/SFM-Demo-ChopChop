@@ -1325,7 +1325,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   m_StringReference:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 0
       m_Key:
@@ -2247,7 +2247,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   m_StringReference:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 0
       m_Key:
@@ -3169,7 +3169,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   m_StringReference:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 0
       m_Key:
@@ -4091,7 +4091,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   m_StringReference:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 0
       m_Key:

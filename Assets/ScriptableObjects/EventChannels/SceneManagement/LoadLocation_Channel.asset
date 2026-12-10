@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 789c1323dd096e34d26ce11c8d3ff137, type: 3}
   m_Name: LoadLocation_Channel
   m_EditorClassIdentifier:
-  _guid: 00e3063edc5902e40832ea618644c597
+  _guid: 2c9134ca29b419644a794b41f99e7ac0
   description: Raised to request the loading of a new Location scene. Usually as a result of the player entering a trigger to move to another location.

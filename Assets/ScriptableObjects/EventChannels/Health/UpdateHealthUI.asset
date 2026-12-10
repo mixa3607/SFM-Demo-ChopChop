@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: UpdateHealthUI
   m_EditorClassIdentifier:
-  _guid: 2447a760b3f9f134f8730aa53c8d2ece
+  _guid: f09f2b6846a1e7143bb154fb4ff6ccbe
   description: Invoked by the player's Damageable, listened to by the Health UI

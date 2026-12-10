@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: StartCinematic-RockCandyDiscovery
   m_EditorClassIdentifier:
-  _guid: 55a094475072c3f41a9486b51518b790
+  _guid: a020b043dbc2e5640bf0502382c3f933
   description: Start the cinematic for the discovery of the Rock candy recipe

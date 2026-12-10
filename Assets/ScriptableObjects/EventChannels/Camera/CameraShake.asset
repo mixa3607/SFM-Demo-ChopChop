@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: CameraShake
   m_EditorClassIdentifier:
-  _guid: 3d8e5223e1e74274cbb375151106b21e
+  _guid: c4af59d2344a27c4ca871a5d78bbfa4e
   description: Event used to request a camera shake to the CameraManager. Usually fired during combat.

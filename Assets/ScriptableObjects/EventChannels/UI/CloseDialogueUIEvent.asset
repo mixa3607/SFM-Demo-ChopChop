@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: CloseDialogueUIEvent
   m_EditorClassIdentifier:
-  _guid: 53a7f1f01ef364704b1d45d01f2421ae
+  _guid: 10cddd52d3bc32f42be62a08bade21d4
   description:

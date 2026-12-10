@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30b0ee130e4deebca91cc1f0a974c672, type: 3}
   m_Name: SweetCream_Dish
   m_EditorClassIdentifier:
-  _guid: a1dd9032c3fc6584e9cb301e6e2a6f83
+  _guid: 1473edac3913d634bb6ef332d23b6890
   _name:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 75359460435812352
       m_Key:
@@ -24,7 +24,7 @@ MonoBehaviour:
   _previewImage: {fileID: 21300000, guid: 23212f306cbe91148858a9305c7b11b1, type: 2}
   _description:
     m_TableReference:
-      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+      m_TableCollectionName: GUID:68ade75d99670f04dbe68c1e934409c2
     m_TableEntryReference:
       m_KeyId: 75343367067525120
       m_Key:

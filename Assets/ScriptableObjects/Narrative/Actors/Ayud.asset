@@ -15,7 +15,7 @@ MonoBehaviour:
   _actorId: 3
   _actorName:
     m_TableReference:
-      m_TableCollectionName: GUID:9c592d2d4c7fc459f94a645873569195
+      m_TableCollectionName: GUID:35d815f0357395243bd816a715b7eb89
     m_TableEntryReference:
       m_KeyId: 87619184212434947
       m_Key:

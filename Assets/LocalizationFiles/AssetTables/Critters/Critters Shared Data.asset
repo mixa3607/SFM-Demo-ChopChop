@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Critters Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: Critters
-  m_TableCollectionNameGuidString: 753c1cc38ecdc5a4b93227e74555c8d7
+  m_TableCollectionNameGuidString: 26c90196b050497459aa91e472bd3152
   m_Entries:
   - m_Id: 8129245184
     m_Key: PlantCritter
@@ -33,8 +33,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1610381038103

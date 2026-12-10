@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7464b75d4421aac540e66c5f343ce88e, type: 3}
   m_Name: CookRecipe
   m_EditorClassIdentifier:
-  _guid: 1a56201d2b4714889a387c20fbd8f3e8
+  _guid: 1628300d6a13bdc43aae0e889f5cec4a
   description:

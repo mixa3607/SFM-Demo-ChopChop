@@ -159,6 +159,6 @@ MonoBehaviour:
   _managersScene: {fileID: 11400000, guid: 9627254119999ed4aae201335b30b768, type: 2}
   _menuToLoad: {fileID: 11400000, guid: 68e0df77b58c49c4b8cc777134d71fed, type: 2}
   _menuLoadChannel:
-    m_AssetGUID: 33cec85652903d245b99985f9cec9841
+    m_AssetGUID: 8c400d30e438e0542a3cdf189fc5bebf
     m_SubObjectName:
     m_SubObjectType:

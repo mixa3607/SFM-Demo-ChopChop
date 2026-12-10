@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f1fdb86e4c0896f62e19d35e5ba443d, type: 3}
   m_Name: ChangeMasterVolume_Channel
   m_EditorClassIdentifier:
-  _guid: ac033eaf5f8c5154e8df7c10fe3755ad
+  _guid: 8942c8cb6c0efd44b94820718bc39278
   description:

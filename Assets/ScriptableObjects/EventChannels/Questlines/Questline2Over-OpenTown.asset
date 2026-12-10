@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: Questline2Over-OpenTown
   m_EditorClassIdentifier:
-  _guid: 06bfba944ebe3bb4d9d37466efd64707
+  _guid: f849f811d1ecca944bb1a1b5d06ccdb3
   description: 'At the end of questline 2 the doors to town that were closed until that point, open. '

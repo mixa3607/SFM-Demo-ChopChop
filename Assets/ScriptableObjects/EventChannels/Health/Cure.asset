@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7dce06aee6952a184a694e6ae260235e, type: 3}
   m_Name: Cure
   m_EditorClassIdentifier:
-  _guid: de4a39f85969d44cba990125224ff7ef
+  _guid: b0bba96119813ca46ada6d4598947156
   description: Damageable listens to this to restore the health of the player when eating food

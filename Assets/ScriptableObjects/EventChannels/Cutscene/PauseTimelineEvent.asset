@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: PauseTimelineEvent
   m_EditorClassIdentifier:
-  _guid: 9b0fb5f181adc6b4ca020743fed6c020
+  _guid: 5048194b57ecd194a894762b2b3780a0
   description:

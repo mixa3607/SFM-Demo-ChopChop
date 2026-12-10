@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bc647ae6eaf34cd43017bafdb6b5f54, type: 3}
   m_Name: Gameplay
   m_EditorClassIdentifier:
-  _guid: a9c92d087d242344388972b3d1c4aaae
+  _guid: 9efd5100f66d6ea449208171b84be97b
   description: Gameplay elements including UI and inventory manager
   sceneType: 4
   sceneReference:
-    m_AssetGUID: 9a863f9bc60514821bc17f41d9f0162c
+    m_AssetGUID: 8c6429eeb8bbd2a48b3b4902ecd41290
     m_SubObjectName:
     m_SubObjectType:
   musicTrack: {fileID: 0}

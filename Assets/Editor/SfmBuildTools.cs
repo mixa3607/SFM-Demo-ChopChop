@@ -6,6 +6,7 @@ using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.Localization.Settings;
 using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
@@ -125,8 +126,11 @@ public static class SfmBuildTools
         }
         Debug.Log($"[SfmAudit] AnimationClips checked: {clipCount}, unresolvedBlendShapeBindings={unresolvedBsClips}");
 
-        // 3. Audit all enabled scenes in EditorBuildSettings
-        var scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+        // 3. Audit all scenes under Assets/Scenes (covers both EditorBuildSettings and Addressables scenes)
+        var scenes = AssetDatabase.FindAssets("t:Scene", new[] { "Assets/Scenes" })
+            .Select(AssetDatabase.GUIDToAssetPath)
+            .OrderBy(p => p, StringComparer.Ordinal)
+            .ToArray();
         int totalMissingScripts = 0;
         int totalBadRenderers = 0;
         int totalUnbakedProbes = 0;
@@ -335,6 +339,11 @@ internal static class SfmPlayModeSmokeRunner
     private static string[] _sceneNames;
     private static int _sceneIndex = -1;
     private static int _framesInScene;
+    private static int _framesAfterBoot;
+    private static int _framesAfterGameplay;
+    private static double _phaseStartTime;
+    private static int _phase; // 0 = MainMenu boot, 1 = Gameplay + initial Location
+    private static string _expectedLocationName;
     private static int _sceneExceptions;
     private static int _sceneErrors;
     private static int _customFailures;
@@ -390,6 +399,11 @@ internal static class SfmPlayModeSmokeRunner
             .ToArray();
         _sceneIndex = 0;
         _framesInScene = 0;
+        _framesAfterBoot = 0;
+        _framesAfterGameplay = 0;
+        _phase = 0;
+        _expectedLocationName = null;
+        _phaseStartTime = EditorApplication.timeSinceStartup;
         _sceneExceptions = 0;
         _sceneErrors = 0;
         _customFailures = 0;
@@ -432,7 +446,58 @@ internal static class SfmPlayModeSmokeRunner
 
     private static void RunCustomSubsystemChecks()
     {
-        // Add game-specific runtime checks here (save/load roundtrip, prefab instantiation, etc.).
+        var initOp = LocalizationSettings.InitializationOperation;
+        if (!initOp.IsDone)
+        {
+            throw new Exception("LocalizationSettings.InitializationOperation did not complete.");
+        }
+
+        var available = LocalizationSettings.AvailableLocales;
+        if (available == null || available.Locales == null || available.Locales.Count == 0)
+        {
+            throw new Exception("LocalizationSettings.AvailableLocales is null or empty.");
+        }
+
+        var selected = LocalizationSettings.SelectedLocale;
+        if (selected == null)
+        {
+            throw new Exception("LocalizationSettings.SelectedLocale is null.");
+        }
+
+        var localized = LocalizationSettings.StringDatabase.GetLocalizedString("Buttons", "Inventory");
+        if (string.IsNullOrEmpty(localized) || localized.StartsWith("No translation found", StringComparison.Ordinal))
+        {
+            throw new Exception($"LocalizedString lookup failed for Buttons/Inventory: '{localized}'");
+        }
+
+        Debug.Log($"[SfmSmoke] Localization OK: locales={available.Locales.Count}, selected={selected.Identifier.Code}, sample(Buttons/Inventory)='{localized}'");
+    }
+
+    private static bool TryTriggerInitialLocationLoad(out string locationName)
+    {
+        locationName = null;
+        var loadLocation = AssetDatabase.LoadAssetAtPath<LoadEventChannelSO>(
+            "Assets/ScriptableObjects/EventChannels/SceneManagement/LoadLocation_Channel.asset");
+        var initialLocation = AssetDatabase.LoadAssetAtPath<GameSceneSO>(
+            "Assets/ScriptableObjects/SceneData/Locations/Beach.asset");
+        if (loadLocation == null || initialLocation == null)
+        {
+            Debug.Log("[SfmSmoke] Missing LoadLocation_Channel or Beach location asset.");
+            return false;
+        }
+
+        locationName = initialLocation.name;
+        Debug.Log($"[SfmSmoke] Triggering LoadLocation -> '{locationName}' via Addressables...");
+        loadLocation.RaiseEvent(initialLocation, showLoadingScreen: false);
+        return true;
+    }
+
+    private static void FinishSmokeTest(int loadedCount)
+    {
+        Debug.Log($"[SfmSmoke] SUMMARY: scenes={loadedCount}, customFailures={_customFailures}, totalExceptions={_totalExceptions}, totalErrors={_totalErrors}");
+        EditorApplication.update -= OnUpdate;
+        Application.logMessageReceived -= OnLogMessage;
+        EditorApplication.ExitPlaymode();
     }
 
     private static void OnUpdate()
@@ -441,50 +506,93 @@ internal static class SfmPlayModeSmokeRunner
             return;
 
         _framesInScene++;
-        if (!_customChecksRun && _framesInScene >= 5)
+        var elapsedSec = EditorApplication.timeSinceStartup - _phaseStartTime;
+
+        var loadedCount = SceneManager.sceneCount;
+        var loadedNames = new string[loadedCount];
+        var readyNames = new System.Collections.Generic.List<string>(loadedCount);
+        for (int i = 0; i < loadedCount; i++)
         {
-            _customChecksRun = true;
-            try
+            var scene = SceneManager.GetSceneAt(i);
+            loadedNames[i] = scene.name;
+            if (scene.isLoaded)
+                readyNames.Add(scene.name);
+        }
+
+        if (_phase == 0)
+        {
+            bool scenesReady = readyNames.Contains("PersistentManagers")
+                && readyNames.Contains("MainMenu")
+                && SceneManager.GetActiveScene().name == "MainMenu";
+            bool locReady = LocalizationSettings.InitializationOperation.IsDone;
+            bool bootComplete = scenesReady && locReady;
+
+            if (!bootComplete && elapsedSec < 20.0)
+                return;
+
+            if (bootComplete)
             {
-                RunCustomSubsystemChecks();
+                _framesAfterBoot++;
+                if (_framesAfterBoot < 30)
+                    return;
             }
-            catch (Exception ex)
+
+            if (!_customChecksRun)
+            {
+                _customChecksRun = true;
+                try
+                {
+                    RunCustomSubsystemChecks();
+                }
+                catch (Exception ex)
+                {
+                    _customFailures++;
+                    Debug.Log($"[SfmSmoke] Custom subsystem check FAILED: {ex.GetType().Name}: {ex.Message}");
+                }
+            }
+
+            Debug.Log($"[SfmSmoke] Phase 0 (MainMenu boot): frames={_framesInScene}, elapsed={elapsedSec:F2}s, bootComplete={bootComplete}, loadedScenes=[{string.Join(", ", loadedNames)}], exceptions={_sceneExceptions}, errors={_sceneErrors}");
+            if (!bootComplete)
             {
                 _customFailures++;
-                Debug.Log($"[SfmSmoke] Custom subsystem check FAILED: {ex.GetType().Name}: {ex.Message}");
+                FinishSmokeTest(loadedCount);
+                return;
             }
-        }
 
-        if (_framesInScene < 12)
-            return;
+            if (!TryTriggerInitialLocationLoad(out _expectedLocationName))
+            {
+                _customFailures++;
+                FinishSmokeTest(loadedCount);
+                return;
+            }
 
-        Debug.Log($"[SfmSmoke] Scene [{_sceneIndex + 1}/{_sceneNames.Length}] '{_sceneNames[_sceneIndex]}': frames={_framesInScene}, exceptions={_sceneExceptions}, errors={_sceneErrors}");
-
-        _sceneIndex++;
-        _framesInScene = 0;
-        _sceneExceptions = 0;
-        _sceneErrors = 0;
-
-        if (_sceneIndex >= _sceneNames.Length)
-        {
-            Debug.Log($"[SfmSmoke] SUMMARY: scenes={_sceneNames.Length}, customFailures={_customFailures}, totalExceptions={_totalExceptions}, totalErrors={_totalErrors}");
-            EditorApplication.update -= OnUpdate;
-            Application.logMessageReceived -= OnLogMessage;
-            EditorApplication.ExitPlaymode();
+            _phase = 1;
+            _phaseStartTime = EditorApplication.timeSinceStartup;
             return;
         }
 
-        try
+        // Phase 1: wait for Gameplay + initial location scene to finish loading (and MainMenu to unload).
+        bool gameplayReady = readyNames.Contains("PersistentManagers")
+            && readyNames.Contains("Gameplay")
+            && readyNames.Contains(_expectedLocationName)
+            && !loadedNames.Contains("MainMenu")
+            && SceneManager.GetActiveScene().name == _expectedLocationName;
+
+        if (!gameplayReady && elapsedSec < 20.0)
+            return;
+
+        if (gameplayReady)
         {
-            SceneManager.LoadScene(_sceneNames[_sceneIndex], LoadSceneMode.Single);
+            _framesAfterGameplay++;
+            if (_framesAfterGameplay < 30)
+                return;
         }
-        catch (Exception ex)
-        {
-            _sceneExceptions++;
-            _totalExceptions++;
+
+        Debug.Log($"[SfmSmoke] Phase 1 (Gameplay + Location): elapsed={elapsedSec:F2}s, gameplayReady={gameplayReady}, expected='{_expectedLocationName}', loadedScenes=[{string.Join(", ", loadedNames)}], exceptions={_totalExceptions}, errors={_totalErrors}");
+        if (!gameplayReady)
             _customFailures++;
-            Debug.Log($"[SfmSmoke] LoadScene('{_sceneNames[_sceneIndex]}') threw: {ex.GetType().Name}: {ex.Message}");
-        }
+
+        FinishSmokeTest(loadedCount);
     }
 
     private static void CleanupAndExit()

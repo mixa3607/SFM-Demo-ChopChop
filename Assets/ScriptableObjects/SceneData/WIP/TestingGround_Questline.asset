@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d701e77c2eca49e5e5cca303f30bb828, type: 3}
   m_Name: TestingGround_Questline
   m_EditorClassIdentifier:
-  _guid: 7713c45402e4e7c4a8ae2d8c3e8689f2
+  _guid: b981671b9ad085348a7b39158dcfa938
   description: Just a WIP scene, not used in the game
   sceneType: 0
   sceneReference:

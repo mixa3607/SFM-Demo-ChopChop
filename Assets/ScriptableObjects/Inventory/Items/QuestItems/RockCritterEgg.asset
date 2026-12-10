@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30b0ee130e4deebca91cc1f0a974c672, type: 3}
   m_Name: RockCritterEgg
   m_EditorClassIdentifier:
-  _guid: f14caff5e16bd4a48b45e4a2c5a0fc86
+  _guid: faeccfc36aaaa96489a86112c4ec8f12
   _name:
     m_TableReference:
-      m_TableCollectionName: GUID:41b74adf4121a468e9dbe8958eb2f813
+      m_TableCollectionName: GUID:5d20322e7f71e254591d9c76bd2bde18
     m_TableEntryReference:
       m_KeyId: 68473605157519360
       m_Key:
@@ -24,7 +24,7 @@ MonoBehaviour:
   _previewImage: {fileID: 21300000, guid: 41e0652b2b547744eb4d8d8fa552c69b, type: 2}
   _description:
     m_TableReference:
-      m_TableCollectionName: GUID:63bf683e4210c4e48a201dfa773125d5
+      m_TableCollectionName: GUID:68ade75d99670f04dbe68c1e934409c2
     m_TableEntryReference:
       m_KeyId: 68458788392763392
       m_Key:

@@ -147,8 +147,7 @@ MonoBehaviour:
       m_Items: []
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
         m_Entries: 00e06ffe2fc4880000e0ef90f3c4880000e06f6acccc8800

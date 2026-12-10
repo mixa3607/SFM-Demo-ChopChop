@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: DeathEvent
   m_EditorClassIdentifier:
-  _guid: 0a29544909be226418bc1677ec369790
+  _guid: 9f406103d02a90943b5a59ef15c707c6
   description: Player's Damageable broadcasts here when it dies

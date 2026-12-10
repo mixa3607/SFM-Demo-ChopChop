@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: Questline5-DecideOnDishes
   m_EditorClassIdentifier:
-  _guid: fb76ddbd39bb6c645a2927d483102f18
+  _guid: d9b620c18934dd448a420c03d8ba32da
   description: 'When Hamlet meets the Bard Hare, he decides on preparing one of two dishes '

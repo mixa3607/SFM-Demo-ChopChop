@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: PlayIncompleteDialogue
   m_EditorClassIdentifier:
-  _guid: fcc99784052e5cc469b8c22c0674b051
+  _guid: a6eb72541dd35594cb3a64e4a29cc90f
   description:

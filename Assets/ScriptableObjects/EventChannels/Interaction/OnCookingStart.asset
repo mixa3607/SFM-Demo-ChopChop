@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: OnCookingStart
   m_EditorClassIdentifier:
-  _guid: 146c579dca5c2f248a607ef66a36d765
+  _guid: d4ee4232c9c0b0f42adc8cd9ba8fd8ff
   description:

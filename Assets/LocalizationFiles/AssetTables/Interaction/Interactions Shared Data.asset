@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Interactions Shared Data
   m_EditorClassIdentifier:
   m_TableCollectionName: Interactions
-  m_TableCollectionNameGuidString: aa5b18277a15a4113950a3cc2f1e9909
+  m_TableCollectionNameGuidString: 439161140c9ef8641a67d6116d149c42
   m_Entries:
   - m_Id: 7179591680
     m_Key: Open_Inventory
@@ -45,8 +45,7 @@ MonoBehaviour:
     id: 0
   references:
     version: 1
-    RefIds:
-    - rid: 0
+    00000000:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1607347476524

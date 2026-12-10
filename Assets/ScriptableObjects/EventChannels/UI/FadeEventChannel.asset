@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2095936922e557b0fe4ca1eedf18ed4, type: 3}
   m_Name: FadeEventChannel
   m_EditorClassIdentifier:
-  _guid: b40bb60f3ca40164e9d7acc6992bae10
+  _guid: d8d65ea4d9203c54c92c97ecbf746021
   description:

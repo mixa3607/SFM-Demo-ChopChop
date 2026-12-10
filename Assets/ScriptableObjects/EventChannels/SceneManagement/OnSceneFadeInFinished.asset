@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceed16c9be8d7880993e75fedd3618fa, type: 3}
   m_Name: OnSceneFadeInFinished
   m_EditorClassIdentifier:
-  _guid: 6e8dd814d5b45bc43bf37a03e1ac9fa8
+  _guid: 11c8a5fef4394cb47b49ebef9a3a69ac
   description: Raised when a new scene has been loaded, and the fade in animation is complete

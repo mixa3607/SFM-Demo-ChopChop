@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 60c7506f9989b3da024f498de1e48f89, type: 3}
   m_Name: Q1-QL3
   m_EditorClassIdentifier:
-  _guid: ab3f2908dac817843be7d9eb8276671f
+  _guid: b484422fcf852d64e886ab8736e24973
   _idQuest: 1
   _steps:
   - {fileID: 11400000, guid: 60db961a3637d9f4b882c67fc4032b90, type: 2}

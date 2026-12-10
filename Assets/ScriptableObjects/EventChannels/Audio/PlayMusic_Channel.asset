@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceabc58c7b4e60393a54cbaa7c476a4f, type: 3}
   m_Name: PlayMusic_Channel
   m_EditorClassIdentifier:
-  _guid: 51854f522e1d88442a90b878b27ea839
+  _guid: c5ccc65eb90c189439e15a8eed937829
   description: Requests to play a song travel on this channel. The AudioManager picks them up and fades in the new song.
