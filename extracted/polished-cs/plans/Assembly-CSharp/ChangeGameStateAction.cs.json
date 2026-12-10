@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChangeGameStateAction",
+      "name": "ChangeGameStateAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine action that transitions the shared GameStateSO, registering or clearing the owning state machine\u0027s transform as a combat alert enemy."
+    },
+    {
+      "target": "method",
+      "type": "ChangeGameStateAction",
+      "name": null,
+      "method": "ChangeState",
+      "parameterTypes": [],
+      "summary": "For Combat adds this transform as an alert enemy, for Gameplay removes it, and otherwise delegates to GameStateSO.UpdateGameState."
+    }
+  ]
+}

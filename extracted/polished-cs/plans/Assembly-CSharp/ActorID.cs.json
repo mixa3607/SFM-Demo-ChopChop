@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ActorID",
+      "name": "ActorID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies the speaking actor of a dialogue line; serialized on ActorSO and parsed by name from comment text in Line.SetActor."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioManager",
+      "name": "AudioManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central audio service that pools SoundEmitters, routes SFX/music play requests from channel events, and maps normalized volumes (0..1) to AudioMixer decibel parameters."
+    },
+    {
+      "target": "field",
+      "type": "AudioManager",
+      "name": "_pool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emitter pool from which every SFX/music SoundEmitter is requested and later returned."
+    },
+    {
+      "target": "field",
+      "type": "AudioManager",
+      "name": "_soundEmitterVault",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the emitters spawned per AudioCueKey so looping cues can be finished or stopped later."
+    },
+    {
+      "target": "field",
+      "type": "AudioManager",
+      "name": "_musicSoundEmitter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single emitter reserved for the currently playing music track; null when no track is active."
+    },
+    {
+      "target": "method",
+      "type": "AudioManager",
+      "name": null,
+      "method": "SetGroupVolume",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "summary": "Converts a normalized 0..1 volume into mixer decibels via (v - 1) * 80 and logs an error if the mixer parameter is missing."
+    },
+    {
+      "target": "method",
+      "type": "AudioManager",
+      "name": null,
+      "method": "GetGroupVolume",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Inverse of SetGroupVolume, converting the mixer\u0027s decibel value back to a normalized 0..1 volume."
+    },
+    {
+      "target": "method",
+      "type": "AudioManager",
+      "name": null,
+      "method": "PlayMusicTrack",
+      "parameterTypes": [
+        "AudioCueSO",
+        "AudioConfigurationSO",
+        "UnityEngine.Vector3"
+      ],
+      "summary": "Starts a new music track, crossfading out the previous one over 2 seconds; returns Invalid because music is not tracked in the cue vault."
+    },
+    {
+      "target": "method",
+      "type": "AudioManager",
+      "name": null,
+      "method": "TimelineInterruptsMusic",
+      "parameterTypes": [],
+      "summary": "Public hook for timeline/sequence events to cut the currently playing music immediately."
+    },
+    {
+      "target": "method",
+      "type": "AudioManager",
+      "name": null,
+      "method": "StopAndCleanEmitter",
+      "parameterTypes": [
+        "SoundEmitter"
+      ],
+      "summary": "Unsubscribes the finish callback (unless looping), stops the emitter, and returns it to the pool."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShakeCamAction",
+      "name": "ShakeCamAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that triggers the camera shake by raising the VoidEventChannelSO supplied by its ShakeCamActionSO origin."
+    },
+    {
+      "target": "method",
+      "type": "ShakeCamAction",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Fires the origin SO\u0027s camera shake event channel when the state is entered."
+    }
+  ]
+}

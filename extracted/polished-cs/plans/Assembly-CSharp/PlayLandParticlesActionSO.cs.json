@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayLandParticlesActionSO",
+      "name": "PlayLandParticlesActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that creates the PlayLandParticlesAction which emits land-dust particles scaled by fall distance."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "UIInventoryInspector",
+      "method": "FillInspector",
+      "parameterTypes": [
+        "ItemSO",
+        "bool[]"
+      ],
+      "old": "gameObject2",
+      "new": "recipeIngredientsObject",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInventoryInspector",
+      "name": "UIInventoryInspector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector panel that fills item details and conditionally shows the recipe ingredients section, toggled by UIInventory when an item is selected."
+    },
+    {
+      "target": "method",
+      "type": "UIInventoryInspector",
+      "name": null,
+      "method": "FillInspector",
+      "parameterTypes": [
+        "ItemSO",
+        "bool[]"
+      ],
+      "summary": "Fills the item description and shows the ingredients panel only for cookable items when an ingredient availability array is provided, hiding it otherwise."
+    }
+  ]
+}

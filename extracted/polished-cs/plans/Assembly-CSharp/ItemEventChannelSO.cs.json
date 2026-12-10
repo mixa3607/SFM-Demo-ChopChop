@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemEventChannelSO",
+      "name": "ItemEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a single ItemSO through RaiseEvent to all subscribers, decoupling item producers from consumers such as InventoryManager, UIInventory and QuestManagerSO."
+    },
+    {
+      "target": "field",
+      "type": "ItemEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscriber list invoked by RaiseEvent with the item being used, equipped, cooked or gathered."
+    }
+  ]
+}

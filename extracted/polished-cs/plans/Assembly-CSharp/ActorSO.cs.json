@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ActorSO",
+      "name": "ActorSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject identifying a dialogue actor by ActorID and its localized display name, used to resolve the speaker for each dialogue line."
+    },
+    {
+      "target": "field",
+      "type": "ActorSO",
+      "name": "_actorId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifier matched against Line.Actor to look up the speaking actor in DialogueManager."
+    },
+    {
+      "target": "field",
+      "type": "ActorSO",
+      "name": "_actorName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized display name shown for this actor in the dialogue UI."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AlwaysFalseCondition",
+      "name": "AlwaysFalseCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that always evaluates to false, backing the AlwaysFalseConditionSO ScriptableObject."
+    }
+  ]
+}

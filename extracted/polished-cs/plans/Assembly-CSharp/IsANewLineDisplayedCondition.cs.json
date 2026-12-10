@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsANewLineDisplayedCondition",
+      "name": "IsANewLineDisplayedCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that becomes true once its dialogue-line channel raises a line, subscribing on state enter and clearing on state exit."
+    },
+    {
+      "target": "field",
+      "type": "IsANewLineDisplayedCondition",
+      "name": "_isAnewLineDisplayed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by the line-displayed handler and reset to false when the state exits."
+    },
+    {
+      "target": "method",
+      "type": "IsANewLineDisplayedCondition",
+      "name": null,
+      "method": "OnLineDisplayed",
+      "parameterTypes": [
+        "LocalizedString",
+        "ActorSO"
+      ],
+      "summary": "Channel callback fired when a dialogue line is raised, marking a new line as displayed."
+    }
+  ]
+}

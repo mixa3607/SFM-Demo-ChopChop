@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AscendActionSO",
+      "name": "AscendActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject configuring the AscendAction; supplies the initial upward movement used by the Ascend state."
+    },
+    {
+      "target": "field",
+      "type": "AscendActionSO",
+      "name": "initialJumpForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upward movement speed assigned to the AscendAction\u0027s vertical velocity on state entry, before gravity takes over."
+    }
+  ]
+}

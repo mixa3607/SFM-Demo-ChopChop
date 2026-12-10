@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HasReceivedEventCondition",
+      "name": "HasReceivedEventCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that becomes true once the VoidEventChannelSO configured on its HasReceivedEventSO fires, and resets when the state exits."
+    },
+    {
+      "target": "field",
+      "type": "HasReceivedEventCondition",
+      "name": "_eventTriggered",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched flag set when the channel event fires; cleared in Awake and again on state exit."
+    },
+    {
+      "target": "method",
+      "type": "HasReceivedEventCondition",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [
+        "StateMachine"
+      ],
+      "summary": "Resets the latch and subscribes EventReceived to the shared void event channel of the origin SO."
+    },
+    {
+      "target": "method",
+      "type": "HasReceivedEventCondition",
+      "name": null,
+      "method": "OnStateExit",
+      "parameterTypes": [],
+      "summary": "Clears the latch so the condition does not stay satisfied on the next state entry."
+    }
+  ]
+}

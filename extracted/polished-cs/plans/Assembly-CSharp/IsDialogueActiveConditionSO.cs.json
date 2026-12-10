@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsDialogueActiveConditionSO",
+      "name": "IsDialogueActiveConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition asset that reports whether a dialogue is currently active, driven by the paired start/end dialogue event channels."
+    },
+    {
+      "target": "field",
+      "type": "IsDialogueActiveConditionSO",
+      "name": "_startDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialogue channel whose raise marks the dialogue as active."
+    },
+    {
+      "target": "field",
+      "type": "IsDialogueActiveConditionSO",
+      "name": "_endDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Integer channel whose raise (dialogue type) marks the dialogue as finished."
+    }
+  ]
+}

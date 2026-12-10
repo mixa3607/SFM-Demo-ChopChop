@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OrientListener",
+      "name": "OrientListener",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps this transform facing the camera on the horizontal plane, using the camera Transform supplied through a shared TransformAnchor."
+    },
+    {
+      "target": "field",
+      "type": "OrientListener",
+      "name": "_cameraTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime anchor providing the camera transform to look toward; orientation is skipped until a value is provided."
+    },
+    {
+      "target": "method",
+      "type": "OrientListener",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "Aligns rotation to the camera\u0027s forward direction about world up, discarding pitch and roll so the object stays upright."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AttackConfigSO",
+      "name": "AttackConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject tuning asset supplying attack damage and reload timing, read by the Attack component when its trigger hits a Damageable."
+    },
+    {
+      "target": "field",
+      "type": "AttackConfigSO",
+      "name": "_attackStrength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Damage value passed to Damageable.ReceiveAnAttack when an Attack trigger lands."
+    },
+    {
+      "target": "field",
+      "type": "AttackConfigSO",
+      "name": "_attackReloadDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds an attack must wait before it can be triggered again."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HasReachedWaypoint",
+      "name": "HasReachedWaypoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that evaluates true once the NavMeshAgent has arrived at or exhausted its current path."
+    },
+    {
+      "target": "field",
+      "type": "HasReachedWaypoint",
+      "name": "_agent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NavMeshAgent pulled from the state machine\u0027s GameObject and inspected for path progress."
+    },
+    {
+      "target": "method",
+      "type": "HasReachedWaypoint",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true when the agent is not path-pending and is within stopping distance (defaulting a zero stoppingDistance to 0.1) or has finished its path while stationary."
+    }
+  ]
+}

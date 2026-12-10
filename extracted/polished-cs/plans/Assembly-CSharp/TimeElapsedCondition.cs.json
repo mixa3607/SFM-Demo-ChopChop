@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimeElapsedCondition",
+      "name": "TimeElapsedCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that becomes true once timerLength seconds (from TimeElapsedConditionSO) have elapsed since the state was entered."
+    },
+    {
+      "target": "method",
+      "type": "TimeElapsedCondition",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Records the state entry time so the elapsed duration can be measured on each evaluation."
+    },
+    {
+      "target": "method",
+      "type": "TimeElapsedCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true when the elapsed time since state entry reaches the configured timerLength, throwing on an incompatible OriginSO type."
+    }
+  ]
+}

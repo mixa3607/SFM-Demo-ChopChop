@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GetHitFlashingEffectAction",
+      "name": "GetHitFlashingEffectAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that pulses the damageable\u0027s material _MainColor toward the configured get-hit flashing color for the duration/speed set in GetHitEffectConfigSO, then restores the original tint on state exit."
+    },
+    {
+      "target": "field",
+      "type": "GetHitFlashingEffectAction",
+      "name": "_innerFlashingTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining flashing time in seconds, counted down each frame until the effect stops."
+    },
+    {
+      "target": "field",
+      "type": "GetHitFlashingEffectAction",
+      "name": "_baseTintColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Material\u0027s original _MainColor captured in Awake, used as the pulse baseline and restored on state exit."
+    },
+    {
+      "target": "method",
+      "type": "GetHitFlashingEffectAction",
+      "name": null,
+      "method": "computeGetHitTintingColor",
+      "parameterTypes": [],
+      "summary": "Blends the flashing color into the base tint by a 0..1 cosine pulse driven by elapsed time and GetHitFlashingSpeed."
+    }
+  ]
+}

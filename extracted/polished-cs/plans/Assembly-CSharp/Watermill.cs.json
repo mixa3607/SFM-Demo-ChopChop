@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "Watermill",
+      "method": "Update",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "rhythmMultiplier",
+      "line": 17
+    },
+    {
+      "type": "Watermill",
+      "method": "Update",
+      "parameterTypes": [],
+      "old": "num2",
+      "new": "rotationSpeed",
+      "line": 18
+    },
+    {
+      "type": "Watermill",
+      "method": "Update",
+      "parameterTypes": [],
+      "old": "num3",
+      "new": "angularSpeed",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Watermill",
+      "name": "Watermill",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spins the wheel transform around its local Z axis each frame, modulating speed by a rhythm curve."
+    },
+    {
+      "target": "field",
+      "type": "Watermill",
+      "name": "rotationRhythm",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Curve sampled at the current time to modulate rotation speed over the mill cycle."
+    },
+    {
+      "target": "field",
+      "type": "Watermill",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base angular speed in degrees per second before the rhythm curve is applied."
+    }
+  ]
+}

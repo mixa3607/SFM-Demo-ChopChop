@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RotateAction",
+      "name": "RotateAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that steers the protagonist\u0027s transform toward its horizontal movement direction, using the turn smoothing time configured on the paired RotateActionSO."
+    },
+    {
+      "target": "field",
+      "type": "RotateAction",
+      "name": "ROTATION_TRESHOLD",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Squared horizontal movement magnitude below which the protagonist keeps its current facing."
+    },
+    {
+      "target": "field",
+      "type": "RotateAction",
+      "name": "_turnSmoothSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SmoothDamp velocity state for yaw rotation, carried across frames to keep turning continuous."
+    },
+    {
+      "target": "method",
+      "type": "RotateAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Wraps the signed yaw error into [-180, 180] degrees and applies a SmoothDamp-rotated yaw scaled by the world up axis."
+    }
+  ]
+}

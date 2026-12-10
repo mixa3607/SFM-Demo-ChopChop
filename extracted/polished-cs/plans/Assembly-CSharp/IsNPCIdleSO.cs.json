@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCIdleSO",
+      "name": "IsNPCIdleSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition asset that authors an IsNPCIdleCondition, which is satisfied while the NPC\u0027s npcState is Idle."
+    }
+  ]
+}

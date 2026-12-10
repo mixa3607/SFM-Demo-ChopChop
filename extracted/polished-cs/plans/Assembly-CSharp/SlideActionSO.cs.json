@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SlideActionSO",
+      "name": "SlideActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset-menu ScriptableObject factory for SlideAction state actions, which slide the protagonist along the last hit surface tangent."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Protagonist",
+      "name": "Protagonist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player avatar MonoBehaviour that translates InputReader events into camera-relative movement input and per-frame action input flags consumed by the state-machine actions."
+    },
+    {
+      "target": "field",
+      "type": "Protagonist",
+      "name": "movementInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera-relative direction scaled by the smoothed target speed each frame; read by HorizontalMoveAction."
+    },
+    {
+      "target": "field",
+      "type": "Protagonist",
+      "name": "movementVector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space velocity accumulated by state actions (e.g. horizontal move, descend) for the CharacterController."
+    },
+    {
+      "target": "field",
+      "type": "Protagonist",
+      "name": "lastHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Most recent CharacterController collision, inspected by head-hit and sliding conditions."
+    },
+    {
+      "target": "field",
+      "type": "Protagonist",
+      "name": "attackInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while attack is held; caps movement speed to 0.05 and is cleared by ConsumeAttackInput."
+    },
+    {
+      "target": "field",
+      "type": "Protagonist",
+      "name": "jumpInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched jump request set on JumpEvent and cleared by jump/descend actions after consumption."
+    },
+    {
+      "target": "field",
+      "type": "Protagonist",
+      "name": "isRunning",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks InputReader run start/stop events and forces movement to full speed while active."
+    },
+    {
+      "target": "method",
+      "type": "Protagonist",
+      "name": null,
+      "method": "ConsumeAttackInput",
+      "parameterTypes": [],
+      "summary": "Clears the held attack flag once an attack action has been triggered."
+    }
+  ]
+}

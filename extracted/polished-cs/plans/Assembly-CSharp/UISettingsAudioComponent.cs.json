@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingsAudioComponent",
+      "name": "UISettingsAudioComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio tab of the settings menu: edits music, SFX and master volumes through setting item fillers, pushes them to FloatEventChannelSO channels, and reports saved volumes via the _save event."
+    },
+    {
+      "target": "field",
+      "type": "UISettingsAudioComponent",
+      "name": "_maxVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of volume steps used for pagination; each increase/decrease shifts volume by 1/_maxVolume and the filler shows _maxVolume \u002B 1 options."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsAudioComponent",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Seeds the current and saved volume caches from persisted settings and refreshes all three setting fields."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsAudioComponent",
+      "name": null,
+      "method": "SaveVolumes",
+      "parameterTypes": [],
+      "summary": "Copies current volumes into the saved cache and invokes the _save event as (music, sfx, master), which UISettingsController persists."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsAudioComponent",
+      "name": null,
+      "method": "ResetVolumes",
+      "parameterTypes": [],
+      "summary": "Restores the cached saved volumes and refreshes all three setting fields without raising the _save event."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioCueSO",
+      "name": "AudioCueSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject audio cue that resolves one clip per clip group and is raised through audio event channels such as AudioCueEventChannelSO."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueSO",
+      "name": "looping",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the played clip should loop while the sound emitter remains active."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueSO",
+      "name": "_audioClipGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parallel clip groups, each contributing one clip per playback to form the cue\u0027s layered result."
+    },
+    {
+      "target": "method",
+      "type": "AudioCueSO",
+      "name": null,
+      "method": "GetClips",
+      "parameterTypes": [],
+      "summary": "Advances every clip group\u0027s sequence and returns one selected clip per group; allocation length matches the group count."
+    }
+  ]
+}

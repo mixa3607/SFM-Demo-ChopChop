@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISpinner",
+      "name": "UISpinner",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Continuously spins its RectTransform around the local Z axis each frame to animate a loading spinners."
+    },
+    {
+      "target": "field",
+      "type": "UISpinner",
+      "name": "_rotateSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotation speed in degrees per second; the negative default spins clockwise."
+    }
+  ]
+}

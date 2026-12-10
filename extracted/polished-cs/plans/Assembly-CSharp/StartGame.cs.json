@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StartGame",
+      "name": "StartGame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Main-menu bootstrap that wires the new-game and continue buttons to the save system\u0027s reset/restore flows and dispatches location loads."
+    },
+    {
+      "target": "field",
+      "type": "StartGame",
+      "name": "_locationsToLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial location requested when the player starts a brand new game."
+    },
+    {
+      "target": "field",
+      "type": "StartGame",
+      "name": "_showLoadScreen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Passed through to the load event to toggle the loading screen while the location loads."
+    },
+    {
+      "target": "field",
+      "type": "StartGame",
+      "name": "_hasSaveData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether a save file existed at startup; cleared when starting a new game or resetting save data."
+    },
+    {
+      "target": "method",
+      "type": "StartGame",
+      "name": null,
+      "method": "StartNewGame",
+      "parameterTypes": [],
+      "summary": "Wipes the save file, resets inventory and questlines, then loads the initial location."
+    },
+    {
+      "target": "method",
+      "type": "StartGame",
+      "name": null,
+      "method": "ContinuePreviousGame",
+      "parameterTypes": [],
+      "summary": "Restores saved inventory and questline progress, then loads the saved location."
+    },
+    {
+      "target": "method",
+      "type": "StartGame",
+      "name": null,
+      "method": "OnResetSaveDataPress",
+      "parameterTypes": [],
+      "summary": "Marks that no save data is available, disabling the continue path after a reset."
+    }
+  ]
+}

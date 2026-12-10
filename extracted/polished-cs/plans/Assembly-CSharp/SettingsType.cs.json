@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsType",
+      "name": "SettingsType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies the settings tab selected via UISettingTabsFiller and opened by UISettingsController."
+    }
+  ]
+}

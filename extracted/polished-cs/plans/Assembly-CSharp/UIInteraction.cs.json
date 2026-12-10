@@ -1,0 +1,44 @@
+{
+  "renames": [
+    {
+      "type": "UIInteraction",
+      "method": "FillInteractionPanel",
+      "parameterTypes": [
+        "InteractionType"
+      ],
+      "old": "o",
+      "new": "interaction",
+      "line": 20
+    },
+    {
+      "type": "UIInteraction",
+      "method": "FillInteractionPanel",
+      "parameterTypes": [
+        "InteractionType"
+      ],
+      "old": "o",
+      "new": "interaction",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInteraction",
+      "name": "UIInteraction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interaction prompt panel that resolves an InteractionSO by type and shows its icon; driven by UIManager.SetInteractionPanel."
+    },
+    {
+      "target": "method",
+      "type": "UIInteraction",
+      "name": null,
+      "method": "FillInteractionPanel",
+      "parameterTypes": [
+        "InteractionType"
+      ],
+      "summary": "Looks up the configured InteractionSO matching the given type and assigns its icon to the panel image."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameManager",
+      "name": "GameManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Session bootstrap: sets gameplay state and starts the quest manager on launch, then grants recipe items whenever the configured narrative event channels fire."
+    },
+    {
+      "target": "field",
+      "type": "GameManager",
+      "name": "_addRockCandyRecipeEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised when the rock candy recipe is unlocked; its handler adds that recipe to the inventory."
+    },
+    {
+      "target": "field",
+      "type": "GameManager",
+      "name": "_cerisesMemoryEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised when Cerise\u0027s memory is restored; its handler grants the sweet dough recipe."
+    },
+    {
+      "target": "field",
+      "type": "GameManager",
+      "name": "_decideOnDishesEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised once the player has decided on the dishes; its handler grants every recipe in _finalRecipes."
+    }
+  ]
+}

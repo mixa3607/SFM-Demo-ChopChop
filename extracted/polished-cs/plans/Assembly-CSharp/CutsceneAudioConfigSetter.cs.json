@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CutsceneAudioConfigSetter",
+      "name": "CutsceneAudioConfigSetter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies the configured AudioConfigurationSO volume to the sibling AudioSource whenever the onCutsceneStart channel fires."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneAudioConfigSetter",
+      "name": "_audioConfig",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio configuration whose Volume is copied onto this object\u0027s AudioSource at cutscene start."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneAudioConfigSetter",
+      "name": "onCutsceneStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel raised when a cutscene begins; SetVolume is subscribed while this component is enabled."
+    }
+  ]
+}

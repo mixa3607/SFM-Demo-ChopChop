@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInventoryItem",
+      "name": "UIInventoryItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single inventory slot view that renders an ItemStack (preview, count, type color) and reports selection to UIInventory via ItemSelected."
+    },
+    {
+      "target": "field",
+      "type": "UIInventoryItem",
+      "name": "ItemSelected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with the slot\u0027s ItemSO when the slot is clicked; UIInventory subscribes this to open the inspector."
+    },
+    {
+      "target": "field",
+      "type": "UIInventoryItem",
+      "name": "currentItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backing stack shown by this slot; null while the slot is inactive."
+    },
+    {
+      "target": "method",
+      "type": "UIInventoryItem",
+      "name": null,
+      "method": "SetItem",
+      "parameterTypes": [
+        "ItemStack",
+        "Boolean"
+      ],
+      "summary": "Binds a stack to this slot, revealing all slot visuals and using the localized background when the item\u0027s preview is localized."
+    },
+    {
+      "target": "method",
+      "type": "UIInventoryItem",
+      "name": null,
+      "method": "SelectFirstElement",
+      "parameterTypes": [],
+      "summary": "Marks this slot selected, steals UI focus via Button.Select, and refreshes the selection callbacks."
+    }
+  ]
+}

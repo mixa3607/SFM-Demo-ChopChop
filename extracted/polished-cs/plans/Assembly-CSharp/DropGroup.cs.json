@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DropGroup",
+      "name": "DropGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rollable group of drop candidates consumed by DropReward, gated by a group-level drop rate."
+    },
+    {
+      "target": "field",
+      "type": "DropGroup",
+      "name": "_drops",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Candidate items whose item drop rates are accumulated as cumulative weights when selecting one drop."
+    },
+    {
+      "target": "field",
+      "type": "DropGroup",
+      "name": "_dropRate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chance (0-1) that this group drops; DropReward stops iterating later groups once a roll exceeds it."
+    }
+  ]
+}

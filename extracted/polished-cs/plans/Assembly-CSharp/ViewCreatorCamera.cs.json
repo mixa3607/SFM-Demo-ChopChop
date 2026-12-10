@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ViewCreatorCamera",
+      "name": "ViewCreatorCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders its Camera\u0027s targetTexture to a PNG under Application.dataPath for the creator/screenshot tooling."
+    },
+    {
+      "target": "field",
+      "type": "ViewCreatorCamera",
+      "name": "targetTexturePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path fragment appended after Application.dataPath; the captured PNG is written to this path plus \u0022.png\u0022."
+    },
+    {
+      "target": "method",
+      "type": "ViewCreatorCamera",
+      "name": null,
+      "method": "captureView",
+      "parameterTypes": [],
+      "summary": "Renders the attached Camera into its targetTexture, reads the pixels back, and saves them as a PNG file."
+    }
+  ]
+}

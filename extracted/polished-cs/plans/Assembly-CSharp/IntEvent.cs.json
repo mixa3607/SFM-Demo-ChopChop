@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IntEvent",
+      "name": "IntEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable single-int UnityEvent payload relayed by IntEventChannelSO and IntEventListener."
+    }
+  ]
+}

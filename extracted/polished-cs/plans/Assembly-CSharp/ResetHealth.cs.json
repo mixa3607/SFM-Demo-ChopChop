@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetHealth",
+      "name": "ResetHealth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that revives the owning state machine\u0027s Damageable when the state exits, restoring it to full health."
+    },
+    {
+      "target": "method",
+      "type": "ResetHealth",
+      "name": null,
+      "method": "OnStateExit",
+      "parameterTypes": [],
+      "summary": "Revives the cached Damageable, resetting its health and clearing its dead flag without firing death events."
+    }
+  ]
+}

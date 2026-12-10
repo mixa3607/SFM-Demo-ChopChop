@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RaiseVoidEventAction",
+      "name": "RaiseVoidEventAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that invokes the void event channel configured on its originating RaiseVoidEventActionSO whenever the state is entered."
+    },
+    {
+      "target": "method",
+      "type": "RaiseVoidEventAction",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [
+        "StateMachine"
+      ],
+      "summary": "Caches the void event channel from the owning RaiseVoidEventActionSO, throwing if the origin is the wrong SO type."
+    },
+    {
+      "target": "method",
+      "type": "RaiseVoidEventAction",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Fires the cached void event\u0027s OnEventRaised callback on state entry when subscribers are registered."
+    }
+  ]
+}

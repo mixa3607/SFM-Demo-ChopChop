@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChoiceActionType",
+      "name": "ChoiceActionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Action a dialogue choice resolves to in DialogueManager, selecting which event channel fires and whether the dialogue advances."
+    },
+    {
+      "target": "field",
+      "type": "ChoiceActionType",
+      "name": "DoNothing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ends the dialogue when the choice has no next dialogue; otherwise continues to it."
+    },
+    {
+      "target": "field",
+      "type": "ChoiceActionType",
+      "name": "ContinueWithStep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises the continue-with-step event before advancing to the next dialogue."
+    },
+    {
+      "target": "field",
+      "type": "ChoiceActionType",
+      "name": "WinningChoice",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises the winning-choice event and stops the dialogue without advancing."
+    },
+    {
+      "target": "field",
+      "type": "ChoiceActionType",
+      "name": "LosingChoice",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises the losing-choice event and stops the dialogue without advancing."
+    },
+    {
+      "target": "field",
+      "type": "ChoiceActionType",
+      "name": "IncompleteStep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises the incomplete-dialogue event before advancing to the next dialogue."
+    }
+  ]
+}

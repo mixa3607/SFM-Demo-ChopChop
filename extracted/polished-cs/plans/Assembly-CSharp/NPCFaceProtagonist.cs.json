@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCFaceProtagonist",
+      "name": "NPCFaceProtagonist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that turns the NPC to face the protagonist anchor every frame and restores its original rotation when the state exits."
+    },
+    {
+      "target": "field",
+      "type": "NPCFaceProtagonist",
+      "name": "_protagonist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform anchor supplied by NPCFaceProtagonistSO, used as the look-at target while it is set."
+    },
+    {
+      "target": "field",
+      "type": "NPCFaceProtagonist",
+      "name": "rotationOnEnter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Actor rotation captured during Awake so OnStateExit can restore the pre-state facing."
+    }
+  ]
+}

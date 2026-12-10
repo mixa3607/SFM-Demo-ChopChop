@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInspectorIngredients",
+      "name": "UIInspectorIngredients",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pools the ingredient row fillers that display a cookable item\u0027s recipe inside the inventory inspector."
+    },
+    {
+      "target": "field",
+      "type": "UIInspectorIngredients",
+      "name": "_instantiatedGameObjects",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pre-instantiated ingredient row fillers reused for each inspected recipe."
+    },
+    {
+      "target": "method",
+      "type": "UIInspectorIngredients",
+      "name": null,
+      "method": "FillIngredients",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E",
+        "bool[]"
+      ],
+      "summary": "Populates available rows with each ingredient and per-ingredient availability, hiding surplus rows and logging when the recipe exceeds the pooled row count."
+    }
+  ]
+}

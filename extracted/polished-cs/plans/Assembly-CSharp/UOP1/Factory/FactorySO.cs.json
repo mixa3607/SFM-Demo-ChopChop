@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FactorySO",
+      "name": "FactorySO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract ScriptableObject factory asset that produces instances of T for consumers such as ParticleFactorySO and SoundEmitterFactorySO."
+    },
+    {
+      "target": "method",
+      "type": "FactorySO",
+      "name": null,
+      "method": "Create",
+      "parameterTypes": [],
+      "summary": "Produces a new instance of T; concrete factory assets override this with their instantiation logic."
+    }
+  ]
+}

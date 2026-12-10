@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MusicPlayer",
+      "name": "MusicPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Requests playback of the current scene\u0027s music track (and a pause-menu cue) through the AudioCueEventChannelSO when the scene is ready or the pause menu toggles."
+    },
+    {
+      "target": "field",
+      "type": "MusicPlayer",
+      "name": "_pauseMusic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cue raised while the pause menu is open, replacing the scene music track."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayer",
+      "name": null,
+      "method": "PlayPauseMusic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Plays the pause cue when the pause menu opens and resumes the scene\u0027s music track when it closes."
+    }
+  ]
+}

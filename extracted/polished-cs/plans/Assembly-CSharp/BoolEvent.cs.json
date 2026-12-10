@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoolEvent",
+      "name": "BoolEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable UnityEvent dispatched by ZoneTriggerController with (isInside, triggering GameObject) on layer-filtered trigger enter/exit."
+    }
+  ]
+}

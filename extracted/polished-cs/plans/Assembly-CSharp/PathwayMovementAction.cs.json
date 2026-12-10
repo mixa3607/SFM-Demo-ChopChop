@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PathwayMovementAction",
+      "name": "PathwayMovementAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NPC movement strategy that drives a NavMeshAgent around a looping route of waypoints from a PathwayConfigSO, advancing one waypoint per state entry."
+    },
+    {
+      "target": "field",
+      "type": "PathwayMovementAction",
+      "name": "_isActiveAgent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the agent was active and positioned on the NavMesh when constructed; when false the movement methods are no-ops."
+    },
+    {
+      "target": "method",
+      "type": "PathwayMovementAction",
+      "name": null,
+      "method": "GetNextDestination",
+      "parameterTypes": [],
+      "summary": "Advances the waypoint index cyclically and returns the next waypoint position, falling back to the agent\u0027s current position when no waypoints are configured."
+    }
+  ]
+}

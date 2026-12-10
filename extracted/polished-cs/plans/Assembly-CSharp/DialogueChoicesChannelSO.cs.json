@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueChoicesChannelSO",
+      "name": "DialogueChoicesChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts the dialogue Choice list; DialogueManager raises it and UIDialogueManager subscribes to populate the choice UI."
+    },
+    {
+      "target": "field",
+      "type": "DialogueChoicesChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribed to by listeners such as UIDialogueManager.ShowChoices, invoked with the available choices."
+    },
+    {
+      "target": "method",
+      "type": "DialogueChoicesChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "List\u003CChoice\u003E"
+      ],
+      "summary": "Notifies all listeners of the current dialogue\u0027s Choice options, if any are subscribed."
+    }
+  ]
+}

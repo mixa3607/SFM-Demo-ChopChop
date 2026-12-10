@@ -1,0 +1,30 @@
+{
+  "renames": [
+    {
+      "type": "HorizontalMoveAction",
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "old": "z2",
+      "new": "scaledZ",
+      "line": 43
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HorizontalMoveAction",
+      "name": "HorizontalMoveAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that writes the protagonist\u0027s horizontal input scaled by HorizontalMoveActionSO.speed into movementVector, leaving vertical movement intact."
+    },
+    {
+      "target": "method",
+      "type": "HorizontalMoveAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Scales the X and Z components of movementInput by the action\u0027s speed and overwrites those axes of movementVector."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameStateSO",
+      "name": "GameStateSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding the active and previous GameState, deriving Combat from the set of alert enemies and broadcasting combat changes through _onCombatStateEvent."
+    },
+    {
+      "target": "field",
+      "type": "GameStateSO",
+      "name": "_currentGameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameState currently in effect; exposed read-only via CurrentGameState."
+    },
+    {
+      "target": "field",
+      "type": "GameStateSO",
+      "name": "_previousGameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameState captured before the most recent transition so it can be restored by ResetToPreviousGameState."
+    },
+    {
+      "target": "field",
+      "type": "GameStateSO",
+      "name": "_onCombatStateEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bool event channel raised with true on entering Combat and false on leaving it."
+    },
+    {
+      "target": "field",
+      "type": "GameStateSO",
+      "name": "_alertEnemies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transforms of enemies currently alerted; the state flips into Combat while this list is non-empty."
+    },
+    {
+      "target": "method",
+      "type": "GameStateSO",
+      "name": null,
+      "method": "AddAlertEnemy",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Registers an enemy as alerted and switches to Combat (raising the combat event) if not already in Combat."
+    },
+    {
+      "target": "method",
+      "type": "GameStateSO",
+      "name": null,
+      "method": "RemoveAlertEnemy",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Unregisters an alerted enemy and returns to Gameplay once no alerted enemies remain."
+    },
+    {
+      "target": "method",
+      "type": "GameStateSO",
+      "name": null,
+      "method": "UpdateGameState",
+      "parameterTypes": [
+        "GameState"
+      ],
+      "summary": "Transitions to the given state, remembering the previous one and raising the combat event according to whether the new state is Combat."
+    },
+    {
+      "target": "method",
+      "type": "GameStateSO",
+      "name": null,
+      "method": "ResetToPreviousGameState",
+      "parameterTypes": [],
+      "summary": "Swaps back to the previously recorded state, raising the combat event so listeners stay in sync."
+    }
+  ]
+}

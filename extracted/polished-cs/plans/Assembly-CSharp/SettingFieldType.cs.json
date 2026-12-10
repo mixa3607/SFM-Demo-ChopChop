@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingFieldType",
+      "name": "SettingFieldType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies which game setting a SettingField controls; consumed by UISettingFieldsFiller when populating the settings menu."
+    }
+  ]
+}

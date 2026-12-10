@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "ComponentPoolSO",
+      "method": "SetParent",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "old": "t",
+      "new": "parent",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ComponentPoolSO",
+      "name": "ComponentPoolSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject pool of Components that activates members on request and reparents/deactivates them under a lazily created pool root on return."
+    },
+    {
+      "target": "field",
+      "type": "ComponentPoolSO",
+      "name": "_parent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene transform that the lazily created pool root object is parented to."
+    },
+    {
+      "target": "method",
+      "type": "ComponentPoolSO",
+      "name": null,
+      "method": "SetParent",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Sets the scene parent for the pool root, creating the root and reparenting it if needed."
+    }
+  ]
+}

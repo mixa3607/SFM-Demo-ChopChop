@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DissolveHelper",
+      "name": "DissolveHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a one-shot dissolve effect by ramping the renderer\u0027s \u0060_Dissolve\u0060 shader property from 0 to 1 while emitting dust particles."
+    },
+    {
+      "target": "field",
+      "type": "DissolveHelper",
+      "name": "_dissolveParticlesPrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Particle effect prefab instantiated as a child of this transform when the dissolve begins."
+    },
+    {
+      "target": "field",
+      "type": "DissolveHelper",
+      "name": "_dissolveDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of the dissolve ramp; also copied into the spawned particle system\u0027s main module."
+    },
+    {
+      "target": "method",
+      "type": "DissolveHelper",
+      "name": null,
+      "method": "TriggerDissolve",
+      "parameterTypes": [],
+      "summary": "Lazily creates the material property block, spawns the particle system, and starts the dissolve coroutine."
+    },
+    {
+      "target": "method",
+      "type": "DissolveHelper",
+      "name": null,
+      "method": "ResetDissolve",
+      "parameterTypes": [],
+      "summary": "Sets the renderer\u0027s \u0060_Dissolve\u0060 shader property back to 0 so the object renders fully visible."
+    },
+    {
+      "target": "method",
+      "type": "DissolveHelper",
+      "name": null,
+      "method": "InitParticleSystem",
+      "parameterTypes": [],
+      "summary": "Instantiates the dissolve particles under this transform and binds them to this object\u0027s mesh renderer."
+    },
+    {
+      "target": "method",
+      "type": "DissolveHelper",
+      "name": null,
+      "method": "DissolveCoroutine",
+      "parameterTypes": [],
+      "summary": "Advances the \u0060_Dissolve\u0060 property from 0 to 1 over \u0060_dissolveDuration\u0060, then destroys the spawned particles."
+    }
+  ]
+}

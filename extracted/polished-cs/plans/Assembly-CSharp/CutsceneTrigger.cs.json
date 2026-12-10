@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CutsceneTrigger",
+      "name": "CutsceneTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene trigger that forwards its PlayableDirector to a director event channel when the attached void cutscene channel fires, either on Start or on trigger entry."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneTrigger",
+      "name": "_playOnStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "If set, the cached PlayableDirector is raised on the cutscene channel during Start."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneTrigger",
+      "name": "_playOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "If set, this component destroys itself after handling one specific-cutscene request."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneTrigger",
+      "name": "_questManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional quest manager; on Start the director plays automatically when it reports a new game."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneTrigger",
+      "name": "_playSpeceficCutscene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Void channel both requested by OnTriggerEnter and subscribed to for handling cutscene playbacks."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneTrigger",
+      "name": "_playCutsceneEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Director event channel raised with the cached PlayableDirector so listeners can start playback."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneTrigger",
+      "name": "_playableDirector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayableDirector cached from this GameObject in Start and passed to the director channel."
+    },
+    {
+      "target": "method",
+      "type": "CutsceneTrigger",
+      "name": null,
+      "method": "PlaySpecificCutscene",
+      "parameterTypes": [],
+      "summary": "Raises the director channel with the cached director, then removes this trigger when play-once is enabled."
+    },
+    {
+      "target": "method",
+      "type": "CutsceneTrigger",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Requests a specific cutscene by raising the void cutscene channel; the collider argument is unused."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RuntimeAnchorBase",
+      "name": "RuntimeAnchorBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject anchor that holds a runtime-provided object reference (e.g. a scene Transform) and signals listeners when it becomes available."
+    },
+    {
+      "target": "field",
+      "type": "RuntimeAnchorBase",
+      "name": "OnAnchorProvided",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised after a non-null value is supplied via Provide so subscribers can react to the anchor becoming ready."
+    },
+    {
+      "target": "field",
+      "type": "RuntimeAnchorBase",
+      "name": "isSet",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while a non-null value is currently held; reset when the asset is disabled or Unset is called."
+    },
+    {
+      "target": "method",
+      "type": "RuntimeAnchorBase",
+      "name": null,
+      "method": "Provide",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Stores a non-null value, marks the anchor as set and fires OnAnchorProvided; logs an error on null input."
+    },
+    {
+      "target": "method",
+      "type": "RuntimeAnchorBase",
+      "name": null,
+      "method": "Unset",
+      "parameterTypes": [],
+      "summary": "Clears the stored value and resets the set state, invoked automatically when the asset is disabled."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioCueEventChannelSO",
+      "name": "AudioCueEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that raises audio cue play, stop, and finish requests to the AudioManager subscribed to its action delegates."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueEventChannelSO",
+      "name": "OnAudioCuePlayRequested",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribed by AudioManager.PlayAudioCue; returns the AudioCueKey identifying the spawned emitters."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueEventChannelSO",
+      "name": "OnAudioCueStopRequested",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribed by AudioManager.StopAudioCue; returns whether the keyed cue was found and stopped."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueEventChannelSO",
+      "name": "OnAudioCueFinishRequested",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribed by AudioManager.FinishAudioCue to let emitters finish their current clip naturally."
+    },
+    {
+      "target": "method",
+      "type": "AudioCueEventChannelSO",
+      "name": null,
+      "method": "RaisePlayEvent",
+      "parameterTypes": [
+        "AudioCueSO",
+        "AudioConfigurationSO",
+        "Vector3"
+      ],
+      "summary": "Forwards a play request to the listening AudioManager, warning and returning AudioCueKey.Invalid when no listener is registered."
+    },
+    {
+      "target": "method",
+      "type": "AudioCueEventChannelSO",
+      "name": null,
+      "method": "RaiseStopEvent",
+      "parameterTypes": [
+        "AudioCueKey"
+      ],
+      "summary": "Forwards a stop request to the listening AudioManager, returning false when no listener is registered."
+    },
+    {
+      "target": "method",
+      "type": "AudioCueEventChannelSO",
+      "name": null,
+      "method": "RaiseFinishEvent",
+      "parameterTypes": [
+        "AudioCueKey"
+      ],
+      "summary": "Forwards a finish request to the listening AudioManager; the null guard intentionally checks OnAudioCueStopRequested, matching the original reconstruction."
+    }
+  ]
+}

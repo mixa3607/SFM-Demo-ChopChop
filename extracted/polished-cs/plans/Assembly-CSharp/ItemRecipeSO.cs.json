@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemRecipeSO",
+      "name": "ItemRecipeSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject recipe asset that supplies ItemSO\u0027s virtual recipe contract: the required ingredient stacks and the dish produced when combined."
+    },
+    {
+      "target": "field",
+      "type": "ItemRecipeSO",
+      "name": "_ingredientsList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ingredient stacks (item plus amount) consumed to craft the recipe\u0027s dish."
+    },
+    {
+      "target": "field",
+      "type": "ItemRecipeSO",
+      "name": "_resultingDish",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Item spawned when all ingredient requirements are fulfilled."
+    }
+  ]
+}

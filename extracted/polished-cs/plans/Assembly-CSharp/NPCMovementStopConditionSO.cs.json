@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovementStopConditionSO",
+      "name": "NPCMovementStopConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Creatable asset that supplies the NPCMovementStopCondition, which stops an NPC state once NPCMovementConfig.StopDuration has elapsed since state entry."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DescendAction",
+      "name": "DescendAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that integrates gravity into the protagonist\u0027s vertical movement while descending, clamping to the fall/rise speed limits."
+    },
+    {
+      "target": "field",
+      "type": "DescendAction",
+      "name": "_verticalMovement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persisted vertical velocity carried across updates for the current descend state."
+    },
+    {
+      "target": "method",
+      "type": "DescendAction",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Captures the protagonist\u0027s current vertical velocity and clears jump input so descent is not interrupted."
+    },
+    {
+      "target": "method",
+      "type": "DescendAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Applies gravity scaled by GRAVITY_MULTIPLIER each frame and writes the clamped velocity back to the movement vector."
+    }
+  ]
+}

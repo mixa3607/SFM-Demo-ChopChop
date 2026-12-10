@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayerIsInZone",
+      "name": "PlayerIsInZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that reports whether the player currently occupies the Alert or Attack zone configured by its PlayerIsInZoneSO."
+    },
+    {
+      "target": "field",
+      "type": "PlayerIsInZone",
+      "name": "_critter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Critter whose isPlayerInAlertZone/isPlayerInAttackZone flags supply the condition result."
+    },
+    {
+      "target": "method",
+      "type": "PlayerIsInZone",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Reads the matching zone flag from the critter; throws when the originating asset is not a PlayerIsInZoneSO."
+    }
+  ]
+}

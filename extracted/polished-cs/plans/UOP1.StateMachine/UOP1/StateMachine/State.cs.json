@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "State",
+      "name": "State",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime instance of a StateSO that the StateMachine enters, exits, and updates each frame."
+    },
+    {
+      "target": "field",
+      "type": "State",
+      "name": "_originSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Authoring asset this runtime state was instantiated from."
+    },
+    {
+      "target": "field",
+      "type": "State",
+      "name": "_stateMachine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning StateMachine used to resolve components and current state."
+    },
+    {
+      "target": "field",
+      "type": "State",
+      "name": "_transitions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transitions evaluated in order; the first satisfied one selects the next state."
+    },
+    {
+      "target": "field",
+      "type": "State",
+      "name": "_actions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Actions executed on state enter, update, and exit."
+    },
+    {
+      "target": "method",
+      "type": "State",
+      "name": null,
+      "method": "TryGetTransition",
+      "parameterTypes": [
+        "State"
+      ],
+      "summary": "Finds the first satisfied transition, clears all condition caches, and outputs the target state."
+    }
+  ]
+}

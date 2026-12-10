@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SpecialDroppableRewardConfigSO",
+      "name": "SpecialDroppableRewardConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Droppable reward config that gates its special DropGroup behind an incrementing counter, only yielding it once the current count reaches the configured maximum."
+    },
+    {
+      "target": "field",
+      "type": "SpecialDroppableRewardConfigSO",
+      "name": "_specialDroppableCurrentCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Running counter of special-drop attempts, incremented on every DropSpecialItem call."
+    },
+    {
+      "target": "field",
+      "type": "SpecialDroppableRewardConfigSO",
+      "name": "_specialDroppableMaxCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Attempt threshold at which DropSpecialItem starts returning the special DropGroup."
+    },
+    {
+      "target": "field",
+      "type": "SpecialDroppableRewardConfigSO",
+      "name": "_specialItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "DropGroup returned once the attempt counter reaches _specialDroppableMaxCount; created empty in the constructor for serialization."
+    },
+    {
+      "target": "method",
+      "type": "SpecialDroppableRewardConfigSO",
+      "name": null,
+      "method": "DropSpecialItem",
+      "parameterTypes": [],
+      "summary": "Increments the special-drop counter and returns _specialItem only when the new count is at least _specialDroppableMaxCount, otherwise null."
+    }
+  ]
+}

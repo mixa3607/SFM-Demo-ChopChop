@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundEmitterPoolSO",
+      "name": "SoundEmitterPoolSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject pool of SoundEmitter components, prewarmed and parented by AudioManager and backed by a SoundEmitterFactorySO."
+    },
+    {
+      "target": "field",
+      "type": "SoundEmitterPoolSO",
+      "name": "_factory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized factory whose Create method instantiates the SoundEmitter prefab used to grow the pool."
+    }
+  ]
+}

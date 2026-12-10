@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CutsceneManager",
+      "name": "CutsceneManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives timeline cutscenes and their dialogue, toggling GameState between Cutscene and Gameplay and pausing the active PlayableDirector while a dialogue line is shown."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneManager",
+      "name": "_playCutsceneEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel that supplies the PlayableDirector to start when a cutscene is requested."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneManager",
+      "name": "_playDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel carrying a localized dialogue line and speaker to display during a cutscene."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneManager",
+      "name": "_pauseTimelineEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel that freezes the active timeline at speed 0 until the player advances input."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneManager",
+      "name": "_onLineEndedEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel raised when a dialogue line finishes, closing the current cutscene dialogue."
+    },
+    {
+      "target": "field",
+      "type": "CutsceneManager",
+      "name": "_isPaused",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the active timeline was paused awaiting the next player advance input."
+    },
+    {
+      "target": "method",
+      "type": "CutsceneManager",
+      "name": null,
+      "method": "PlayCutscene",
+      "parameterTypes": [
+        "PlayableDirector"
+      ],
+      "summary": "Enables dialogue input, switches to the Cutscene state, and plays the given director while subscribing to its stopped event."
+    },
+    {
+      "target": "method",
+      "type": "CutsceneManager",
+      "name": null,
+      "method": "OnAdvance",
+      "parameterTypes": [],
+      "summary": "When paused, restores timeline speed to 1 and ends the cutscene dialogue on player advance input."
+    },
+    {
+      "target": "method",
+      "type": "CutsceneManager",
+      "name": null,
+      "method": "PauseTimeline",
+      "parameterTypes": [],
+      "summary": "Freezes the active timeline at speed 0 so the pending dialogue line stays visible."
+    }
+  ]
+}

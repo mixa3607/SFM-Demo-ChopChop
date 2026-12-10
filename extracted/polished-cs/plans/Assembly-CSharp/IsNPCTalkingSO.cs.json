@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCTalkingSO",
+      "name": "IsNPCTalkingSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject condition asset whose IsNPCTalkingCondition succeeds while the state machine\u0027s NPC is in NPCState.Talk."
+    }
+  ]
+}

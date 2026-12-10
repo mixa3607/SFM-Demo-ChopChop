@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsHoldingJumpConditionSO",
+      "name": "IsHoldingJumpConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset factory that creates IsHoldingJumpCondition instances, which report whether the protagonist is holding the jump input."
+    }
+  ]
+}

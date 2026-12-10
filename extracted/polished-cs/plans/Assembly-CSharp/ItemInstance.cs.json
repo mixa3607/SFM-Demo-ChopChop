@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemInstance",
+      "name": "ItemInstance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-level MonoBehaviour that binds a world object to its ItemSO definition, exposed via Item."
+    },
+    {
+      "target": "field",
+      "type": "ItemInstance",
+      "name": "_item",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized item definition backing the Item property; set in the inspector for this placed instance."
+    }
+  ]
+}

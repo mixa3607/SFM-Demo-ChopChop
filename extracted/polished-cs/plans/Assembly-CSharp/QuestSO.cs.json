@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "QuestSO",
+      "name": "QuestSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject describing a single quest as an ordered list of steps, flagged done once all its steps complete and broadcasting its end event when finished."
+    },
+    {
+      "target": "field",
+      "type": "QuestSO",
+      "name": "_idQuest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quest identifier assigned by QuestlineSO during setup."
+    },
+    {
+      "target": "field",
+      "type": "QuestSO",
+      "name": "_steps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered steps advanced sequentially by QuestManagerSO; the quest ends when the last step is done."
+    },
+    {
+      "target": "field",
+      "type": "QuestSO",
+      "name": "_endQuestEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel raised when the quest completes or its playable state is finished."
+    },
+    {
+      "target": "method",
+      "type": "QuestSO",
+      "name": null,
+      "method": "FinishQuest",
+      "parameterTypes": [],
+      "summary": "Marks the quest done and raises EndQuestEvent for listeners such as QuestManagerSO."
+    },
+    {
+      "target": "method",
+      "type": "QuestSO",
+      "name": null,
+      "method": "SetQuestId",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Assigns the quest identifier, typically when the quest is wired into a questline."
+    }
+  ]
+}

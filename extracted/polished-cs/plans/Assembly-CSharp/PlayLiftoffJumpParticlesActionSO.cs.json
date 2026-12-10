@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayLiftoffJumpParticlesActionSO",
+      "name": "PlayLiftoffJumpParticlesActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset-menu ScriptableObject that instantiates the PlayLiftoffJumpParticlesAction state action, which emits a dust particle burst when the player leaves the ground."
+    }
+  ]
+}

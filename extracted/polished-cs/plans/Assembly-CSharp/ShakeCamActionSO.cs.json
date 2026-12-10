@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShakeCamActionSO",
+      "name": "ShakeCamActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action asset whose event channel is raised on state enter, triggering a camera shake via ShakeCamAction."
+    },
+    {
+      "target": "field",
+      "type": "ShakeCamActionSO",
+      "name": "camShakeEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel raised by ShakeCamAction.OnStateEnter to request a camera shake."
+    }
+  ]
+}

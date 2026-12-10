@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StateMachine",
+      "name": "StateMachine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a character\u0027s state graph: caches components and re-evaluates the current State\u0027s transitions every frame."
+    },
+    {
+      "target": "field",
+      "type": "StateMachine",
+      "name": "_transitionTableSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized transition table whose initial state is resolved in Awake."
+    },
+    {
+      "target": "field",
+      "type": "StateMachine",
+      "name": "_cachedComponents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Component lookup cache keyed by type, shared by TryGetComponent and GetOrAddComponent to avoid repeated Unity lookups."
+    },
+    {
+      "target": "method",
+      "type": "StateMachine",
+      "name": null,
+      "method": "TryGetComponent",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Returns a cached component instance when available, otherwise caches and stores the result of the base Unity lookup."
+    },
+    {
+      "target": "method",
+      "type": "StateMachine",
+      "name": null,
+      "method": "GetOrAddComponent",
+      "parameterTypes": [],
+      "summary": "Returns a cached component if present, otherwise adds it to the GameObject and caches the new instance."
+    },
+    {
+      "target": "method",
+      "type": "StateMachine",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Evaluates outgoing transitions first so the new state enters before any OnUpdate runs this frame."
+    },
+    {
+      "target": "method",
+      "type": "StateMachine",
+      "name": null,
+      "method": "Transition",
+      "parameterTypes": [
+        "State"
+      ],
+      "summary": "Exits the current state, swaps in the target state, and enters it while preserving the exit-before-enter ordering."
+    }
+  ]
+}

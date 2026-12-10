@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuController",
+      "name": "MenuController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily spawns and toggles the pause menu prefab, swapping InputReader between the menu and gameplay action maps."
+    },
+    {
+      "target": "field",
+      "type": "MenuController",
+      "name": "_menuPrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu prefab instantiated on first open and reused for all subsequent openings."
+    },
+    {
+      "target": "method",
+      "type": "MenuController",
+      "name": null,
+      "method": "OpenMenu",
+      "parameterTypes": [],
+      "summary": "Instantiates the menu if needed, shows it, and enables the menu input map."
+    },
+    {
+      "target": "method",
+      "type": "MenuController",
+      "name": null,
+      "method": "UnpauseMenu",
+      "parameterTypes": [],
+      "summary": "Hides the menu and restores the gameplay input map."
+    }
+  ]
+}

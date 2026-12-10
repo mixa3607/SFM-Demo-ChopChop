@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovementAction",
+      "name": "NPCMovementAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Strategy base class for NPC locomotion; NPCMoveToNextDestination creates a RoamingMovementAction or PathwayMovementAction and forwards state-machine callbacks to it."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovementAction",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Called by NPCMoveToNextDestination when the NPC enters the movement state, so the strategy can set speed and destination."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovementAction",
+      "name": null,
+      "method": "OnStateExit",
+      "parameterTypes": [],
+      "summary": "Called by NPCMoveToNextDestination when the NPC leaves the movement state, allowing the strategy to release agent control."
+    }
+  ]
+}

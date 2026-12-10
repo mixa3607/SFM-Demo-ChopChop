@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StepSO",
+      "name": "StepSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single step inside a QuestSO, carrying the actor, step type, dialogues and optional item reward that QuestManagerSO evaluates and completes."
+    },
+    {
+      "target": "field",
+      "type": "StepSO",
+      "name": "_hasReward",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates whether QuestManagerSO grants _rewardItem when the completion dialogue ends."
+    },
+    {
+      "target": "field",
+      "type": "StepSO",
+      "name": "_rewardItemCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of RewardItem copies wrapped into an ItemStack when the reward is granted."
+    },
+    {
+      "target": "field",
+      "type": "StepSO",
+      "name": "_endStepEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event raised on FinishStep, overridden at runtime by QuestManagerSO to trigger the win/lose cutscene channels."
+    },
+    {
+      "target": "method",
+      "type": "StepSO",
+      "name": null,
+      "method": "FinishStep",
+      "parameterTypes": [],
+      "summary": "Raises EndStepEvent (if wired) and marks the step done; QuestManagerSO normally completes steps through its own EndStep path instead."
+    },
+    {
+      "target": "method",
+      "type": "StepSO",
+      "name": null,
+      "method": "StepToDialogue",
+      "parameterTypes": [],
+      "summary": "Returns a newly created empty DialogueDataSO rather than one of the step\u0027s configured dialogues."
+    }
+  ]
+}

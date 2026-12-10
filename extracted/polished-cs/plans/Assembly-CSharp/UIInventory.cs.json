@@ -1,0 +1,233 @@
+{
+  "renames": [
+    {
+      "type": "UIInventory",
+      "method": "OnSwitchTab",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "o",
+      "new": "tab",
+      "line": 91
+    },
+    {
+      "type": "UIInventory",
+      "method": "FillInventory",
+      "parameterTypes": [
+        "InventoryTabType",
+        "bool"
+      ],
+      "old": "o",
+      "new": "tab",
+      "line": 104
+    },
+    {
+      "type": "UIInventory",
+      "method": "FillInventory",
+      "parameterTypes": [
+        "InventoryTabType",
+        "bool"
+      ],
+      "old": "o",
+      "new": "tab",
+      "line": 114
+    },
+    {
+      "type": "UIInventory",
+      "method": "FillInventory",
+      "parameterTypes": [
+        "InventoryTabType",
+        "bool"
+      ],
+      "old": "o",
+      "new": "stack",
+      "line": 119
+    },
+    {
+      "type": "UIInventory",
+      "method": "FillInvetoryItems",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E"
+      ],
+      "old": "num",
+      "new": "slotCount",
+      "line": 144
+    },
+    {
+      "type": "UIInventory",
+      "method": "UpdateItemInInventory",
+      "parameterTypes": [
+        "ItemStack",
+        "bool"
+      ],
+      "old": "o",
+      "new": "slot",
+      "line": 177
+    },
+    {
+      "type": "UIInventory",
+      "method": "UpdateItemInInventory",
+      "parameterTypes": [
+        "ItemStack",
+        "bool"
+      ],
+      "old": "item",
+      "new": "instantiatedSlot",
+      "line": 182
+    },
+    {
+      "type": "UIInventory",
+      "method": "UpdateItemInInventory",
+      "parameterTypes": [
+        "ItemStack",
+        "bool"
+      ],
+      "old": "o",
+      "new": "slot",
+      "line": 189
+    },
+    {
+      "type": "UIInventory",
+      "method": "UpdateItemInInventory",
+      "parameterTypes": [
+        "ItemStack",
+        "bool"
+      ],
+      "old": "o",
+      "new": "slot",
+      "line": 194
+    },
+    {
+      "type": "UIInventory",
+      "method": "UpdateItemInInventory",
+      "parameterTypes": [
+        "ItemStack",
+        "bool"
+      ],
+      "old": "o",
+      "new": "slot",
+      "line": 198
+    },
+    {
+      "type": "UIInventory",
+      "method": "InspectItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "o",
+      "new": "slot",
+      "line": 204
+    },
+    {
+      "type": "UIInventory",
+      "method": "InspectItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "num",
+      "new": "itemIndex",
+      "line": 208
+    },
+    {
+      "type": "UIInventory",
+      "method": "InspectItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "o",
+      "new": "slot",
+      "line": 208
+    },
+    {
+      "type": "UIInventory",
+      "method": "ShowItemInformation",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "inspectedItem",
+      "line": 236
+    },
+    {
+      "type": "UIInventory",
+      "method": "OnActionButtonClicked",
+      "parameterTypes": [],
+      "old": "item",
+      "new": "selectedItem",
+      "line": 271
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInventory",
+      "name": "UIInventory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the inventory screen: switches item tabs, filters slots by tab, inspects items, and dispatches cook/use/equip actions through event channels."
+    },
+    {
+      "target": "field",
+      "type": "UIInventory",
+      "name": "_errorPotMessage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Warning shown when a cook action is attempted while the player is not near the pot."
+    },
+    {
+      "target": "field",
+      "type": "UIInventory",
+      "name": "_isNearPot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the player is currently interacting with a cooking pot; gates Cook-type actions."
+    },
+    {
+      "target": "field",
+      "type": "UIInventory",
+      "name": "selectedItemId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the currently selected slot, or -1 when no slot is selected."
+    },
+    {
+      "target": "method",
+      "type": "UIInventory",
+      "name": null,
+      "method": "OnSwitchTab",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Steps the selected tab forward or backward according to the sign of the scroll/tab input and refreshes the inventory view."
+    },
+    {
+      "target": "method",
+      "type": "UIInventory",
+      "name": null,
+      "method": "FillInventory",
+      "parameterTypes": [
+        "InventoryTabType",
+        "bool"
+      ],
+      "summary": "Selects the tab matching the requested type, shows only items of that tab, and rebuilds the slot row."
+    },
+    {
+      "target": "method",
+      "type": "UIInventory",
+      "name": null,
+      "method": "InspectItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Highlights the slot holding the given item, fills the inspector, and configures the action button for the item\u0027s action type."
+    },
+    {
+      "target": "method",
+      "type": "UIInventory",
+      "name": null,
+      "method": "OnActionButtonClicked",
+      "parameterTypes": [],
+      "summary": "Runs the selected item\u0027s action (cook, use, or equip) via its event channel and then refreshes the inventory."
+    }
+  ]
+}

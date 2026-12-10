@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "AudioClipsGroup",
+      "method": "GetNextClip",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "clipIndex",
+      "line": 30
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioClipsGroup",
+      "name": "AudioClipsGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the next AudioClip from a shared array according to its sequenceMode, tracking the last played clip to optionally avoid immediate repeats."
+    },
+    {
+      "target": "field",
+      "type": "AudioClipsGroup",
+      "name": "sequenceMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selection strategy for GetNextClip; defaults to avoiding immediate repeats."
+    },
+    {
+      "target": "field",
+      "type": "AudioClipsGroup",
+      "name": "_nextClipToPlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached index of the upcoming clip, or -1 when no selection has been made yet."
+    },
+    {
+      "target": "field",
+      "type": "AudioClipsGroup",
+      "name": "_lastClipPlayed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index returned by the previous GetNextClip call, used to suppress immediate repeats."
+    }
+  ]
+}

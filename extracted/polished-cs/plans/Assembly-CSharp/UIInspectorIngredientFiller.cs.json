@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInspectorIngredientFiller",
+      "name": "UIInspectorIngredientFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-ingredient row in the UI inspector; populated by UIInspectorIngredients.FillIngredients to show amount, icon, and available/unavailable state."
+    },
+    {
+      "target": "field",
+      "type": "UIInspectorIngredientFiller",
+      "name": "_tooltipMessage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized tooltip template bound to the ingredient item\u0027s name with an Amount smart-string argument."
+    },
+    {
+      "target": "method",
+      "type": "UIInspectorIngredientFiller",
+      "name": null,
+      "method": "FillIngredient",
+      "parameterTypes": [
+        "ItemStack",
+        "bool"
+      ],
+      "summary": "Applies the given ingredient stack and availability flag to the amount text color, icon, tooltip, and check marks."
+    },
+    {
+      "target": "method",
+      "type": "UIInspectorIngredientFiller",
+      "name": null,
+      "method": "HoveredItem",
+      "parameterTypes": [],
+      "summary": "Shows the tooltip while the pointer hovers this ingredient row."
+    },
+    {
+      "target": "method",
+      "type": "UIInspectorIngredientFiller",
+      "name": null,
+      "method": "UnHoveredItem",
+      "parameterTypes": [],
+      "summary": "Hides the tooltip when the pointer leaves this ingredient row."
+    }
+  ]
+}

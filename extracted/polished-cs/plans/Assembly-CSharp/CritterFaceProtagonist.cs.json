@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CritterFaceProtagonist",
+      "name": "CritterFaceProtagonist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that turns the critter\u0027s transform each frame to face the protagonist\u0027s runtime-anchored position, ignoring vertical offset."
+    },
+    {
+      "target": "field",
+      "type": "CritterFaceProtagonist",
+      "name": "_protagonist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime anchor resolved from the CritterFaceProtagonistSO.playerAnchor; may be unset until the protagonist provides itself."
+    },
+    {
+      "target": "field",
+      "type": "CritterFaceProtagonist",
+      "name": "_actor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform of the state machine owner (the critter) whose rotation is driven."
+    },
+    {
+      "target": "method",
+      "type": "CritterFaceProtagonist",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Computes a horizontal direction from the critter to the protagonist and applies LookRotation so the critter always faces the player."
+    }
+  ]
+}

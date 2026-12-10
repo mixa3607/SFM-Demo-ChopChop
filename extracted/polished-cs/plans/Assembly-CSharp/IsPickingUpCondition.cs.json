@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsPickingUpCondition",
+      "name": "IsPickingUpCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that fires once when the InteractionManager\u0027s current interaction is PickUp, consuming it by resetting the type to None."
+    },
+    {
+      "target": "field",
+      "type": "IsPickingUpCondition",
+      "name": "_interactScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "InteractionManager cached from the state machine in Awake."
+    },
+    {
+      "target": "method",
+      "type": "IsPickingUpCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true for a pending PickUp interaction and clears currentInteractionType to None so the pick-up is handled only once."
+    }
+  ]
+}

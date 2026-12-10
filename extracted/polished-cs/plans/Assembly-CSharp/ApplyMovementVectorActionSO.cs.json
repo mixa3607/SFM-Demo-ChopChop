@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ApplyMovementVectorActionSO",
+      "name": "ApplyMovementVectorActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that instantiates ApplyMovementVectorAction, which passes the protagonist\u0027s movement vector to the CharacterController each update."
+    }
+  ]
+}

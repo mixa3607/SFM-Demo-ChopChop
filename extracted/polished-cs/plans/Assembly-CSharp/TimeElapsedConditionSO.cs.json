@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimeElapsedConditionSO",
+      "name": "TimeElapsedConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject configuring a TimeElapsedCondition, which returns true once this duration has elapsed since state entry."
+    },
+    {
+      "target": "field",
+      "type": "TimeElapsedConditionSO",
+      "name": "timerLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds that must pass after state entry before the paired TimeElapsedCondition reports true."
+    }
+  ]
+}

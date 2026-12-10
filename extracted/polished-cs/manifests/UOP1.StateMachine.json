@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "assembly": "UOP1.StateMachine",
+  "count": 13,
+  "withEditsCount": 12,
+  "files": [
+    {
+      "relativePath": "UOP1/StateMachine/Condition.cs",
+      "primaryType": "UOP1.StateMachine.Condition",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/Condition.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:26.468Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/IStateComponent.cs",
+      "primaryType": "UOP1.StateMachine.IStateComponent",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/IStateComponent.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:21.169Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/InitOnlyAttribute.cs",
+      "primaryType": "UOP1.StateMachine.InitOnlyAttribute",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:18.343Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/ScriptableObjects/DescriptionSMActionBaseSO.cs",
+      "primaryType": "UOP1.StateMachine.ScriptableObjects.DescriptionSMActionBaseSO",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/ScriptableObjects/DescriptionSMActionBaseSO.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:22.401Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/ScriptableObjects/StateActionSO.cs",
+      "primaryType": "UOP1.StateMachine.ScriptableObjects.StateActionSO",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/ScriptableObjects/StateActionSO.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:37:01.950Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/ScriptableObjects/StateConditionSO.cs",
+      "primaryType": "UOP1.StateMachine.ScriptableObjects.StateConditionSO",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/ScriptableObjects/StateConditionSO.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:39.304Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/ScriptableObjects/StateSO.cs",
+      "primaryType": "UOP1.StateMachine.ScriptableObjects.StateSO",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/ScriptableObjects/StateSO.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:22.321Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/ScriptableObjects/TransitionTableSO.cs",
+      "primaryType": "UOP1.StateMachine.ScriptableObjects.TransitionTableSO",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/ScriptableObjects/TransitionTableSO.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:30.285Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/State.cs",
+      "primaryType": "UOP1.StateMachine.State",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/State.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:39.286Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/StateAction.cs",
+      "primaryType": "UOP1.StateMachine.StateAction",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/StateAction.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:43.074Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/StateCondition.cs",
+      "primaryType": "UOP1.StateMachine.StateCondition",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/StateCondition.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:40.627Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/StateMachine.cs",
+      "primaryType": "UOP1.StateMachine.StateMachine",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/StateMachine.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:47.948Z"
+    },
+    {
+      "relativePath": "UOP1/StateMachine/StateTransition.cs",
+      "primaryType": "UOP1.StateMachine.StateTransition",
+      "planPath": "plans/UOP1.StateMachine/UOP1/StateMachine/StateTransition.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-10T00-36-02-980Z-5cee32cb",
+      "verifiedAt": "2026-12-10T00:36:47.306Z"
+    }
+  ]
+}

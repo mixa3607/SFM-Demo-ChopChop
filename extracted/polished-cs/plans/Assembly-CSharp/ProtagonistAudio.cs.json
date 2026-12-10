@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProtagonistAudio",
+      "name": "ProtagonistAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Protagonist SFX facade that routes each cue through CharacterAudio.PlayAudio, which forwards it to the shared SFX event channel unless the current game state is Cutscene."
+    }
+  ]
+}

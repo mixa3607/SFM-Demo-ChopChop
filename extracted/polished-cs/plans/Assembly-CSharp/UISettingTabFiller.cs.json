@@ -1,0 +1,74 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingTabFiller",
+      "name": "UISettingTabFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single settings-tab widget that localizes its title from its SettingsType and toggles selected/unselected visuals, dispatching Clicked on press."
+    },
+    {
+      "target": "field",
+      "type": "UISettingTabFiller",
+      "name": "_localizedTabTitle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized tab-title label whose table entry key is the SettingsType name (Language/Graphics/Audio)."
+    },
+    {
+      "target": "field",
+      "type": "UISettingTabFiller",
+      "name": "_bgSelectedTab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Background image enabled only while this tab is the selected one."
+    },
+    {
+      "target": "field",
+      "type": "UISettingTabFiller",
+      "name": "_currentTabType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SettingsType this tab represents, compared in SetTab and dispatched through Clicked."
+    },
+    {
+      "target": "field",
+      "type": "UISettingTabFiller",
+      "name": "Clicked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with _currentTabType on Click; UISettingTabsFiller subscribes its ChangeTab handler to it."
+    },
+    {
+      "target": "method",
+      "type": "UISettingTabFiller",
+      "name": null,
+      "method": "SetTab",
+      "parameterTypes": [
+        "SettingsType",
+        "bool"
+      ],
+      "summary": "Binds the tab\u0027s settings type, localizes its title, then applies selected or unselected visuals based on isSelected."
+    },
+    {
+      "target": "method",
+      "type": "UISettingTabFiller",
+      "name": null,
+      "method": "SetTab",
+      "parameterTypes": [
+        "SettingsType"
+      ],
+      "summary": "Selects this tab when tabType matches its own settings type, otherwise unselects it."
+    },
+    {
+      "target": "method",
+      "type": "UISettingTabFiller",
+      "name": null,
+      "method": "Click",
+      "parameterTypes": [],
+      "summary": "Dispatches the Clicked event with this tab\u0027s settings type."
+    }
+  ]
+}

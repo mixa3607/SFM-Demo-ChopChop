@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMoveToNextDestination",
+      "name": "NPCMoveToNextDestination",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that picks a roaming or pathway movement strategy from the NPC\u0027s current NPCMovementConfig and forwards state lifecycle calls to it."
+    },
+    {
+      "target": "field",
+      "type": "NPCMoveToNextDestination",
+      "name": "_config",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Config the active movement strategy was built from; OnStateEnter rebuilds the strategy when the NPC\u0027s config changes."
+    },
+    {
+      "target": "method",
+      "type": "NPCMoveToNextDestination",
+      "name": null,
+      "method": "InitMovementStrategy",
+      "parameterTypes": [
+        "NPCMovementConfigSO"
+      ],
+      "summary": "Creates the roaming or pathway movement action matching the config subtype, passing the NavMeshAgent and spawn position for roaming."
+    }
+  ]
+}

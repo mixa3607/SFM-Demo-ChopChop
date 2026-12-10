@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransformAnchor",
+      "name": "TransformAnchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CreateAssetMenu ScriptableObject anchor that lets providers publish and consumers read a shared Transform at runtime."
+    }
+  ]
+}

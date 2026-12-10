@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RaiseVoidEventActionSO",
+      "name": "RaiseVoidEventActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject state action that raises a configured VoidEventChannelSO when the owning state is entered."
+    },
+    {
+      "target": "field",
+      "type": "RaiseVoidEventActionSO",
+      "name": "voidEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel whose OnEventRaised delegate is invoked on state enter by RaiseVoidEventAction."
+    }
+  ]
+}

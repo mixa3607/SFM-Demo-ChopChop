@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AlwaysFalseConditionSO",
+      "name": "AlwaysFalseConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition asset whose produced AlwaysFalseCondition never passes, used to permanently block a transition."
+    }
+  ]
+}

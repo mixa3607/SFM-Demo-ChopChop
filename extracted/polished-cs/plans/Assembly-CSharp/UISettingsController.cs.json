@@ -1,0 +1,82 @@
+{
+  "renames": [
+    {
+      "type": "UISettingsController",
+      "method": "SwitchTab",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "o",
+      "new": "tab",
+      "line": 95
+    },
+    {
+      "type": "UISettingsController",
+      "method": "SwitchTab",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "selectedIndex",
+      "line": 95
+    },
+    {
+      "type": "UISettingsController",
+      "method": "SwitchTab",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num2",
+      "new": "nextIndex",
+      "line": 98
+    },
+    {
+      "type": "UISettingsController",
+      "method": "SaveLaguageSettings",
+      "parameterTypes": [
+        "Locale"
+      ],
+      "old": "local",
+      "new": "locale",
+      "line": 104
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingsController",
+      "name": "UISettingsController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Settings panel controller that swaps between audio, graphics and language sub-panels and persists changes to SettingsSO."
+    },
+    {
+      "target": "field",
+      "type": "UISettingsController",
+      "name": "SaveSettingsEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised after any settings category is saved so listeners can persist the current SettingsSO."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsController",
+      "name": null,
+      "method": "SwitchTab",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Steps the selected tab by one using the sign of the input orientation, clamping to the tab list bounds."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsController",
+      "name": null,
+      "method": "SaveLaguageSettings",
+      "parameterTypes": [
+        "Locale"
+      ],
+      "summary": "Stores the chosen locale in SettingsSO and raises SaveSettingsEvent."
+    }
+  ]
+}

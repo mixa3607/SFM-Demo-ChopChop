@@ -1,0 +1,24 @@
+{
+  "renames": [
+    {
+      "type": "SettingsSO",
+      "method": "SaveLanguageSettings",
+      "parameterTypes": [
+        "Locale"
+      ],
+      "old": "local",
+      "new": "locale",
+      "line": 63
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsSO",
+      "name": "SettingsSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding the player\u0027s audio, graphics, and locale preferences, persisted to and restored from Save data by SettingsSystem."
+    }
+  ]
+}

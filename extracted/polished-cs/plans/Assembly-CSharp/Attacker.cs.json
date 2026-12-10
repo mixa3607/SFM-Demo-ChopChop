@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Attacker",
+      "name": "Attacker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggles the melee attack hitbox GameObject, typically invoked from character attack animation events."
+    }
+  ]
+}

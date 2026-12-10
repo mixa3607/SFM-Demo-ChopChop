@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemTypeSO",
+      "name": "ItemTypeSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject describing an item category: its localized action label, color, inventory tab, and the inventory action (cook/use/equip) items of this type trigger."
+    },
+    {
+      "target": "field",
+      "type": "ItemTypeSO",
+      "name": "_actionName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized verb shown on the inventory action button when an item of this type is selected."
+    },
+    {
+      "target": "field",
+      "type": "ItemTypeSO",
+      "name": "_actionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which inventory action event UIInventory dispatches for items of this type."
+    },
+    {
+      "target": "field",
+      "type": "ItemTypeSO",
+      "name": "_tabType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inventory tab this item type is grouped under; UIInventory filters visible items by matching tab."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GetHitEffectConfigSO",
+      "name": "GetHitEffectConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding the tint color, duration, and pulse speed consumed by GetHitFlashingEffectAction to flash a damageable\u0027s material when it is hit."
+    },
+    {
+      "target": "field",
+      "type": "GetHitEffectConfigSO",
+      "name": "_getHitFlashingColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color blended into the material\u0027s _MainColor while the get-hit flash is active."
+    },
+    {
+      "target": "field",
+      "type": "GetHitEffectConfigSO",
+      "name": "_getHitFlashingDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Length in seconds of the get-hit flash, also used as the pulse period for the tint oscillation."
+    },
+    {
+      "target": "field",
+      "type": "GetHitEffectConfigSO",
+      "name": "_getHitFlashingSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of tint pulses per flash duration; higher values make the flash blink faster."
+    }
+  ]
+}

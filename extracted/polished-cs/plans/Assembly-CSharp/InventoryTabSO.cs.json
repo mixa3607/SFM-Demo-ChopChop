@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InventoryTabSO",
+      "name": "InventoryTabSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject describing one inventory tab (icon and category), consumed by UIInventoryTabs and UIInventoryTab."
+    },
+    {
+      "target": "field",
+      "type": "InventoryTabSO",
+      "name": "_tabIcon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sprite displayed on the corresponding UIInventoryTab button."
+    },
+    {
+      "target": "field",
+      "type": "InventoryTabSO",
+      "name": "_tabType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Item category filtered in the inventory when this tab is selected."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InteractionType",
+      "name": "InteractionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Classifies the kind of interaction available from a trigger, derived from object tags in InteractionManager and forwarded to the interaction UI event channel."
+    },
+    {
+      "target": "field",
+      "type": "InteractionType",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel meaning no interactable is present; used to hide the interaction prompt."
+    },
+    {
+      "target": "field",
+      "type": "InteractionType",
+      "name": "PickUp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned to objects tagged \u0022Pickable\u0022 and resolved by the collect flow that grants the item and destroys the object."
+    },
+    {
+      "target": "field",
+      "type": "InteractionType",
+      "name": "Cook",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned to objects tagged \u0022CookingPot\u0022; triggers cooking start and switches input to menu mode."
+    },
+    {
+      "target": "field",
+      "type": "InteractionType",
+      "name": "Talk",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned to objects tagged \u0022NPC\u0022; starts dialogue with the target\u0027s StepController and switches input to dialogue mode."
+    }
+  ]
+}

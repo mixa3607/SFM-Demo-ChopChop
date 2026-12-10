@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsList",
+      "name": "CreditsList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable root of the credits JSON asset that UICredits deserializes to render the scrolling contributor roll."
+    }
+  ]
+}

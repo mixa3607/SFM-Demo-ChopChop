@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayerIsInZoneSO",
+      "name": "PlayerIsInZoneSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject condition whose zone value determines which player-zone flag the PlayerIsInZone condition reads from the state machine\u0027s Critter."
+    },
+    {
+      "target": "field",
+      "type": "PlayerIsInZoneSO",
+      "name": "zone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the zone queried by PlayerIsInZone: Alert maps to Critter.isPlayerInAlertZone, Attack to isPlayerInAttackZone."
+    }
+  ]
+}

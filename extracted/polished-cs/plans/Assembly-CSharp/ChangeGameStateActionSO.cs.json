@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChangeGameStateActionSO",
+      "name": "ChangeGameStateActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject authoring asset that spawns a ChangeGameStateAction to switch the shared GameStateSO to _newGameState at the configured transition moment."
+    },
+    {
+      "target": "field",
+      "type": "ChangeGameStateActionSO",
+      "name": "_newGameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target state; Gameplay and Combat are routed through GameStateSO\u0027s alert-enemy removal/addition instead of UpdateGameState."
+    },
+    {
+      "target": "field",
+      "type": "ChangeGameStateActionSO",
+      "name": "_whenToRun",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine moment (enter or exit) at which the spawned action performs the switch."
+    },
+    {
+      "target": "field",
+      "type": "ChangeGameStateActionSO",
+      "name": "_gameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared runtime game-state holder mutated by the spawned action."
+    }
+  ]
+}

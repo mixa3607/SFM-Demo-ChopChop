@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioConfigurationSO",
+      "name": "AudioConfigurationSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset bundling a full set of AudioSource playback settings so many emitters can share one consistent audio configuration."
+    },
+    {
+      "target": "type",
+      "type": "AudioConfigurationSO.PriorityLevel",
+      "name": "AudioConfigurationSO.PriorityLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Discrete audio priority buckets backing AudioSource.priority, where 0 is most important and 256 least important."
+    },
+    {
+      "target": "method",
+      "type": "AudioConfigurationSO",
+      "name": null,
+      "method": "ApplyTo",
+      "parameterTypes": [
+        "AudioSource"
+      ],
+      "summary": "Pushes every configured mixer, volume, spatial, and priority setting onto the supplied AudioSource; used by AudioConfigApplier and other runtime audio components."
+    }
+  ]
+}

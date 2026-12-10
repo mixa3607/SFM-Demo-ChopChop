@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "UISettingFieldsFiller",
+      "method": "SetField",
+      "parameterTypes": [
+        "SettingField",
+        "UISettingItemFiller"
+      ],
+      "old": "o",
+      "new": "locale",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingFieldsFiller",
+      "name": "UISettingFieldsFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps each SettingField to a UISettingItemFiller row, hiding unused rows and pre-selecting the current locale, volume, or fullscreen value."
+    },
+    {
+      "target": "method",
+      "type": "UISettingFieldsFiller",
+      "name": "IsFullscreen",
+      "method": "IsFullscreen",
+      "parameterTypes": [],
+      "summary": "Returns the fullscreen pagination index reversed: 0 when fullscreen is on, 1 when off."
+    }
+  ]
+}

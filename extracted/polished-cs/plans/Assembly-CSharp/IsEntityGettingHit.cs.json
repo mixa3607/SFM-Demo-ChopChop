@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsEntityGettingHit",
+      "name": "IsEntityGettingHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that is satisfied while the owner\u0027s Damageable reports it is currently being hit."
+    },
+    {
+      "target": "method",
+      "type": "IsEntityGettingHit",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true when the cached Damageable exists and its GetHit flag is set."
+    }
+  ]
+}

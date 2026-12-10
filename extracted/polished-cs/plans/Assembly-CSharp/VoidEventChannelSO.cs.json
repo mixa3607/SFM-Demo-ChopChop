@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VoidEventChannelSO",
+      "name": "VoidEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel without payload; subscribers hook OnEventRaised and RaiseEvent forwards the signal to all of them."
+    },
+    {
+      "target": "field",
+      "type": "VoidEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Listener list invoked by RaiseEvent; consumers subscribe in OnEnable and unsubscribe in OnDisable."
+    },
+    {
+      "target": "method",
+      "type": "VoidEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [],
+      "summary": "Broadcasts the event to all currently registered OnEventRaised listeners, doing nothing when no one is subscribed."
+    }
+  ]
+}

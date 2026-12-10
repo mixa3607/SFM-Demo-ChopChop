@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCWalkingSO",
+      "name": "IsNPCWalkingSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that instantiates IsNPCWalkingCondition, which evaluates true while the NPC\u0027s npcState is Walk."
+    }
+  ]
+}

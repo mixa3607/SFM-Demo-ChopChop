@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioCueOnTriggerEnter",
+      "name": "AudioCueOnTriggerEnter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays the sibling AudioCue when a Collider whose GameObject matches the configured tag enters this trigger volume."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueOnTriggerEnter",
+      "name": "_tagToDetect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tag required on the entering collider\u0027s GameObject for the cue to play; defaults to \u0022Player\u0022."
+    },
+    {
+      "target": "method",
+      "type": "AudioCueOnTriggerEnter",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Plays the attached AudioCue once when a collider bearing the configured tag enters the trigger."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParticlePoolSO",
+      "name": "ParticlePoolSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject pool of ParticleSystem instances whose members are produced by the assigned ParticleFactorySO."
+    },
+    {
+      "target": "field",
+      "type": "ParticlePoolSO",
+      "name": "_factory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Factory used to create pooled ParticleSystem instances; must be a ParticleFactorySO."
+    }
+  ]
+}

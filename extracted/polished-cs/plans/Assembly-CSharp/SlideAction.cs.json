@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SlideAction",
+      "name": "SlideAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that makes the protagonist slide down the surface recorded in lastHit by overriding movementVector each frame."
+    },
+    {
+      "target": "method",
+      "type": "SlideAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Projects the contact normal onto the XZ plane (5f gravity multiplier times 0.4f factor) and sets movementVector along the resulting downhill tangent."
+    }
+  ]
+}

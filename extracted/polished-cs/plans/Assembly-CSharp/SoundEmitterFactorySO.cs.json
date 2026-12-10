@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundEmitterFactorySO",
+      "name": "SoundEmitterFactorySO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that creates SoundEmitter instances for SoundEmitterPoolSO by instantiating the configured prefab."
+    },
+    {
+      "target": "field",
+      "type": "SoundEmitterFactorySO",
+      "name": "prefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SoundEmitter prefab cloned by Create for each pooled emitter."
+    }
+  ]
+}

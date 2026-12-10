@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FloatEventChannelSO",
+      "name": "FloatEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a single float to subscribers, used to relay volume-level changes between settings UI and audio systems."
+    },
+    {
+      "target": "field",
+      "type": "FloatEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscriber list (e.g. AudioManager) invoked with the broadcast float value when RaiseEvent fires."
+    },
+    {
+      "target": "method",
+      "type": "FloatEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Broadcasts the supplied float to all listeners if any are registered."
+    }
+  ]
+}

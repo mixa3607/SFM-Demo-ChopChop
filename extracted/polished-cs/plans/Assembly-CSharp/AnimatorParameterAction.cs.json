@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AnimatorParameterAction",
+      "name": "AnimatorParameterAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime state action that writes a configured Animator parameter when the owning state is entered or exited, as directed by its AnimatorParameterActionSO."
+    },
+    {
+      "target": "field",
+      "type": "AnimatorParameterAction",
+      "name": "_parameterHash",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached Animator.StringToHash of the SO\u0027s parameterName, used for all parameter writes."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayAudioCueActionSO",
+      "name": "PlayAudioCueActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action asset that, on state enter, raises a play request for its audio cue through the bound audio cue event channel at the state machine\u0027s position."
+    }
+  ]
+}

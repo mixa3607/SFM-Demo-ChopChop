@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IStateComponent",
+      "name": "IStateComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared contract for state actions and transitions so a State can drive their enter/exit callbacks uniformly."
+    }
+  ]
+}

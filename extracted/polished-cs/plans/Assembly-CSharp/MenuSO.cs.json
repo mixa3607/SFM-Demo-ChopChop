@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuSO",
+      "name": "MenuSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu scene descriptor that UIManager raises through its LoadEventChannelSO when returning to the main menu."
+    }
+  ]
+}

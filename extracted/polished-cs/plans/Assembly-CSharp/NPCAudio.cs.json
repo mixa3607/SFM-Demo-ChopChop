@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCAudio",
+      "name": "NPCAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NPC audio cue player that routes serialized cues through the inherited SFX event channel, suppressing them while the game is in the Cutscene state."
+    }
+  ]
+}

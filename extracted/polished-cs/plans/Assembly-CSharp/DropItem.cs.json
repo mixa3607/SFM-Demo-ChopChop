@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DropItem",
+      "name": "DropItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable weighted entry inside a DropGroup, pairing an item definition with its drop chance for DropReward\u0027s reward selection."
+    },
+    {
+      "target": "field",
+      "type": "DropItem",
+      "name": "_item",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Item definition whose Prefab is instantiated when this entry wins the weighted roll."
+    },
+    {
+      "target": "field",
+      "type": "DropItem",
+      "name": "_itemDropRate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Weight accumulated by DropReward and compared against a random value to pick one drop from the group."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueClip",
+      "name": "DialogueClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timeline clip asset whose playable DialogueBehaviour fires a dialogue line; DialogueTrack injects the event channels into each clip."
+    },
+    {
+      "target": "field",
+      "type": "DialogueClip",
+      "name": "_template",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized DialogueBehaviour template cloned into the playable by CreatePlayable, carrying the dialogue line, actor and pause settings."
+    },
+    {
+      "target": "field",
+      "type": "DialogueClip",
+      "name": "PlayDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialogue-line event channel assigned from the owning DialogueTrack and forwarded to the template behaviour."
+    },
+    {
+      "target": "field",
+      "type": "DialogueClip",
+      "name": "PauseTimelineEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause-timeline event channel assigned from the owning DialogueTrack and forwarded to the template behaviour."
+    },
+    {
+      "target": "method",
+      "type": "DialogueClip",
+      "name": null,
+      "method": "CreatePlayable",
+      "parameterTypes": [
+        "PlayableGraph",
+        "GameObject"
+      ],
+      "summary": "Creates the DialogueBehaviour playable from the template and copies this clip\u0027s event channels onto it."
+    }
+  ]
+}

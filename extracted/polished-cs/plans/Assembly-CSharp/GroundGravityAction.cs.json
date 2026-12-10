@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroundGravityAction",
+      "name": "GroundGravityAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that pins the Protagonist\u0027s vertical velocity to the SO\u0027s constant verticalPull (default -5) every update while grounded, overriding gravity/air motion."
+    },
+    {
+      "target": "method",
+      "type": "GroundGravityAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Stamps a fixed downward Y velocity onto movementVector so jumping/falling physics is suppressed during this state."
+    }
+  ]
+}

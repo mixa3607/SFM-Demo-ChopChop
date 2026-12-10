@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LoadingInterfaceController",
+      "name": "LoadingInterfaceController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shows or hides the loading screen GameObject in response to a boolean event channel while enabled."
+    },
+    {
+      "target": "field",
+      "type": "LoadingInterfaceController",
+      "name": "_loadingInterface",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root GameObject toggled active by the loading screen event."
+    },
+    {
+      "target": "field",
+      "type": "LoadingInterfaceController",
+      "name": "_toggleLoadingScreen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel whose boolean payload is forwarded to the loading interface\u0027s active state."
+    }
+  ]
+}

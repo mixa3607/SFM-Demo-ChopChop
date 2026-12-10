@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Attack",
+      "name": "Attack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger-based hitbox that damages a non-allied Damageable on entry, using AttackConfigSO for its strength; it is disabled until a state machine toggles it via IsAttackReloadedCondition."
+    },
+    {
+      "target": "method",
+      "type": "Attack",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Starts disabled so attacks only trigger during an explicitly activated state."
+    }
+  ]
+}

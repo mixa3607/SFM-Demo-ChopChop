@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StateCondition",
+      "name": "StateCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs a Condition instance with the boolean result it must produce for its owning StateTransition to fire."
+    },
+    {
+      "target": "field",
+      "type": "StateCondition",
+      "name": "_stateMachine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine that owns the evaluated condition instance."
+    },
+    {
+      "target": "field",
+      "type": "StateCondition",
+      "name": "_expectedResult",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Boolean the condition\u0027s cached statement must equal for this condition to be satisfied."
+    },
+    {
+      "target": "method",
+      "type": "StateCondition",
+      "name": null,
+      "method": "IsMet",
+      "parameterTypes": [],
+      "summary": "Returns whether the condition\u0027s cached statement matches the expected result, without re-evaluating it."
+    }
+  ]
+}

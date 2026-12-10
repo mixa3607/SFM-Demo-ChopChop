@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaypointData",
+      "name": "WaypointData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable waypoint entry stored in PathwayConfigSO.Waypoints and consumed by PathwayMovementAction to drive NPC patrol destinations."
+    },
+    {
+      "target": "field",
+      "type": "WaypointData",
+      "name": "waypoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Primary destination position the NavMeshAgent is sent to for this patrol stop."
+    },
+    {
+      "target": "field",
+      "type": "WaypointData",
+      "name": "corners",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Intermediate corner points that shape the path toward the waypoint."
+    }
+  ]
+}

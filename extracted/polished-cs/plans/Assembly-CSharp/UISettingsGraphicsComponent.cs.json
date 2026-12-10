@@ -1,0 +1,105 @@
+{
+  "renames": [
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "SetResolutionField",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "resolutionLabel",
+      "line": 121
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "GetResolutionsList",
+      "parameterTypes": [],
+      "old": "list",
+      "new": "resolutions",
+      "line": 129
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "GetCurrentResolutionIndex",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "resolution",
+      "line": 143
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "GetCurrentShadowDistanceTier",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "tierIndex",
+      "line": 175
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "GetCurrentShadowDistanceTier",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "tier",
+      "line": 175
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "GetCurrentShadowDistanceTier",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "tier",
+      "line": 181
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "SetAntiAliasingField",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "optionLabel",
+      "line": 241
+    },
+    {
+      "type": "UISettingsGraphicsComponent",
+      "method": "GetDropdownData",
+      "parameterTypes": [
+        "string[]",
+        "string[]"
+      ],
+      "old": "list",
+      "new": "dropdownData",
+      "line": 275
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingsGraphicsComponent",
+      "name": "UISettingsGraphicsComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Graphics settings tab that edits resolution, MSAA sample count, shadow distance and fullscreen state live, caching a baseline for ResetSettings and publishing changes through the _save event."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsGraphicsComponent",
+      "name": null,
+      "method": "Init",
+      "parameterTypes": [],
+      "summary": "Reads the current screen, MSAA and URP shadow settings and records them as the saved baseline restored by ResetSettings and OnDisable."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsGraphicsComponent",
+      "name": null,
+      "method": "OnDisable",
+      "parameterTypes": [],
+      "summary": "Reverts every graphics setting to the saved baseline when the panel is hidden, then detaches the pagination and button listeners."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsGraphicsComponent",
+      "name": null,
+      "method": "SaveSettings",
+      "parameterTypes": [],
+      "summary": "Commits the current selections as the new baseline and raises _save with resolution index, MSAA count, shadow distance and fullscreen flag."
+    }
+  ]
+}

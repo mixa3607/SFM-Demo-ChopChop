@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CritterAudio",
+      "name": "CritterAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Critter-specific audio cue player that raises idle/move/attack/hit/death play events on the shared SFX channel, suppressed while the game state is Cutscene."
+    }
+  ]
+}

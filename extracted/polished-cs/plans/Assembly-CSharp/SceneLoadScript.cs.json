@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneLoadScript",
+      "name": "SceneLoadScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that additively loads the scene identified by scenePath \u002B sceneName when entered, and only if that scene is not already loaded."
+    },
+    {
+      "target": "field",
+      "type": "SceneLoadScript",
+      "name": "scenePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path prefix prepended to sceneName when calling SceneManager.LoadSceneAsync."
+    },
+    {
+      "target": "field",
+      "type": "SceneLoadScript",
+      "name": "sceneName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene name used both for the already-loaded check and as the async load target."
+    },
+    {
+      "target": "method",
+      "type": "SceneLoadScript",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Scans currently loaded scenes and additively loads the configured scene if its name is not already present."
+    }
+  ]
+}

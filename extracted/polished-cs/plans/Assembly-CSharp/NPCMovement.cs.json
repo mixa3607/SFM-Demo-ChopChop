@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovement",
+      "name": "NPCMovement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the NPC\u0027s active movement config, which it swaps when the movement event channel raises a new config."
+    },
+    {
+      "target": "field",
+      "type": "NPCMovement",
+      "name": "_npcMovementConfig",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the movement strategy (roaming or pathway) consumed by NPCMoveToNextDestination."
+    },
+    {
+      "target": "field",
+      "type": "NPCMovement",
+      "name": "_channel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel that broadcasts config changes so movement can be retargeted at runtime."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovement",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Subscribes to the movement event channel so raised configs replace the active one."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovement",
+      "name": null,
+      "method": "Respond",
+      "parameterTypes": [
+        "NPCMovementConfigSO"
+      ],
+      "summary": "Applies a config broadcast on the event channel as the new active movement config."
+    }
+  ]
+}

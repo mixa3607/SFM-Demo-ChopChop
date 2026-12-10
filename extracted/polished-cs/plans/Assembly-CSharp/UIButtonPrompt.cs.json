@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIButtonPrompt",
+      "name": "UIButtonPrompt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Swaps a prompt\u0027s background sprite and key text between the keyboard and controller variants; driven by UIActionButton.FillInventoryButton."
+    },
+    {
+      "target": "method",
+      "type": "UIButtonPrompt",
+      "name": null,
+      "method": "SetButtonPrompt",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Switches the prompt to the keyboard sprite/label when isKeyboard is true, otherwise to the controller sprite/label."
+    }
+  ]
+}

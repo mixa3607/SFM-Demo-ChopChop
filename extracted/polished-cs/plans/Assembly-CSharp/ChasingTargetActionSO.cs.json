@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChasingTargetActionSO",
+      "name": "ChasingTargetActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject configuration consumed by ChasingTargetAction, supplying the anchor whose position to pursue and the NavMeshAgent speed to use while chasing."
+    },
+    {
+      "target": "field",
+      "type": "ChasingTargetActionSO",
+      "name": "_targetTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime anchor whose current Value.position is set as the NavMeshAgent destination each update."
+    },
+    {
+      "target": "field",
+      "type": "ChasingTargetActionSO",
+      "name": "_chasingSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Agent speed applied on state entry while the chase action is active."
+    }
+  ]
+}

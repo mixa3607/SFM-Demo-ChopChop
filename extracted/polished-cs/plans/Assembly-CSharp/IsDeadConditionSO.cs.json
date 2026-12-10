@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsDeadConditionSO",
+      "name": "IsDeadConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject condition asset that spawns IsDeadCondition, which passes while the state machine\u0027s Damageable reports IsDead."
+    }
+  ]
+}

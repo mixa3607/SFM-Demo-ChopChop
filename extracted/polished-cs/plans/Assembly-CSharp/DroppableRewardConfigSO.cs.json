@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DroppableRewardConfigSO",
+      "name": "DroppableRewardConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject drop table consumed by DropReward, defining how far items scatter and which ordered drop groups are evaluated on death."
+    },
+    {
+      "target": "field",
+      "type": "DroppableRewardConfigSO",
+      "name": "_scatteringDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum radial distance an instantiated drop is offset from the death position in DropReward.DropOneReward."
+    },
+    {
+      "target": "field",
+      "type": "DroppableRewardConfigSO",
+      "name": "_dropGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered groups evaluated one by one, stopping at the first group whose DropRate roll fails."
+    },
+    {
+      "target": "method",
+      "type": "DroppableRewardConfigSO",
+      "name": null,
+      "method": "DropSpecialItem",
+      "parameterTypes": [],
+      "summary": "Returns an extra group to drop before the regular groups; the base config never drops a special item, subclasses override this."
+    }
+  ]
+}

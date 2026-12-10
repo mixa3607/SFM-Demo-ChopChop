@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Critter",
+      "name": "Critter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether the player is inside this critter\u0027s alert/attack trigger zones and holds the currently targeted Damageable for the state machine."
+    },
+    {
+      "target": "field",
+      "type": "Critter",
+      "name": "isPlayerInAlertZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by the alert trigger volume; true while the player is within detection range."
+    },
+    {
+      "target": "field",
+      "type": "Critter",
+      "name": "isPlayerInAttackZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by the attack trigger volume; true while the player is within striking range."
+    },
+    {
+      "target": "field",
+      "type": "Critter",
+      "name": "currentTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Damageable acquired from the alert trigger; consumed by IsTargetDeadCondition and cleared when it dies."
+    },
+    {
+      "target": "method",
+      "type": "Critter",
+      "name": null,
+      "method": "OnAlertTriggerChange",
+      "parameterTypes": [
+        "Boolean",
+        "GameObject"
+      ],
+      "summary": "Wired to the alert trigger\u0027s enter/exit callbacks; acquires the entering player\u0027s Damageable and subscribes to its OnDie event."
+    },
+    {
+      "target": "method",
+      "type": "Critter",
+      "name": null,
+      "method": "OnAttackTriggerChange",
+      "parameterTypes": [
+        "Boolean",
+        "GameObject"
+      ],
+      "summary": "Wired to the attack trigger\u0027s enter/exit callbacks; only records whether the player is in attack range."
+    },
+    {
+      "target": "method",
+      "type": "Critter",
+      "name": null,
+      "method": "OnTargetDead",
+      "parameterTypes": [],
+      "summary": "Handles the current target\u0027s OnDie event by clearing the target and both zone flags."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "IPool",
+      "method": "Prewarm",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "count",
+      "line": 5
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPool",
+      "name": "IPool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for an object pool that can be prewarmed and from which members are requested and returned."
+    },
+    {
+      "target": "method",
+      "type": "IPool",
+      "name": null,
+      "method": "Prewarm",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Fills the pool with the given number of created members, typically a one-time warmup."
+    }
+  ]
+}

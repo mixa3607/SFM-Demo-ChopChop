@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FallCatcher",
+      "name": "FallCatcher",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that records the adjacent path for respawn and kills the player on entry."
+    },
+    {
+      "target": "field",
+      "type": "FallCatcher",
+      "name": "_leadsToPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path recorded into the shared path storage so the player respawns past this fall."
+    },
+    {
+      "target": "field",
+      "type": "FallCatcher",
+      "name": "_pathStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared save-state asset whose lastPathTaken is overwritten when the player falls in."
+    }
+  ]
+}

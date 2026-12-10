@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShadowDistanceTier",
+      "name": "ShadowDistanceTier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable shadow-quality preset pairing a URP shadow distance with its localized dropdown label, consumed by UISettingsGraphicsComponent."
+    },
+    {
+      "target": "field",
+      "type": "ShadowDistanceTier",
+      "name": "Distance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shadow distance written to UniversalRenderPipelineAsset.shadowDistance when this tier is selected."
+    },
+    {
+      "target": "field",
+      "type": "ShadowDistanceTier",
+      "name": "TierDescription",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized display name shown in the shadow distance settings dropdown."
+    }
+  ]
+}

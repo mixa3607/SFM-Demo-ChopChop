@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VoidEventListener",
+      "name": "VoidEventListener",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour that forwards OnEventRaised from a VoidEventChannelSO to a serialized UnityEvent while enabled."
+    },
+    {
+      "target": "field",
+      "type": "VoidEventListener",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector-wired UnityEvent invoked whenever the referenced channel raises its signal."
+    }
+  ]
+}

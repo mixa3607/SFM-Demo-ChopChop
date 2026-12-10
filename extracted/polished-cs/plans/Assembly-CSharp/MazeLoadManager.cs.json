@@ -1,0 +1,200 @@
+{
+  "renames": [
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "num",
+      "new": "baseZ",
+      "line": 94
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "num2",
+      "new": "baseX",
+      "line": 95
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component2",
+      "new": "northEastTile",
+      "line": 109
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component3",
+      "new": "eastTile",
+      "line": 113
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component4",
+      "new": "southEastTile",
+      "line": 117
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component5",
+      "new": "southTile",
+      "line": 121
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component6",
+      "new": "southWestTile",
+      "line": 125
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component7",
+      "new": "westTile",
+      "line": 129
+    },
+    {
+      "type": "MazeLoadManager",
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "old": "component8",
+      "new": "northWestTile",
+      "line": 133
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MazeLoadManager",
+      "name": "MazeLoadManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Repositions the eight surrounding maze tiles around the player\u0027s current tile whenever MazeTile reports a player trigger."
+    },
+    {
+      "target": "field",
+      "type": "MazeLoadManager",
+      "name": "tileDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space spacing between adjacent maze tiles; initialized to 25 units in the constructor."
+    },
+    {
+      "target": "method",
+      "type": "MazeLoadManager",
+      "name": null,
+      "method": "SurroundingTiles",
+      "parameterTypes": [],
+      "summary": "Maps the current tileId to the permutation of mazeAreas passed to ArrangeSurroundingTiles, rotating the neighbor ring to match the active tile."
+    },
+    {
+      "target": "method",
+      "type": "MazeLoadManager",
+      "name": null,
+      "method": "ArrangeSurroundingTiles",
+      "parameterTypes": [
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject",
+        "GameObject"
+      ],
+      "summary": "Places each neighboring maze area at its compass offset from posX/posZ and tags its MazeTile with the matching TileDirection."
+    }
+  ]
+}

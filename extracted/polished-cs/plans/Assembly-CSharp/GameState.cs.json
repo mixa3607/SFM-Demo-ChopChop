@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameState",
+      "name": "GameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mutually exclusive gameplay modes tracked by GameStateSO, which raises the combat-state event whenever Combat is entered or left."
+    },
+    {
+      "target": "field",
+      "type": "GameState",
+      "name": "Gameplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normal exploration mode that allows movement, interaction, and opening the inventory or cooking screen."
+    },
+    {
+      "target": "field",
+      "type": "GameState",
+      "name": "Combat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set automatically by GameStateSO while at least one alert enemy is registered."
+    }
+  ]
+}

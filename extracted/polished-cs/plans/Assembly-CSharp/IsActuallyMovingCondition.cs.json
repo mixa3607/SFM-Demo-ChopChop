@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsActuallyMovingCondition",
+      "name": "IsActuallyMovingCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that is true when the state machine\u0027s CharacterController moves faster than a squared threshold; instantiated by IsActuallyMovingConditionSO."
+    },
+    {
+      "target": "field",
+      "type": "IsActuallyMovingCondition",
+      "name": "_treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed threshold (default 0.02 from IsActuallyMovingConditionSO) compared against the controller velocity\u0027s magnitude."
+    }
+  ]
+}

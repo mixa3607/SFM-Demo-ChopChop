@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "UICredits",
+      "method": "FillCreditsRoller",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "contributorsText",
+      "line": 57
+    },
+    {
+      "type": "UICredits",
+      "method": "SetCreditsText",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "contributorsText",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UICredits",
+      "name": "UICredits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Credits screen that loads contributor entries from a text asset into the rolling credits view and raises OnCloseCredits when the roll ends or the menu-close input fires."
+    },
+    {
+      "target": "field",
+      "type": "UICredits",
+      "name": "_creditsRollEndEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised when the credit roll finishes so listeners can react to the end of the credits sequence."
+    }
+  ]
+}

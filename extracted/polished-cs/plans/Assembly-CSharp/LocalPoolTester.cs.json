@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocalPoolTester",
+      "name": "LocalPoolTester",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Manual smoke-test MonoBehaviour that spawns a runtime ParticlePoolSO/ParticleFactorySO, prewarms and re-parents the pool to exercise pooling lifecycle."
+    },
+    {
+      "target": "field",
+      "type": "LocalPoolTester",
+      "name": "_initialPoolSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of particles prewarmed into the test pool before requests are served."
+    },
+    {
+      "target": "method",
+      "type": "LocalPoolTester",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Builds the pool/factory, prewarms it, plays two particles, then toggles the pool parent to verify re-parenting keeps pooled instances alive."
+    },
+    {
+      "target": "method",
+      "type": "LocalPoolTester",
+      "name": null,
+      "method": "DoParticleBehaviour",
+      "parameterTypes": [
+        "ParticleSystem"
+      ],
+      "summary": "Scatters, plays, and stops a pooled particle, then returns it to the pool once all live particles have died."
+    }
+  ]
+}

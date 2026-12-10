@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsSystem",
+      "name": "SettingsSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Boots persisted settings from disk, applies them to audio event channels, resolution, URP asset and locale, and re-saves when the SaveSettings event fires."
+    },
+    {
+      "target": "field",
+      "type": "SettingsSystem",
+      "name": "SaveSettingsEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Void channel raised by the settings UI to trigger writing the current settings to disk."
+    },
+    {
+      "target": "field",
+      "type": "SettingsSystem",
+      "name": "_urpAsset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "URP pipeline asset whose global shadow distance and MSAA sample count are overridden from saved settings."
+    },
+    {
+      "target": "method",
+      "type": "SettingsSystem",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Loads the save file, hydrates the settings asset from it, then pushes the values to the runtime systems."
+    },
+    {
+      "target": "method",
+      "type": "SettingsSystem",
+      "name": null,
+      "method": "SetCurrentSettings",
+      "parameterTypes": [],
+      "summary": "Broadcasts volumes on the audio channels and applies resolution (falling back to the current one when the saved index is out of range), URP quality and locale."
+    },
+    {
+      "target": "method",
+      "type": "SettingsSystem",
+      "name": null,
+      "method": "SaveSettings",
+      "parameterTypes": [],
+      "summary": "Persists the current save data to disk when the SaveSettings event is raised."
+    }
+  ]
+}

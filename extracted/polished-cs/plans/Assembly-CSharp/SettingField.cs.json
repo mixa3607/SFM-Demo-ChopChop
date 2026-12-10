@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingField",
+      "name": "SettingField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable settings entry consumed by UISettingFieldsFiller to pick the control kind and localized label for one option."
+    },
+    {
+      "target": "field",
+      "type": "SettingField",
+      "name": "settingTabsType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Settings tab (Language, Graphics, Audio) the option is grouped under."
+    }
+  ]
+}

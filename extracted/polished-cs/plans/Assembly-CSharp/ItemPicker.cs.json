@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "ItemPicker",
+      "method": "PickItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "pickedItem",
+      "line": 9
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemPicker",
+      "name": "ItemPicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity component that broadcasts a picked ItemSO through a shared ItemEventChannelSO."
+    },
+    {
+      "target": "field",
+      "type": "ItemPicker",
+      "name": "_addItemEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel the picked item is raised on; listeners receive it via ItemEventChannelSO.OnEventRaised."
+    },
+    {
+      "target": "method",
+      "type": "ItemPicker",
+      "name": null,
+      "method": "PickItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Raises the assigned add-item channel with the picked item when a channel is wired."
+    }
+  ]
+}

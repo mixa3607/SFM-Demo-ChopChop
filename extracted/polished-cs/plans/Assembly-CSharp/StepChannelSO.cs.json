@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StepChannelSO",
+      "name": "StepChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a StepSO to registered listeners, letting game systems signal that a step should begin."
+    },
+    {
+      "target": "field",
+      "type": "StepChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Listeners invoked by RaiseEvent with the step being started; null when nothing is subscribed."
+    },
+    {
+      "target": "method",
+      "type": "StepChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "StepSO"
+      ],
+      "summary": "Notifies all subscribers of OnEventRaised with the given step, guarded against a null listener list."
+    }
+  ]
+}

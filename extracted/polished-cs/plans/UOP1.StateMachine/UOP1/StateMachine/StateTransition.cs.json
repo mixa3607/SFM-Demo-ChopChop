@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StateTransition",
+      "name": "StateTransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns one state\u0027s outgoing transition: its condition groups and the target State to enter when a group evaluates true."
+    },
+    {
+      "target": "field",
+      "type": "StateTransition",
+      "name": "_resultGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of consecutive conditions in each AND/OR group; an empty array is normalized to a single empty group."
+    },
+    {
+      "target": "field",
+      "type": "StateTransition",
+      "name": "_results",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-group evaluation results reused across a single ShouldTransition pass."
+    },
+    {
+      "target": "method",
+      "type": "StateTransition",
+      "name": null,
+      "method": "TryGetTransiton",
+      "parameterTypes": [
+        "State"
+      ],
+      "summary": "Outputs the target state and returns true when any condition group is satisfied; the misspelled name is preserved from the original API."
+    },
+    {
+      "target": "method",
+      "type": "StateTransition",
+      "name": null,
+      "method": "ShouldTransition",
+      "parameterTypes": [],
+      "summary": "Evaluates condition groups in order, short-circuiting inside a group so a failed condition skips that group\u0027s remaining conditions."
+    },
+    {
+      "target": "method",
+      "type": "StateTransition",
+      "name": null,
+      "method": "ClearConditionsCache",
+      "parameterTypes": [],
+      "summary": "Clears each condition\u0027s cached statement so conditions are re-evaluated on the next transition check."
+    }
+  ]
+}

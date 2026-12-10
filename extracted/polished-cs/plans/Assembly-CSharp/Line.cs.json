@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Line",
+      "name": "Line",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One entry in a DialogueDataSO: the speaking actor, sequential localized text pages, and optional branching choices."
+    },
+    {
+      "target": "field",
+      "type": "Line",
+      "name": "_textList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized text pages advanced one per input, until choices or the next line is reached."
+    },
+    {
+      "target": "field",
+      "type": "Line",
+      "name": "_choices",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Branching options shown by DialogueManager once all text pages of this line are exhausted; may be null."
+    },
+    {
+      "target": "method",
+      "type": "Line",
+      "name": null,
+      "method": "SetActor",
+      "parameterTypes": [
+        "Comment"
+      ],
+      "summary": "Parses the actor name from an imported comment\u0027s text into the ActorID enum for this line\u0027s speaker."
+    }
+  ]
+}

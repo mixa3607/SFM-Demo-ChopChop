@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingTabsFiller",
+      "name": "UISettingTabsFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds the serialized settings tab widgets to a SettingsType list, forwarding tab clicks to UISettingsController via ChooseTab."
+    },
+    {
+      "target": "field",
+      "type": "UISettingTabsFiller",
+      "name": "ChooseTab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised when a tab is clicked; consumed by UISettingsController.OpenSetting to switch the active settings panel."
+    },
+    {
+      "target": "method",
+      "type": "UISettingTabsFiller",
+      "name": null,
+      "method": "FillTabs",
+      "parameterTypes": [
+        "List\u003CSettingsType\u003E"
+      ],
+      "summary": "Populates each serialized tab with its SettingsType label, marks the first tab selected, and subscribes click handling."
+    },
+    {
+      "target": "method",
+      "type": "UISettingTabsFiller",
+      "name": null,
+      "method": "SelectTab",
+      "parameterTypes": [
+        "SettingsType"
+      ],
+      "summary": "Highlights only the tab matching the given type by letting every tab compare against its own stored type."
+    },
+    {
+      "target": "method",
+      "type": "UISettingTabsFiller",
+      "name": null,
+      "method": "ChangeTab",
+      "parameterTypes": [
+        "SettingsType"
+      ],
+      "summary": "Per-tab click relay that forwards the selected SettingsType to the ChooseTab listeners."
+    }
+  ]
+}

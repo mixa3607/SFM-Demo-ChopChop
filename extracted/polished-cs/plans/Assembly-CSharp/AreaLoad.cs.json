@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AreaLoad",
+      "name": "AreaLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that swaps one set of GameObjects for another while the player is inside it, hiding the area-to-show group on Awake."
+    },
+    {
+      "target": "field",
+      "type": "AreaLoad",
+      "name": "areaToHide",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameObjects hidden while the trigger is occupied and restored on exit."
+    },
+    {
+      "target": "field",
+      "type": "AreaLoad",
+      "name": "areaToShow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameObjects revealed while the trigger is occupied and hidden again on exit."
+    },
+    {
+      "target": "field",
+      "type": "AreaLoad",
+      "name": "area1Hidden",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State flag set while the hide-area objects are deactivated by the trigger."
+    },
+    {
+      "target": "field",
+      "type": "AreaLoad",
+      "name": "area2Shown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State flag set while the show-area objects are activated by the trigger."
+    }
+  ]
+}

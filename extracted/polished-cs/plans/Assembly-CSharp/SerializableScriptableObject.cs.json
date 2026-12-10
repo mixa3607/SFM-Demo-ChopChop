@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SerializableScriptableObject",
+      "name": "SerializableScriptableObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base ScriptableObject for game data assets (items, quests, steps) that carries a serialized GUID for stable asset identity."
+    },
+    {
+      "target": "field",
+      "type": "SerializableScriptableObject",
+      "name": "_guid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent asset identifier, hidden from the inspector and exposed read-only through Guid."
+    }
+  ]
+}

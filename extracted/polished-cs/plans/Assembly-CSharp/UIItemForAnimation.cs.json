@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "UIItemForAnimation",
+      "method": "SetItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToDisplay",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIItemForAnimation",
+      "name": "UIItemForAnimation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooking-result animation panel that shows the selected item\u0027s preview and tints its background with the item type color."
+    },
+    {
+      "target": "field",
+      "type": "UIItemForAnimation",
+      "name": "_bgLocalizedImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Background sprite event used when the item supplies a localized preview image."
+    },
+    {
+      "target": "field",
+      "type": "UIItemForAnimation",
+      "name": "_itemPreviewImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preview image assigned directly when the item\u0027s preview is not localized."
+    },
+    {
+      "target": "field",
+      "type": "UIItemForAnimation",
+      "name": "_bgImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Background tinted with the item type\u0027s color on every SetItem call."
+    },
+    {
+      "target": "method",
+      "type": "UIItemForAnimation",
+      "name": null,
+      "method": "SetItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Configures the panel for the given item, picking its localized or direct preview and applying the item type color."
+    }
+  ]
+}

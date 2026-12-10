@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HasReceivedEventSO",
+      "name": "HasReceivedEventSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State condition asset whose HasReceivedEventCondition succeeds once the assigned event channel raises during the current state."
+    },
+    {
+      "target": "field",
+      "type": "HasReceivedEventSO",
+      "name": "voidEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel subscribed by HasReceivedEventCondition in Awake; raising it marks the condition as satisfied."
+    }
+  ]
+}

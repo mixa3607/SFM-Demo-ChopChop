@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AnimatorMoveSpeedActionSO",
+      "name": "AnimatorMoveSpeedActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action asset that creates an AnimatorMoveSpeedAction feeding the protagonist\u0027s movement-input magnitude into a chosen animator float parameter."
+    },
+    {
+      "target": "field",
+      "type": "AnimatorMoveSpeedActionSO",
+      "name": "parameterName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animator float parameter (hashed once at action creation) that receives the current movement-input magnitude each state update."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HasHitHeadCondition",
+      "name": "HasHitHeadCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that fires when the protagonist is moving upward but the CharacterController reports a ceiling collision, cancelling the jump."
+    },
+    {
+      "target": "field",
+      "type": "HasHitHeadCondition",
+      "name": "_transform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached state-machine transform, resolved during Awake alongside the other components."
+    },
+    {
+      "target": "field",
+      "type": "HasHitHeadCondition",
+      "name": "_characterController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Used to read collisionFlags and detect an overhead (Above) hit."
+    },
+    {
+      "target": "method",
+      "type": "HasHitHeadCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true and zeroes upward velocity when rising into a ceiling (collisionFlags == 2, i.e. CollisionFlags.Above); otherwise returns false."
+    }
+  ]
+}

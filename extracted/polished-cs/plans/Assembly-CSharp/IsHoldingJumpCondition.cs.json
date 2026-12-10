@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsHoldingJumpCondition",
+      "name": "IsHoldingJumpCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that succeeds while the Protagonist\u0027s jump input is held, instantiated via IsHoldingJumpConditionSO."
+    }
+  ]
+}

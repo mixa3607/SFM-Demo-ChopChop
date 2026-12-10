@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIMainMenu",
+      "name": "UIMainMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Main menu panel whose button action delegates are wired by UIMenuManager to start/continue/settings/credits/exit flows."
+    },
+    {
+      "target": "field",
+      "type": "UIMainMenu",
+      "name": "_continueButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Continue button kept non-interactable until a save file exists."
+    },
+    {
+      "target": "method",
+      "type": "UIMainMenu",
+      "name": null,
+      "method": "SetMenuScreen",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles the continue button on save availability and gives keyboard/controller focus to the default button."
+    }
+  ]
+}

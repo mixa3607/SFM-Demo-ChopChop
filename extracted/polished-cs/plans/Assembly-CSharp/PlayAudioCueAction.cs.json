@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayAudioCueAction",
+      "name": "PlayAudioCueAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that raises a play request on the channel configured in its PlayAudioCueActionSO whenever the owning state is entered."
+    },
+    {
+      "target": "field",
+      "type": "PlayAudioCueAction",
+      "name": "_stateMachineTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached transform of the owning state machine, used as the spatial origin for the audio cue."
+    },
+    {
+      "target": "method",
+      "type": "PlayAudioCueAction",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Forwards the configured cue, configuration, and state machine position to the audio cue event channel\u0027s play event."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AerialMovementActionSO",
+      "name": "AerialMovementActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding the tuning values used by AerialMovementAction to move the protagonist horizontally while airborne."
+    },
+    {
+      "target": "field",
+      "type": "AerialMovementActionSO",
+      "name": "_speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum horizontal speed reached along a movement axis when input is fully applied."
+    },
+    {
+      "target": "field",
+      "type": "AerialMovementActionSO",
+      "name": "_acceleration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-frame rate at which horizontal velocity approaches the target speed."
+    }
+  ]
+}

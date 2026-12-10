@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovementSwitcher",
+      "name": "NPCMovementSwitcher",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Broadcasts the assigned NPC movement profile on the serialized event channel when SwitchMovement is invoked."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovementSwitcher",
+      "name": null,
+      "method": "SwitchMovement",
+      "parameterTypes": [],
+      "summary": "Raises the movement channel event with the configured profile, no-op if either serialized reference is unassigned."
+    }
+  ]
+}

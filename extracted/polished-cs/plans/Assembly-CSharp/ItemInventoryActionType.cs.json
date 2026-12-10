@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemInventoryActionType",
+      "name": "ItemInventoryActionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The action an item offers in the inventory; authored on ItemTypeSO.ActionType and dispatched by UIInventory when the action button is clicked."
+    },
+    {
+      "target": "field",
+      "type": "ItemInventoryActionType",
+      "name": "Cook",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises the cook-recipe event, but only enabled when the pot is nearby and all recipe ingredients are available."
+    },
+    {
+      "target": "field",
+      "type": "ItemInventoryActionType",
+      "name": "DoNothing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hides the action button, making the item non-interactable."
+    }
+  ]
+}

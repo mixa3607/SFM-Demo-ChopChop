@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "Interaction",
+      "method": ".ctor",
+      "parameterTypes": [
+        "InteractionType",
+        "GameObject"
+      ],
+      "old": "t",
+      "new": "interactionType",
+      "line": 10
+    },
+    {
+      "type": "Interaction",
+      "method": ".ctor",
+      "parameterTypes": [
+        "InteractionType",
+        "GameObject"
+      ],
+      "old": "obj",
+      "new": "targetObject",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Interaction",
+      "name": "Interaction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs an interaction type with the world GameObject it applies to; queued and consumed by InteractionManager."
+    }
+  ]
+}

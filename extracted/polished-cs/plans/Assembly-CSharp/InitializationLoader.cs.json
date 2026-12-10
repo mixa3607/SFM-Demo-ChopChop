@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "InitializationLoader",
+      "method": "LoadEventChannel",
+      "parameterTypes": [
+        "AsyncOperationHandle\u003CSceneInstance\u003E"
+      ],
+      "old": "obj",
+      "new": "managersSceneHandle",
+      "line": 24
+    },
+    {
+      "type": "InitializationLoader",
+      "method": "LoadMainMenu",
+      "parameterTypes": [
+        "AsyncOperationHandle\u003CLoadEventChannelSO\u003E"
+      ],
+      "old": "obj",
+      "new": "channelHandle",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InitializationLoader",
+      "name": "InitializationLoader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bootstrap loader that additively loads the persistent managers scene, resolves the LoadEventChannelSO, requests the menu scene, and unloads the bootstrap scene at build index 0."
+    },
+    {
+      "target": "field",
+      "type": "InitializationLoader",
+      "name": "_managersScene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent managers scene loaded additively first so its scene loader can service later load requests."
+    },
+    {
+      "target": "field",
+      "type": "InitializationLoader",
+      "name": "_menuToLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu scene passed to the load channel once initialization completes."
+    },
+    {
+      "target": "field",
+      "type": "InitializationLoader",
+      "name": "_menuLoadChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset reference to the LoadEventChannelSO used to dispatch the menu load request."
+    }
+  ]
+}

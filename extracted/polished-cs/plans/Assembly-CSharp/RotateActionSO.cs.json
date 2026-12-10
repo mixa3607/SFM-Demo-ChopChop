@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RotateActionSO",
+      "name": "RotateActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject config for RotateAction, exposed via CreateAssetMenu so rotation tuning can be authored as an asset."
+    },
+    {
+      "target": "field",
+      "type": "RotateActionSO",
+      "name": "turnSmoothTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothing time (seconds) passed to Mathf.SmoothDamp when the protagonist rotates toward its movement direction."
+    }
+  ]
+}

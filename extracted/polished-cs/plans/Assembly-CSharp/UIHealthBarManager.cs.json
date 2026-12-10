@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIHealthBarManager",
+      "name": "UIHealthBarManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initializes the protagonist\u0027s runtime health from the health config and redistributes it across heart displays whenever the UI-update event channel fires."
+    },
+    {
+      "target": "field",
+      "type": "UIHealthBarManager",
+      "name": "_heartImages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Heart displays in order; each covers an equal share (max health / count) of the total health."
+    },
+    {
+      "target": "field",
+      "type": "UIHealthBarManager",
+      "name": "_UIUpdateNeeded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel raised on health changes to refresh the heart fill amounts."
+    },
+    {
+      "target": "method",
+      "type": "UIHealthBarManager",
+      "name": null,
+      "method": "InitializeHealthBar",
+      "parameterTypes": [],
+      "summary": "Sets both max and current health to the config\u0027s initial value and refreshes the hearts."
+    },
+    {
+      "target": "method",
+      "type": "UIHealthBarManager",
+      "name": null,
+      "method": "UpdateHeartImages",
+      "parameterTypes": [],
+      "summary": "Gives fully-filled hearts, then a partial fill for the boundary heart, and empty hearts for the remainder."
+    }
+  ]
+}

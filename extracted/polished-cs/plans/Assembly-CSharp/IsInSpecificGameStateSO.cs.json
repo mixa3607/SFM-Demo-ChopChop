@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsInSpecificGameStateSO",
+      "name": "IsInSpecificGameStateSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject condition that succeeds when GameStateSO.CurrentGameState matches the configured target state."
+    },
+    {
+      "target": "field",
+      "type": "IsInSpecificGameStateSO",
+      "name": "gameStateToCheck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target state compared against the live current state by IsInSpecificGameStateCondition.Statement."
+    },
+    {
+      "target": "field",
+      "type": "IsInSpecificGameStateSO",
+      "name": "gameStateSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared game-state asset whose CurrentGameState is read at condition evaluation time."
+    }
+  ]
+}

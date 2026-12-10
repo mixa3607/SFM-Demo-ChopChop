@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsAttackReloadedConditionSO",
+      "name": "IsAttackReloadedConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject condition asset (CreateAssetMenu) that instantiates an IsAttackReloadedCondition, which evaluates true once the current attack\u0027s reload duration has elapsed."
+    }
+  ]
+}

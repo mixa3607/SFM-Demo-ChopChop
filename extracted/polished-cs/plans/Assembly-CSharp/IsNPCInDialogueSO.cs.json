@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCInDialogueSO",
+      "name": "IsNPCInDialogueSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine asset whose IsNPCDialogueCondition succeeds while the NPC\u0027s StepController reports it is in dialogue."
+    }
+  ]
+}

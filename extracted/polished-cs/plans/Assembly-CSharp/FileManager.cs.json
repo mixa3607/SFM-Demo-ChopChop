@@ -1,0 +1,25 @@
+{
+  "renames": [
+    {
+      "type": "FileManager",
+      "method": "MoveFile",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "old": "path2",
+      "new": "destinationPath",
+      "line": 46
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileManager",
+      "name": "FileManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static helper that reads, writes, and atomically backs up save files under Application.persistentDataPath for the SaveSystem."
+    }
+  ]
+}

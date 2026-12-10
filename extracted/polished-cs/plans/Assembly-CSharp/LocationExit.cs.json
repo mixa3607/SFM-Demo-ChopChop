@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocationExit",
+      "name": "LocationExit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-transition trigger that records the path taken and requests loading the linked location when the player enters it."
+    },
+    {
+      "target": "field",
+      "type": "LocationExit",
+      "name": "_locationToLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Destination scene requested through the load event channel when the player exits."
+    },
+    {
+      "target": "field",
+      "type": "LocationExit",
+      "name": "_leadsToPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path stamped into the path storage as the last path taken, so it survives the scene transition."
+    },
+    {
+      "target": "field",
+      "type": "LocationExit",
+      "name": "_pathStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent asset that records the most recently traversed path across scene loads."
+    },
+    {
+      "target": "field",
+      "type": "LocationExit",
+      "name": "_locationExitLoadChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Load event channel that dispatches the scene transition request to the scene loader."
+    },
+    {
+      "target": "method",
+      "type": "LocationExit",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "On player entry, records the taken path and requests the destination scene with a fade and no loading screen."
+    }
+  ]
+}

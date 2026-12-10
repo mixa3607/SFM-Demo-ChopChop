@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetGetHitState",
+      "name": "ResetGetHitState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that clears the Damageable.GetHit flag when the get-hit state exits, so the entity can register future hits."
+    },
+    {
+      "target": "method",
+      "type": "ResetGetHitState",
+      "name": null,
+      "method": "OnStateExit",
+      "parameterTypes": [],
+      "summary": "Resets Damageable.GetHit, which ReceiveAnAttack sets on each hit, completing the get-hit reaction cycle."
+    }
+  ]
+}

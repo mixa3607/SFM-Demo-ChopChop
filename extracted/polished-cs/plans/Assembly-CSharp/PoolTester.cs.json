@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PoolTester",
+      "name": "PoolTester",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo behaviour that requests ten ParticleSystems from a ParticlePoolSO at startup and returns each one after its effect finishes."
+    },
+    {
+      "target": "field",
+      "type": "PoolTester",
+      "name": "_pool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Particle pool the tester draws from; particles are returned once their particle count reaches zero."
+    },
+    {
+      "target": "method",
+      "type": "PoolTester",
+      "name": null,
+      "method": "DoParticleBehaviour",
+      "parameterTypes": [
+        "ParticleSystem"
+      ],
+      "summary": "Places the particle at a random point within radius 5, plays it, waits for its main duration and full emission stop, then returns it to the pool."
+    }
+  ]
+}

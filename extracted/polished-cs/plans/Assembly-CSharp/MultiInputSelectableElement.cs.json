@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiInputSelectableElement",
+      "name": "MultiInputSelectableElement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards pointer-enter, pointer-exit, and selection events to the MenuSelectionHandler resolved under the transform root, keeping mouse and gamepad navigation in sync."
+    },
+    {
+      "target": "field",
+      "type": "MultiInputSelectableElement",
+      "name": "_menuSelectionHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared handler cached in Awake from the root\u0027s children; receives every forwarded navigation event."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DestroyEntitySO",
+      "name": "DestroyEntitySO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action asset that instantiates DestroyEntity, which destroys the state machine\u0027s GameObject on state enter."
+    }
+  ]
+}

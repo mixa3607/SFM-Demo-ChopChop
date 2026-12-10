@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "SceneLoader",
+      "method": "OnGameplayManagersLoaded",
+      "parameterTypes": [
+        "AsyncOperationHandle\u003CSceneInstance\u003E"
+      ],
+      "old": "obj",
+      "new": "handle",
+      "line": 81
+    },
+    {
+      "type": "SceneLoader",
+      "method": "OnNewSceneLoaded",
+      "parameterTypes": [
+        "AsyncOperationHandle\u003CSceneInstance\u003E"
+      ],
+      "old": "obj",
+      "new": "handle",
+      "line": 125
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneLoader",
+      "name": "SceneLoader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribes to LoadEventChannelSO location/menu requests and drives additive scene loading with fade, loading-screen, and input-lock sequencing."
+    },
+    {
+      "target": "field",
+      "type": "SceneLoader",
+      "name": "_gameplayScene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent gameplay-managers scene loaded once and kept alive across location and menu transitions."
+    },
+    {
+      "target": "field",
+      "type": "SceneLoader",
+      "name": "_gameplayManagerLoadingOpHandle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Handle for the persistent gameplay-managers scene; unloaded when returning to a menu."
+    },
+    {
+      "target": "method",
+      "type": "SceneLoader",
+      "name": null,
+      "method": "UnloadPreviousScene",
+      "parameterTypes": [],
+      "summary": "Locks input, fades out, unloads the current scene, then kicks off loading of the queued scene."
+    },
+    {
+      "target": "method",
+      "type": "SceneLoader",
+      "name": null,
+      "method": "OnNewSceneLoaded",
+      "parameterTypes": [
+        "AsyncOperationHandle\u003CSceneInstance\u003E"
+      ],
+      "summary": "Makes the freshly loaded scene active, raises scene-ready, and reverses the loading/fade effects."
+    }
+  ]
+}

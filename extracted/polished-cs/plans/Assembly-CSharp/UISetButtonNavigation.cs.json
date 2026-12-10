@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISetButtonNavigation",
+      "name": "UISetButtonNavigation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds explicit uGUI Navigation chains among child UISettingItemFiller items and trailing UIGenericButton rows so controller/keyboard focus moves vertically through the settings list."
+    },
+    {
+      "target": "method",
+      "type": "UISetButtonNavigation",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Caches the setting items if needed and gives initial focus to the first item\u0027s MultiInputButton."
+    },
+    {
+      "target": "method",
+      "type": "UISetButtonNavigation",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Links each setting item\u0027s MultiInputButton up/down to its neighbors, the last item down to the first generic button, and preserves existing left/right navigation."
+    },
+    {
+      "target": "method",
+      "type": "UISetButtonNavigation",
+      "name": null,
+      "method": "SetGenericButtonsNavigations",
+      "parameterTypes": [
+        "MultiInputButton"
+      ],
+      "summary": "Intended to wire the generic button row horizontally, with its first button pointing up to the last setting item\u0027s MultiInputButton."
+    }
+  ]
+}

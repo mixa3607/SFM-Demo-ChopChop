@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClearInputCache_OnEnterSO",
+      "name": "ClearInputCache_OnEnterSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that creates the ClearInputCache_OnEnter state action, which on state enter clears the protagonist\u0027s jump input and resets the interaction type to None."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsMovingConditionSO",
+      "name": "IsMovingConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Creatable asset that configures the moving-input threshold used by the IsMovingCondition state-machine condition."
+    },
+    {
+      "target": "field",
+      "type": "IsMovingConditionSO",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum squared horizontal movement-input magnitude (x*x \u002B z*z) required to count as moving; compared against Protagonist.movementInput."
+    }
+  ]
+}

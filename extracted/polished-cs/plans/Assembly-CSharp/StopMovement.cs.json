@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StopMovement",
+      "name": "StopMovement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that zeroes the protagonist\u0027s movement vector at the moment configured on its owning StopMovementActionSO."
+    },
+    {
+      "target": "property",
+      "type": "StopMovement",
+      "name": "OriginSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Typed view of the base origin SO, exposing the Moment that selects which state callback applies the stop."
+    }
+  ]
+}

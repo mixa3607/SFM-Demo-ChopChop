@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneUnloadScript",
+      "name": "SceneUnloadScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unloads a scene by name when a collider exits this trigger, provided the scene is currently loaded."
+    },
+    {
+      "target": "field",
+      "type": "SceneUnloadScript",
+      "name": "sceneName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the loaded scene to unload when a collider exits the trigger."
+    },
+    {
+      "target": "method",
+      "type": "SceneUnloadScript",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Logs each loaded scene and unloads sceneName asynchronously when a loaded scene name matches."
+    }
+  ]
+}

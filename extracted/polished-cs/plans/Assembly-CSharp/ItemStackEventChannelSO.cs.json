@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "ItemStackEventChannelSO",
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "ItemStack"
+      ],
+      "old": "item",
+      "new": "itemStack",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemStackEventChannelSO",
+      "name": "ItemStackEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts an ItemStack (item plus amount) to subscribers such as InventoryManager and QuestManagerSO."
+    },
+    {
+      "target": "field",
+      "type": "ItemStackEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribers receive the raised ItemStack; QuestManagerSO uses it to grant step rewards and InventoryManager to add them to the inventory."
+    },
+    {
+      "target": "method",
+      "type": "ItemStackEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "ItemStack"
+      ],
+      "summary": "Invokes all subscribers with the given item stack, doing nothing when no listener is registered."
+    }
+  ]
+}

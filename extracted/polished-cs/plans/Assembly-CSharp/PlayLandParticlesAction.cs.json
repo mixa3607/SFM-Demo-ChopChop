@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayLandParticlesAction",
+      "name": "PlayLandParticlesAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that, on exiting a falling state while grounded, scales the player\u0027s land-dust particle intensity by fall distance and plays it through PlayerEffectController."
+    },
+    {
+      "target": "field",
+      "type": "PlayLandParticlesAction",
+      "name": "_coolDown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum seconds between land-particle bursts, preventing repeated triggers during rapid state exits."
+    },
+    {
+      "target": "field",
+      "type": "PlayLandParticlesAction",
+      "name": "t",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timestamp of the last land-particle burst, compared against the cooldown."
+    },
+    {
+      "target": "field",
+      "type": "PlayLandParticlesAction",
+      "name": "_maxFallDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fall distance in world units that maps to full (clamped to 1) land-particle intensity."
+    }
+  ]
+}

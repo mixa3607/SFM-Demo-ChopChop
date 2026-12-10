@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovementEventChannelSO",
+      "name": "NPCMovementEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts an NPCMovementConfigSO so subscribed NPCMovement instances swap their movement settings."
+    },
+    {
+      "target": "field",
+      "type": "NPCMovementEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribers such as NPCMovement register their Respond handler here to receive the broadcasted movement config."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovementEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "NPCMovementConfigSO"
+      ],
+      "summary": "Broadcasts the given config to all subscribers; no-op when nothing is subscribed."
+    }
+  ]
+}

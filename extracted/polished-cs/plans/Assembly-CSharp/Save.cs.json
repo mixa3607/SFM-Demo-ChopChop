@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "Save",
+      "method": "LoadFromJson",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "obj",
+      "new": "engineObject",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Save",
+      "name": "Save",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable save payload holding settings, the current location, inventory item stacks and finished questline item GUIDs, persisted as JSON by SaveSystem."
+    },
+    {
+      "target": "field",
+      "type": "Save",
+      "name": "_finishedQuestlineItemsGUIds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GUIDs of questline reward items already granted, restored into QuestManagerSO on load."
+    },
+    {
+      "target": "method",
+      "type": "Save",
+      "name": null,
+      "method": "SaveSettings",
+      "parameterTypes": [
+        "SettingsSO"
+      ],
+      "summary": "Copies the current audio, display and locale settings from the SettingsSO into the save fields."
+    },
+    {
+      "target": "method",
+      "type": "Save",
+      "name": null,
+      "method": "LoadFromJson",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Overwrites this instance from the given JSON, rejecting Engine object types outside the Editor."
+    }
+  ]
+}

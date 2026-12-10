@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction",
+      "name": "DOTweenCYInstruction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Coroutine yields that block via keepWaiting until a Tween reaches a given lifecycle state; each mirrors the matching AsyncWaitFor* helper in DOTweenModuleUnityVersion."
+    },
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction.WaitForCompletion",
+      "name": "WaitForCompletion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps waiting until the tween is inactive or has fully completed."
+    },
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction.WaitForRewind",
+      "name": "WaitForRewind",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps waiting until the tween has played once and its virtual position has rewound to zero."
+    },
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction.WaitForKill",
+      "name": "WaitForKill",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps waiting while the tween remains active, i.e. until it is killed."
+    },
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction.WaitForElapsedLoops",
+      "name": "WaitForElapsedLoops",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps waiting until the tween has completed the requested number of loops."
+    },
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction.WaitForPosition",
+      "name": "WaitForPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps waiting until the tween\u0027s cumulative virtual position passes the requested value."
+    },
+    {
+      "target": "type",
+      "type": "DOTweenCYInstruction.WaitForStart",
+      "name": "WaitForStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps waiting until the tween has started playing at least once."
+    },
+    {
+      "target": "field",
+      "type": "DOTweenCYInstruction.WaitForElapsedLoops",
+      "name": "elapsedLoops",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of completed loops the yield must reach before releasing."
+    },
+    {
+      "target": "field",
+      "type": "DOTweenCYInstruction.WaitForPosition",
+      "name": "position",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cumulative tween position (loop count plus fractional progress) to wait past."
+    }
+  ]
+}

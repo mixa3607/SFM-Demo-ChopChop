@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LoadEventChannelSO",
+      "name": "LoadEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that requests loading a GameSceneSO and is consumed by SceneLoader via OnLoadingRequested."
+    },
+    {
+      "target": "field",
+      "type": "LoadEventChannelSO",
+      "name": "OnLoadingRequested",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with the target scene, whether to show the loading screen, and whether to fade the screen; SceneLoader binds this to LoadLocation and LoadMenu."
+    },
+    {
+      "target": "method",
+      "type": "LoadEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "GameSceneSO",
+        "bool",
+        "bool"
+      ],
+      "summary": "Notifies listeners of a load request, warning if no SceneLoader is currently subscribed."
+    }
+  ]
+}

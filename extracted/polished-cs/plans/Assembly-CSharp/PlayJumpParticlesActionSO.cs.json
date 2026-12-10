@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayJumpParticlesActionSO",
+      "name": "PlayJumpParticlesActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory for PlayJumpParticlesAction, which calls PlayerEffectController.PlayJumpParticles when its state is entered."
+    }
+  ]
+}

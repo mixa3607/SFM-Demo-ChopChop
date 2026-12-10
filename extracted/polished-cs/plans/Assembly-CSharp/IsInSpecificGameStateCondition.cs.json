@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsInSpecificGameStateCondition",
+      "name": "IsInSpecificGameStateCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that passes while the referenced GameStateSO\u0027s current state matches the configured gameStateToCheck."
+    }
+  ]
+}

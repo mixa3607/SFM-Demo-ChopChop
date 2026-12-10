@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimeElapsedRandomCondition",
+      "name": "TimeElapsedRandomCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State condition that passes once a random duration chosen from the origin SO\u0027s min/max timer lengths has elapsed since state entry."
+    },
+    {
+      "target": "field",
+      "type": "TimeElapsedRandomCondition",
+      "name": "timerLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Randomly sampled at state entry from the origin SO\u0027s min/max range and added to the start time."
+    },
+    {
+      "target": "method",
+      "type": "TimeElapsedRandomCondition",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Records the current time and rolls a fresh random timer length for this state instance."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsDeadCondition",
+      "name": "IsDeadCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that evaluates true while the state machine\u0027s Damageable reports IsDead, driving the death state transition."
+    }
+  ]
+}

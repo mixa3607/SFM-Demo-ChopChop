@@ -1,0 +1,44 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StateSO",
+      "name": "StateSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject describing a single state and the actions it runs; TransitionTableSO turns it into a runtime State."
+    },
+    {
+      "target": "field",
+      "type": "StateSO",
+      "name": "_actions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State actions instantiated and executed while this state is active."
+    },
+    {
+      "target": "method",
+      "type": "StateSO",
+      "name": null,
+      "method": "GetState",
+      "parameterTypes": [
+        "StateMachine",
+        "Dictionary\u003CScriptableObject, object\u003E"
+      ],
+      "summary": "Returns the cached runtime State for this asset, or builds and registers it with its instantiated actions."
+    },
+    {
+      "target": "method",
+      "type": "StateSO",
+      "name": null,
+      "method": "GetActions",
+      "parameterTypes": [
+        "StateActionSO[]",
+        "StateMachine",
+        "Dictionary\u003CScriptableObject, object\u003E"
+      ],
+      "summary": "Resolves each StateActionSO into a shared runtime StateAction via the createdInstances cache."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIPaginationFiller",
+      "name": "UIPaginationFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds and updates the row of pagination dot images shown next to a setting option, driven by UISettingItemFiller.FillSettingField."
+    },
+    {
+      "target": "field",
+      "type": "UIPaginationFiller",
+      "name": "maxSpacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal spacing between dots when the pagination count is below 10."
+    },
+    {
+      "target": "field",
+      "type": "UIPaginationFiller",
+      "name": "minSpacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal spacing between dots when the pagination count reaches 20 or more."
+    },
+    {
+      "target": "field",
+      "type": "UIPaginationFiller",
+      "name": "_instantiatedImages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pool of reused dot images; only the first paginationCount entries are kept active."
+    },
+    {
+      "target": "method",
+      "type": "UIPaginationFiller",
+      "name": null,
+      "method": "SetPagination",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Ensures enough dot images exist, activates exactly paginationCount of them, highlights selectedPaginationIndex, and tiers spacing by total count."
+    },
+    {
+      "target": "method",
+      "type": "UIPaginationFiller",
+      "name": null,
+      "method": "SetCurrentPagination",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Re-highlights the selected dot without creating or activating any images."
+    }
+  ]
+}

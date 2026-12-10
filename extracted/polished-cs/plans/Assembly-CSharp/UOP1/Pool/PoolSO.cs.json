@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "PoolSO",
+      "method": "Prewarm",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "amount",
+      "line": 21
+    },
+    {
+      "type": "PoolSO",
+      "method": "Request",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "amount",
+      "line": 47
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PoolSO",
+      "name": "PoolSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject-backed object pool that stacks available members, lazily creating them through its Factory, and prewarms only once until disabled."
+    },
+    {
+      "target": "property",
+      "type": "PoolSO",
+      "name": "HasBeenPrewarmed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards Prewarm against duplicate filling; reset in OnDisable so the pool can be prewarmed again after re-enable."
+    },
+    {
+      "target": "method",
+      "type": "PoolSO",
+      "name": null,
+      "method": "Request",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Requests the given amount of members at once, popping from the stack before creating new instances."
+    }
+  ]
+}

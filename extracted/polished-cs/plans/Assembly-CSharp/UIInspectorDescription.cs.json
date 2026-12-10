@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInspectorDescription",
+      "name": "UIInspectorDescription",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fills the name, description, and health-restoration labels of the inventory inspector panel from an inspected ItemSO."
+    },
+    {
+      "target": "field",
+      "type": "UIInspectorDescription",
+      "name": "_textDescription",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized description label bound to the inspected item\u0027s Description."
+    },
+    {
+      "target": "field",
+      "type": "UIInspectorDescription",
+      "name": "_textHealthRestoration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Text label rendering the item\u0027s health restoration as \u0022\u002BN\u0022, or left empty when the value is zero."
+    },
+    {
+      "target": "field",
+      "type": "UIInspectorDescription",
+      "name": "_textName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized name label; its StringReference receives a single formatting argument (Purpose 0, Amount 1)."
+    },
+    {
+      "target": "method",
+      "type": "UIInspectorDescription",
+      "name": null,
+      "method": "FillDescription",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Binds all three labels from itemToInspect and ensures the name and description objects are set active."
+    }
+  ]
+}

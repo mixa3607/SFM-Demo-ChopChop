@@ -1,0 +1,114 @@
+{
+  "renames": [
+    {
+      "type": "InventorySO",
+      "method": "Add",
+      "parameterTypes": [
+        "ItemSO",
+        "int"
+      ],
+      "old": "item",
+      "new": "itemToAdd",
+      "line": 35
+    },
+    {
+      "type": "InventorySO",
+      "method": "Remove",
+      "parameterTypes": [
+        "ItemSO",
+        "int"
+      ],
+      "old": "item",
+      "new": "itemToRemove",
+      "line": 55
+    },
+    {
+      "type": "InventorySO",
+      "method": "Contains",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToFind",
+      "line": 75
+    },
+    {
+      "type": "InventorySO",
+      "method": "Count",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToCount",
+      "line": 87
+    },
+    {
+      "type": "InventorySO",
+      "method": "IngredientsAvailability",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E"
+      ],
+      "old": "array",
+      "new": "availability",
+      "line": 101
+    },
+    {
+      "type": "InventorySO",
+      "method": "IngredientsAvailability",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E"
+      ],
+      "old": "o",
+      "new": "ownedStack",
+      "line": 104
+    },
+    {
+      "type": "InventorySO",
+      "method": "hasIngredients",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E"
+      ],
+      "old": "o",
+      "new": "ownedStack",
+      "line": 111
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InventorySO",
+      "name": "InventorySO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject inventory whose runtime stacks are reset from the authored defaults by Init and queried by managers and crafting code."
+    },
+    {
+      "target": "field",
+      "type": "InventorySO",
+      "name": "_defaultItems",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Template stacks deep-copied into _items by Init so runtime add/remove never mutates the authored asset."
+    },
+    {
+      "target": "method",
+      "type": "InventorySO",
+      "name": null,
+      "method": "IngredientsAvailability",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E"
+      ],
+      "summary": "Returns one flag per requested ingredient stack indicating whether this inventory holds that item with at least the requested amount."
+    },
+    {
+      "target": "method",
+      "type": "InventorySO",
+      "name": null,
+      "method": "hasIngredients",
+      "parameterTypes": [
+        "List\u003CItemStack\u003E"
+      ],
+      "summary": "True only when every requested ingredient stack is fully covered by this inventory."
+    }
+  ]
+}

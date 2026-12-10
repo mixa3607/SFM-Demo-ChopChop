@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "InteractionManager",
+      "method": "OnTriggerChangeDetected",
+      "parameterTypes": [
+        "bool",
+        "GameObject"
+      ],
+      "old": "obj",
+      "new": "interactableObject",
+      "line": 89
+    },
+    {
+      "type": "InteractionManager",
+      "method": "AddPotentialInteraction",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "old": "obj",
+      "new": "interactableObject",
+      "line": 101
+    },
+    {
+      "type": "InteractionManager",
+      "method": "RemovePotentialInteraction",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "old": "obj",
+      "new": "interactableObject",
+      "line": 124
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InteractionManager",
+      "name": "InteractionManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks trigger-based interactable objects, resolves their InteractionType, and drives pick-up, cooking, and dialogue interactions through event channels."
+    },
+    {
+      "target": "field",
+      "type": "InteractionManager",
+      "name": "currentInteractionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Type of the interaction most recently started, used to decide whether to re-show the interaction UI when it ends."
+    },
+    {
+      "target": "method",
+      "type": "InteractionManager",
+      "name": null,
+      "method": "OnTriggerChangeDetected",
+      "parameterTypes": [
+        "bool",
+        "GameObject"
+      ],
+      "summary": "Adds or removes the given object from the potential interaction list as it enters or leaves a trigger."
+    },
+    {
+      "target": "method",
+      "type": "InteractionManager",
+      "name": null,
+      "method": "AddPotentialInteraction",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Derives the interaction type from the object\u0027s tag (Pickable, CookingPot, NPC) and queues it for the highest-priority first interaction."
+    },
+    {
+      "target": "method",
+      "type": "InteractionManager",
+      "name": null,
+      "method": "RemovePotentialInteraction",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Removes the object\u0027s interaction and refreshes the interaction UI for the remaining potential interactions."
+    }
+  ]
+}

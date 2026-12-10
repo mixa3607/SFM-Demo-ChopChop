@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContributerProfile",
+      "name": "ContributerProfile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable credits entry pairing a contributor\u0027s name with their contribution, listed by CreditsList and rendered as \u0022Name - Contribution\u0022."
+    }
+  ]
+}

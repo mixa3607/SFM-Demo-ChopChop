@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PersistentManagersSO",
+      "name": "PersistentManagersSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker GameSceneSO identifying the bootstrap scene whose managers persist across all subsequent scene loads."
+    }
+  ]
+}

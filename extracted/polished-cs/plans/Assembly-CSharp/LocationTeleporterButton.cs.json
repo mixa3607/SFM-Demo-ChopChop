@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "LocationTeleporterButton",
+      "method": "Start",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "locationName",
+      "line": 27
+    },
+    {
+      "type": "LocationTeleporterButton",
+      "method": "Start",
+      "parameterTypes": [],
+      "old": "text2",
+      "new": "pathName",
+      "line": 28
+    },
+    {
+      "type": "LocationTeleporterButton",
+      "method": "Start",
+      "parameterTypes": [],
+      "old": "text3",
+      "new": "labelText",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocationTeleporterButton",
+      "name": "LocationTeleporterButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug-menu button that labels itself with a destination location and entrance path, then asks its parent EditorTeleporter to teleport there."
+    },
+    {
+      "target": "method",
+      "type": "LocationTeleporterButton",
+      "name": null,
+      "method": "IssueTeleport",
+      "parameterTypes": [],
+      "summary": "Routes the configured location/path pair to the parent EditorTeleporter, which switches paths and raises the load-location request."
+    }
+  ]
+}

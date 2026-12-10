@@ -1,0 +1,36 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AerialMovementAction",
+      "name": "AerialMovementAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that drives the Protagonist\u0027s airborne velocity: accelerates each horizontal axis toward the input-scaled target speed from AerialMovementActionSO and decays it with air resistance when input stops."
+    },
+    {
+      "target": "method",
+      "type": "AerialMovementAction",
+      "name": null,
+      "method": "SetVelocityPerAxis",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Accelerates a single velocity axis toward the input-scaled target speed, clamping the result to that magnitude; applies air resistance instead when there is no input or the axis is already decelerating."
+    },
+    {
+      "target": "method",
+      "type": "AerialMovementAction",
+      "name": null,
+      "method": "ApplyAirResistance",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Decays an axis speed by Protagonist.AIR_RESISTANCE per second, snapping it to zero when the decay would cross the sign."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorTeleporter",
+      "name": "EditorTeleporter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Development cheat UI that toggles a hidden menu and teleports to any LocationSO via a chosen PathSO, broadcasting load requests through the shared LoadEventChannelSO."
+    },
+    {
+      "target": "field",
+      "type": "EditorTeleporter",
+      "name": "_cheatMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cheat menu root object, hidden on Start and toggled by the InputReader cheat-menu event."
+    },
+    {
+      "target": "field",
+      "type": "EditorTeleporter",
+      "name": "_path",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared path storage written before a teleport so the destination knows which entrance was used."
+    },
+    {
+      "target": "field",
+      "type": "EditorTeleporter",
+      "name": "_lastLocationTeleportedTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the previous destination to suppress redundant load requests when the same location is selected twice."
+    },
+    {
+      "target": "method",
+      "type": "EditorTeleporter",
+      "name": null,
+      "method": "Teleport",
+      "parameterTypes": [
+        "LocationSO",
+        "PathSO"
+      ],
+      "summary": "Records the chosen entrance in path storage and raises a load request for the destination, skipping repeats of the last location."
+    }
+  ]
+}

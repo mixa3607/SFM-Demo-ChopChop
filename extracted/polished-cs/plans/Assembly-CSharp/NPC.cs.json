@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPC",
+      "name": "NPC",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a state-machine-driven town character\u0027s NPCState, which StepController flips to Idle/Talk around dialogue and IsNPC*Condition reads to gate transitions."
+    },
+    {
+      "target": "field",
+      "type": "NPC",
+      "name": "npcState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current behavior state observed by IsNPCIdleCondition, IsNPCWalkingCondition and IsNPCTalkingCondition."
+    },
+    {
+      "target": "field",
+      "type": "NPC",
+      "name": "talkingTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Other NPC objects whose state StepController forces to Idle when a dialogue starts and back to Talk when it ends."
+    },
+    {
+      "target": "method",
+      "type": "NPC",
+      "name": null,
+      "method": "SwitchToWalkState",
+      "parameterTypes": [],
+      "summary": "Requests a delayed transition to NPCState.Walk via the WaitBeforeSwitch coroutine."
+    },
+    {
+      "target": "method",
+      "type": "NPC",
+      "name": null,
+      "method": "WaitBeforeSwitch",
+      "parameterTypes": [],
+      "summary": "Waits a random 0-4 seconds so the walk switch is staggered, then sets npcState to Walk."
+    }
+  ]
+}

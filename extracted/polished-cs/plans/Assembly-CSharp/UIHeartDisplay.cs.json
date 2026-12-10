@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIHeartDisplay",
+      "name": "UIHeartDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single heart icon driven by UIHealthBarManager: fills its sliding image by a 0-1 percent and swaps combat visuals based on the shared combat-state event channel."
+    },
+    {
+      "target": "field",
+      "type": "UIHeartDisplay",
+      "name": "_slidingImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Radial-fill image whose fillAmount is set to the heart\u0027s remaining health fraction."
+    },
+    {
+      "target": "field",
+      "type": "UIHeartDisplay",
+      "name": "_combatBackgroundImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overlay shown only while the combat-state channel reports active combat."
+    },
+    {
+      "target": "field",
+      "type": "UIHeartDisplay",
+      "name": "_backgroundImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Heart background whose alpha fades to 0.5 when the heart is empty and is opaque otherwise."
+    },
+    {
+      "target": "field",
+      "type": "UIHeartDisplay",
+      "name": "_combatStateEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared event channel that toggles combat visuals for every heart display."
+    },
+    {
+      "target": "method",
+      "type": "UIHeartDisplay",
+      "name": null,
+      "method": "SetImage",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies a 0-1 fill fraction to the sliding image and dims the background when the heart is empty."
+    }
+  ]
+}

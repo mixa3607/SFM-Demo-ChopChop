@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocationEntrance",
+      "name": "LocationEntrance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spawn entrance that claims the camera when the stored path matches its own, until the scene-ready event fires; SpawnSystem locates entrances by matching EntrancePath against PathStorageSO.lastPathTaken."
+    },
+    {
+      "target": "field",
+      "type": "LocationEntrance",
+      "name": "entranceShot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Virtual camera promoted to priority 100 on activation and dropped to -1 once the transition coroutine fades back to the gameplay camera."
+    },
+    {
+      "target": "field",
+      "type": "LocationEntrance",
+      "name": "_onSceneReady",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-loaded event used to schedule the hand-off from this entrance shot to the gameplay camera."
+    },
+    {
+      "target": "method",
+      "type": "LocationEntrance",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Activates this entrance only when no path was stored and no entrance path is set, or when the stored path equals this entrance\u0027s path."
+    },
+    {
+      "target": "method",
+      "type": "LocationEntrance",
+      "name": null,
+      "method": "PlanTransition",
+      "parameterTypes": [],
+      "summary": "Scene-ready handler that starts the delayed camera transition coroutine."
+    },
+    {
+      "target": "method",
+      "type": "LocationEntrance",
+      "name": null,
+      "method": "TransitionToGameCamera",
+      "parameterTypes": [],
+      "summary": "Waits 0.1 seconds for the camera blend, then resets the entrance shot priority and unsubscribes from the scene-ready event."
+    }
+  ]
+}

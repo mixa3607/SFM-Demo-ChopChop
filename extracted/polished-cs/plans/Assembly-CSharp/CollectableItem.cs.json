@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "CollectableItem",
+      "method": "SetItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "newItem",
+      "line": 23
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollectableItem",
+      "name": "CollectableItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a pickable world object that carries an ItemSO, read by InteractionManager on pickup and spun in place by DropReward."
+    },
+    {
+      "target": "field",
+      "type": "CollectableItem",
+      "name": "_itemGO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Visual child transform rotated continuously so the dropped item is easy to spot."
+    },
+    {
+      "target": "method",
+      "type": "CollectableItem",
+      "name": null,
+      "method": "AnimateItem",
+      "parameterTypes": [],
+      "summary": "Starts an infinite incremental Y rotation of 180 degrees every 5 seconds; no-op when no visual is assigned."
+    }
+  ]
+}

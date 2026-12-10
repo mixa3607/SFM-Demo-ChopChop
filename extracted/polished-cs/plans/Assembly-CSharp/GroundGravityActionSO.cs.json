@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroundGravityActionSO",
+      "name": "GroundGravityActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that configures a GroundGravityAction and supplies its downward vertical velocity."
+    },
+    {
+      "target": "field",
+      "type": "GroundGravityActionSO",
+      "name": "verticalPull",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Y velocity applied to the protagonist\u0027s movementVector each update while on the ground (default -5)."
+    }
+  ]
+}

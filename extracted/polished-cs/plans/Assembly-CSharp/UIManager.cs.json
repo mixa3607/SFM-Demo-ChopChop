@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIManager",
+      "name": "UIManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central UI facade that subscribes to event channels and input events to toggle the dialogue, pause, settings, inventory, popup and cooking screens and to drive game-state transitions."
+    },
+    {
+      "target": "field",
+      "type": "UIManager",
+      "name": "isForCooking",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when the inventory screen was opened from the cooking flow, selecting the recipe tab and re-raising interaction-ended on close."
+    },
+    {
+      "target": "field",
+      "type": "UIManager",
+      "name": "_switchTabDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tab-switching UI shown only while the inventory screen is open."
+    },
+    {
+      "target": "method",
+      "type": "UIManager",
+      "name": null,
+      "method": "ResetUI",
+      "parameterTypes": [],
+      "summary": "Hides every managed UI screen, stops the cooking animation and restores normal time scale when a scene becomes ready."
+    },
+    {
+      "target": "method",
+      "type": "UIManager",
+      "name": null,
+      "method": "OpenInventoryScreen",
+      "parameterTypes": [],
+      "summary": "Opens the inventory in the recipe or cooking-item tab based on isForCooking, switching to menu input and the Inventory game state."
+    },
+    {
+      "target": "method",
+      "type": "UIManager",
+      "name": null,
+      "method": "SetInteractionPanel",
+      "parameterTypes": [
+        "bool",
+        "InteractionType"
+      ],
+      "summary": "Fills and shows the interaction panel outside combat; during combat it only hides the panel."
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "renames": [
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Material",
+        "Gradient",
+        "float"
+      ],
+      "old": "num",
+      "new": "colorKeyCount",
+      "line": 15
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Material",
+        "Gradient",
+        "string",
+        "float"
+      ],
+      "old": "num",
+      "new": "colorKeyCount",
+      "line": 35
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "WaitForCompletion",
+      "parameterTypes": [
+        "Tween",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 51
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "WaitForRewind",
+      "parameterTypes": [
+        "Tween",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 64
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "WaitForKill",
+      "parameterTypes": [
+        "Tween",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 77
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "WaitForElapsedLoops",
+      "parameterTypes": [
+        "Tween",
+        "int",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 90
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "WaitForPosition",
+      "parameterTypes": [
+        "Tween",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 103
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "WaitForStart",
+      "parameterTypes": [
+        "Tween",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 116
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "AsyncWaitForCompletion",
+      "parameterTypes": [
+        "Tween"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 165
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "AsyncWaitForRewind",
+      "parameterTypes": [
+        "Tween"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 181
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "AsyncWaitForKill",
+      "parameterTypes": [
+        "Tween"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 197
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "AsyncWaitForElapsedLoops",
+      "parameterTypes": [
+        "Tween",
+        "int"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 213
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "AsyncWaitForPosition",
+      "parameterTypes": [
+        "Tween",
+        "float"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 229
+    },
+    {
+      "type": "DOTweenModuleUnityVersion",
+      "method": "AsyncWaitForStart",
+      "parameterTypes": [
+        "Tween"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 245
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DOTweenModuleUnityVersion",
+      "name": "DOTweenModuleUnityVersion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity-version DOTween extension helpers that build gradient color sequences and expose coroutine/async waits for Tween completion states."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Material",
+        "Gradient",
+        "float"
+      ],
+      "summary": "Appends one linear-eased color tween per gradient color key so Material.color follows the gradient over duration."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Material",
+        "Gradient",
+        "string",
+        "float"
+      ],
+      "summary": "Same as the color overload but animates the named shader color property instead of Material.color."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "WaitForCompletion",
+      "parameterTypes": [
+        "Tween",
+        "bool"
+      ],
+      "summary": "Returns a yield instruction that keeps waiting until the tween completes, or null when the tween is already inactive; returnCustomYieldInstruction is unused and kept for API compatibility."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "DOOffset",
+      "parameterTypes": [
+        "Material",
+        "Vector2",
+        "int",
+        "float"
+      ],
+      "summary": "Tweens the texture offset of the shader property identified by propertyID, returning null if the material lacks that property."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "DOTiling",
+      "parameterTypes": [
+        "Material",
+        "Vector2",
+        "int",
+        "float"
+      ],
+      "summary": "Tweens the texture scale (tiling) of the shader property identified by propertyID, returning null if the material lacks that property."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "AsyncWaitForRewind",
+      "parameterTypes": [
+        "Tween"
+      ],
+      "summary": "Polls once per frame until the tween has played and its total position returns to zero (rewound to start), or until it becomes inactive."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUnityVersion",
+      "name": null,
+      "method": "AsyncWaitForPosition",
+      "parameterTypes": [
+        "Tween",
+        "float"
+      ],
+      "summary": "Polls once per frame until the tween\u0027s loop-adjusted position reaches the target position, or until it becomes inactive."
+    }
+  ]
+}

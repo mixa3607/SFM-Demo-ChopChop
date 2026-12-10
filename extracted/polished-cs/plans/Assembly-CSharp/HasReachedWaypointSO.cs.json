@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HasReachedWaypointSO",
+      "name": "HasReachedWaypointSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that instantiates the HasReachedWaypoint nav-agent condition for state-machine transitions."
+    }
+  ]
+}

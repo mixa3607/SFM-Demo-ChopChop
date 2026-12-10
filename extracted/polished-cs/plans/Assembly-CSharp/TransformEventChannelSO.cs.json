@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransformEventChannelSO",
+      "name": "TransformEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel broadcasting the spawned player\u0027s Transform; SpawnSystem raises it and TimelineBinder subscribes to bind timeline tracks to the new player."
+    }
+  ]
+}

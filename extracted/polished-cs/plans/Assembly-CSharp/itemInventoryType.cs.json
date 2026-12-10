@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "itemInventoryType",
+      "name": "itemInventoryType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inventory category assigned to an ItemTypeSO and used to group items into recipe, utensil, ingredient, customisation, and dish tabs."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioCue",
+      "name": "AudioCue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene component that plays, stops, and finishes a configured AudioCueSO through an AudioCueEventChannelSO, tracking the returned AudioCueKey."
+    },
+    {
+      "target": "field",
+      "type": "AudioCue",
+      "name": "_playOnStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, plays the cue one second after Start; cleared on disable to prevent delayed playback."
+    },
+    {
+      "target": "field",
+      "type": "AudioCue",
+      "name": "controlKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key returned by the play event and required to later stop or finish this cue instance; Invalid when no cue is active."
+    },
+    {
+      "target": "method",
+      "type": "AudioCue",
+      "name": null,
+      "method": "PlayDelayed",
+      "parameterTypes": [],
+      "summary": "Waits one second, then plays the cue if playback was not disabled in the meantime."
+    },
+    {
+      "target": "method",
+      "type": "AudioCue",
+      "name": null,
+      "method": "PlayAudioCue",
+      "parameterTypes": [],
+      "summary": "Raises the play event at this transform\u0027s position and stores the returned key for later stop/finish calls."
+    },
+    {
+      "target": "method",
+      "type": "AudioCue",
+      "name": null,
+      "method": "StopAudioCue",
+      "parameterTypes": [],
+      "summary": "Requests a stop for the current key, warning if no listener is subscribed, and resets the key when the request is not accepted."
+    },
+    {
+      "target": "method",
+      "type": "AudioCue",
+      "name": null,
+      "method": "FinishAudioCue",
+      "parameterTypes": [],
+      "summary": "Requests a finish for the current key so the cue can complete naturally, resetting the key when not accepted."
+    }
+  ]
+}

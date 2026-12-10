@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IntEventListener",
+      "name": "IntEventListener",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour bridge that subscribes to an IntEventChannelSO while enabled and forwards raised integer values to an inspector-wired IntEvent."
+    },
+    {
+      "target": "field",
+      "type": "IntEventListener",
+      "name": "_channel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel subscribed to in OnEnable and unsubscribed in OnDisable so listeners only react while active."
+    },
+    {
+      "target": "field",
+      "type": "IntEventListener",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector-wired response invoked with the channel\u0027s integer payload whenever the channel fires."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InteractionSO",
+      "name": "InteractionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject describing a single interaction (localized name, icon, and type) that UIInteraction selects by InteractionType to populate the interaction panel."
+    }
+  ]
+}

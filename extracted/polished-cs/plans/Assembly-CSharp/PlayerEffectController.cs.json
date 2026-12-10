@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayerEffectController",
+      "name": "PlayerEffectController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the player\u0027s walking, jump, land and slash particle systems and exposes them to state-machine actions such as ControlWalkingParticlesAction and PlayLandParticlesAction."
+    },
+    {
+      "target": "field",
+      "type": "PlayerEffectController",
+      "name": "_slashEffect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot slash burst that is silenced in Start and replayed via PlaySlashEffect."
+    },
+    {
+      "target": "field",
+      "type": "PlayerEffectController",
+      "name": "_reverseSlashEffect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mirrored slash burst silenced in Start and replayed via PlayReverseSlashEffect."
+    },
+    {
+      "target": "method",
+      "type": "PlayerEffectController",
+      "name": null,
+      "method": "PlayLandParticles",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Scales the land-particle start size between its configured min and max by the falling distance intensity (0..1) supplied by PlayLandParticlesAction, then restores the original curve once emission ends."
+    }
+  ]
+}

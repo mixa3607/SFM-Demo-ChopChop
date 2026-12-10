@@ -1,0 +1,25 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CharacterAudio",
+      "name": "CharacterAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base audio component for characters that routes one-shot SFX cues to the shared event channel, suppressing playback while the game is in the Cutscene state."
+    },
+    {
+      "target": "method",
+      "type": "CharacterAudio",
+      "name": null,
+      "method": "PlayAudio",
+      "parameterTypes": [
+        "AudioCueSO",
+        "AudioConfigurationSO",
+        "Vector3"
+      ],
+      "summary": "Raises a play event for the given cue at the specified world position, unless the current game state is Cutscene."
+    }
+  ]
+}

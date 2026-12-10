@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimeElapsedRandomConditionSO",
+      "name": "TimeElapsedRandomConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scriptable condition config that fails until each state\u0027s randomized timer length, drawn once from [minTimerLength, maxTimerLength], has elapsed."
+    },
+    {
+      "target": "field",
+      "type": "TimeElapsedRandomConditionSO",
+      "name": "minTimerLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound in seconds for each randomized timer interval."
+    },
+    {
+      "target": "field",
+      "type": "TimeElapsedRandomConditionSO",
+      "name": "maxTimerLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound in seconds for each randomized timer interval."
+    }
+  ]
+}

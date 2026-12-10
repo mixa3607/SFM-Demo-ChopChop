@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PathStorageSO",
+      "name": "PathStorageSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-persistent ScriptableObject holding the most recently traversed path so location entrances can pick the matching transition camera."
+    },
+    {
+      "target": "field",
+      "type": "PathStorageSO",
+      "name": "lastPathTaken",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last PathSO traversed, written by LocationExit and FallCatcher and compared by LocationEntrance in Awake to select its camera shot."
+    }
+  ]
+}

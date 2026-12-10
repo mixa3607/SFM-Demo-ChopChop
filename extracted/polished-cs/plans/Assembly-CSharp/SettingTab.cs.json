@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingTab",
+      "name": "SettingTab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable descriptor pairing a settings category with its localized tab title for the settings menu."
+    },
+    {
+      "target": "field",
+      "type": "SettingTab",
+      "name": "settingTabsType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Settings category this tab represents (Language, Graphics, or Audio)."
+    },
+    {
+      "target": "field",
+      "type": "SettingTab",
+      "name": "title",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized display label shown on the tab."
+    }
+  ]
+}

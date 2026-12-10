@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIGenericButton",
+      "name": "UIGenericButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu button wrapper that binds a localized label to a MultiInputButton and exposes a Clicked action that host screens subscribe to."
+    },
+    {
+      "target": "field",
+      "type": "UIGenericButton",
+      "name": "_buttonText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized string event that renders the button\u0027s caption text."
+    },
+    {
+      "target": "field",
+      "type": "UIGenericButton",
+      "name": "_isDefaultSelection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether this button was configured as the menu\u0027s default selection so OnDisable can reset it."
+    },
+    {
+      "target": "field",
+      "type": "UIGenericButton",
+      "name": "Clicked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Invoked by Click; menus such as UIPause and UISettingsLanguageComponent attach their handlers here."
+    },
+    {
+      "target": "method",
+      "type": "UIGenericButton",
+      "name": null,
+      "method": "SetButton",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Marks this button as the default selection and, if selected, asks the selection handler to highlight it without creating a click."
+    },
+    {
+      "target": "method",
+      "type": "UIGenericButton",
+      "name": null,
+      "method": "SetButton",
+      "parameterTypes": [
+        "LocalizedString",
+        "bool"
+      ],
+      "summary": "Assigns a localized caption and optionally selects the button, as used by popup confirmation/cancel buttons."
+    },
+    {
+      "target": "method",
+      "type": "UIGenericButton",
+      "name": null,
+      "method": "SetButton",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Assigns a raw localization table entry reference (e.g. \u0022Confirm_Quit\u0022) and optionally selects the button."
+    },
+    {
+      "target": "method",
+      "type": "UIGenericButton",
+      "name": null,
+      "method": "Click",
+      "parameterTypes": [],
+      "summary": "Fires the Clicked action; intended to be bound to the Button\u0027s onClick event."
+    }
+  ]
+}

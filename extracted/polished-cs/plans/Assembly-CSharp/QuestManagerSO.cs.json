@@ -1,0 +1,146 @@
+{
+  "renames": [
+    {
+      "type": "QuestManagerSO",
+      "method": "StartQuestline",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "questline",
+      "line": 87
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "StartQuestline",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "questline",
+      "line": 91
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "StartQuestline",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "questline",
+      "line": 94
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "CheckQuestlineForQuestWithActor",
+      "parameterTypes": [
+        "ActorSO"
+      ],
+      "old": "o",
+      "new": "quest",
+      "line": 117
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "StartQuest",
+      "parameterTypes": [
+        "ActorSO"
+      ],
+      "old": "o",
+      "new": "quest",
+      "line": 152
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "StartQuest",
+      "parameterTypes": [
+        "ActorSO"
+      ],
+      "old": "o",
+      "new": "step",
+      "line": 160
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "EndQuest",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "quest",
+      "line": 297
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "EndQuestline",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "questline",
+      "line": 320
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "SetFinishedQuestlineItemsFromSave",
+      "parameterTypes": [
+        "List\u003Cstring\u003E"
+      ],
+      "old": "o",
+      "new": "guid",
+      "line": 357
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "SetFinishedQuestlineItemsFromSave",
+      "parameterTypes": [
+        "List\u003Cstring\u003E"
+      ],
+      "old": "o",
+      "new": "guid",
+      "line": 360
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "SetFinishedQuestlineItemsFromSave",
+      "parameterTypes": [
+        "List\u003Cstring\u003E"
+      ],
+      "old": "o",
+      "new": "guid",
+      "line": 363
+    },
+    {
+      "type": "QuestManagerSO",
+      "method": "IsNewGame",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "questline",
+      "line": 395
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "QuestManagerSO",
+      "name": "QuestManagerSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject that advances the ordered questlines/quests/steps, raising dialogue, cutscene and reward events and persisting progress via SaveSystem."
+    },
+    {
+      "target": "field",
+      "type": "QuestManagerSO",
+      "name": "_questlines",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered chain of questlines; the first questline not yet done becomes the active one."
+    },
+    {
+      "target": "field",
+      "type": "QuestManagerSO",
+      "name": "_winningItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Item assigned to the current step when the player makes the winning dialogue choice."
+    },
+    {
+      "target": "field",
+      "type": "QuestManagerSO",
+      "name": "_losingItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Item assigned to the current step when the player makes the losing dialogue choice."
+    }
+  ]
+}

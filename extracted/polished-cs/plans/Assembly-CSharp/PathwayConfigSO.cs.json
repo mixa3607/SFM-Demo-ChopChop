@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PathwayConfigSO",
+      "name": "PathwayConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset describing a looping NPC patrol route, consumed by PathwayMovementAction to drive a NavMeshAgent between waypoints."
+    },
+    {
+      "target": "field",
+      "type": "PathwayConfigSO",
+      "name": "Waypoints",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered patrol waypoints; PathwayMovementAction cycles through them wrap-around, using each waypoint (and its corners) as a destination."
+    }
+  ]
+}

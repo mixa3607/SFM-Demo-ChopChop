@@ -1,0 +1,59 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIDialogueManager",
+      "name": "UIDialogueManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialogue panel view that renders the active speaker\u0027s name and line, and shows the choice buttons when DialogueChoicesChannelSO raises an event."
+    },
+    {
+      "target": "field",
+      "type": "UIDialogueManager",
+      "name": "_mainProtagonistNamePanel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shown instead of the actor name panel when the speaking actor is the main protagonist."
+    },
+    {
+      "target": "field",
+      "type": "UIDialogueManager",
+      "name": "_showChoicesEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel whose OnEventRaised event supplies the list of choices to display."
+    },
+    {
+      "target": "method",
+      "type": "UIDialogueManager",
+      "name": null,
+      "method": "SetDialogue",
+      "parameterTypes": [
+        "LocalizedString",
+        "ActorSO",
+        "bool"
+      ],
+      "summary": "Displays a single dialogue line, hiding any existing choices and showing only the applicable name panel."
+    },
+    {
+      "target": "method",
+      "type": "UIDialogueManager",
+      "name": null,
+      "method": "ShowChoices",
+      "parameterTypes": [
+        "System.Collections.Generic.List\u003CChoice\u003E"
+      ],
+      "summary": "Fills and activates the choice buttons when the choices channel fires."
+    },
+    {
+      "target": "method",
+      "type": "UIDialogueManager",
+      "name": null,
+      "method": "HideChoices",
+      "parameterTypes": [],
+      "summary": "Deactivates the choice buttons container."
+    }
+  ]
+}

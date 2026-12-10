@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SerializedItemStack",
+      "name": "SerializedItemStack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "JSON-serializable inventory entry mapping an item\u0027s Addressables GUID to its stack amount, stored in Save._itemStacks and replayed into the player inventory by SaveSystem."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PathSO",
+      "name": "PathSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker ScriptableObject asset identifying a navigation path; entrances, exits, teleporters, and fall catchers reference these to record or resume the player\u0027s last path in PathStorageSO."
+    }
+  ]
+}

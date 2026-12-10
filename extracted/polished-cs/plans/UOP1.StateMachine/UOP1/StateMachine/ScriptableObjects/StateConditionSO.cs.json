@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "method",
+      "type": "StateConditionSO",
+      "name": null,
+      "method": "GetCondition",
+      "parameterTypes": [
+        "StateMachine",
+        "bool",
+        "Dictionary\u003CScriptableObject, object\u003E"
+      ],
+      "summary": "Returns a StateCondition whose shared Condition instance is created and Awake-initialized on first use, keyed by this asset in createdInstances."
+    }
+  ]
+}

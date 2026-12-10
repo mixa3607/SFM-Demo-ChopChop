@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CritterFaceProtagonistSO",
+      "name": "CritterFaceProtagonistSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-action asset whose CreateAction builds a CritterFaceProtagonist that turns its actor to face the configured player transform."
+    },
+    {
+      "target": "field",
+      "type": "CritterFaceProtagonistSO",
+      "name": "playerAnchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Anchor supplying the player\u0027s Transform that the spawned action rotates the critter toward each update."
+    }
+  ]
+}

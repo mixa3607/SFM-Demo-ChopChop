@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HealthConfigSO",
+      "name": "HealthConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject supplying the starting and full health value that Damageable and UIHealthBarManager use to initialize and reset health."
+    },
+    {
+      "target": "field",
+      "type": "HealthConfigSO",
+      "name": "_initialHealth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Health value used as both max and current health on spawn, reset after death, and revive."
+    }
+  ]
+}

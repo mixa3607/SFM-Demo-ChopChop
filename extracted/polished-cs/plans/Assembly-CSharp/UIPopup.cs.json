@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIPopup",
+      "name": "UIPopup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Modal confirmation popup driven by UIManager; configures its title, description and buttons from the selected PopupType and reports the player\u0027s choice via ConfirmationResponseAction."
+    },
+    {
+      "target": "field",
+      "type": "UIPopup",
+      "name": "_actualType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PopupType currently displayed, retained after SetPopup so the localization keys and button labels stay consistent."
+    },
+    {
+      "target": "method",
+      "type": "UIPopup",
+      "name": null,
+      "method": "SetPopup",
+      "parameterTypes": [
+        "PopupType"
+      ],
+      "summary": "Populates the localized title/description and button labels for the given PopupType, showing two buttons (with a close button when Cancel should also be available) and subscribing the click handlers."
+    },
+    {
+      "target": "method",
+      "type": "UIPopup",
+      "name": null,
+      "method": "ClosePopupButtonClicked",
+      "parameterTypes": [],
+      "summary": "Raised by InputReader.MenuCloseEvent or the close button to notify listeners through ClosePopupAction without a confirmation result."
+    }
+  ]
+}

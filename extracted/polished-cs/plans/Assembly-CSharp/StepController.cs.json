@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StepController",
+      "name": "StepController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-NPC dialogue controller that selects quest or fallback dialogue, drives the dialogue start/end channels, and toggles the NPC Talk/Idle states while a conversation is active."
+    },
+    {
+      "target": "field",
+      "type": "StepController",
+      "name": "dialogueShot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional dialogue camera shot, detached from its parent and hidden at Start, then enabled only during a conversation."
+    },
+    {
+      "target": "field",
+      "type": "StepController",
+      "name": "_startDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel raised with the chosen DialogueDataSO when a conversation begins."
+    },
+    {
+      "target": "field",
+      "type": "StepController",
+      "name": "_endDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Int channel raised with the dialogue type to terminate the current conversation and re-enable NPC dialogue states."
+    },
+    {
+      "target": "field",
+      "type": "StepController",
+      "name": "isInDialogue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while a conversation is active; polled by IsNPCDialogueCondition to gate the NPC state machine."
+    },
+    {
+      "target": "method",
+      "type": "StepController",
+      "name": null,
+      "method": "InteractWithCharacter",
+      "parameterTypes": [],
+      "summary": "Called by InteractionManager on a talk interaction; asks the quest manager for dialogue when in Gameplay and falls back to the default dialogue."
+    },
+    {
+      "target": "method",
+      "type": "StepController",
+      "name": null,
+      "method": "PlayWinDialogue",
+      "parameterTypes": [],
+      "summary": "Win-dialogue outcome handler that re-queries the quest manager with validity checking and restarts dialogue if one is returned."
+    },
+    {
+      "target": "method",
+      "type": "StepController",
+      "name": null,
+      "method": "PlayLoseDialogue",
+      "parameterTypes": [],
+      "summary": "Lose-dialogue outcome handler that re-queries the quest manager with validity checking and restarts dialogue if one is returned."
+    }
+  ]
+}

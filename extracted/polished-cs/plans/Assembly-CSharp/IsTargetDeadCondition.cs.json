@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsTargetDeadCondition",
+      "name": "IsTargetDeadCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that succeeds when the owning Critter has no current target or its target Damageable reports IsDead."
+    },
+    {
+      "target": "field",
+      "type": "IsTargetDeadCondition",
+      "name": "_critterScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Critter cached from the state machine GameObject in Awake so Statement can read currentTarget synchronously."
+    },
+    {
+      "target": "method",
+      "type": "IsTargetDeadCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true when no target is assigned (Critter clears it on death) or the assigned target is dead."
+    }
+  ]
+}

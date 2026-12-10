@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "DialogueManager",
+      "method": "DisplayDialogueData",
+      "parameterTypes": [
+        "DialogueDataSO"
+      ],
+      "old": "o",
+      "new": "candidate",
+      "line": 85
+    },
+    {
+      "type": "DialogueManager",
+      "method": "OnAdvance",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "candidate",
+      "line": 101
+    },
+    {
+      "type": "DialogueManager",
+      "method": "OnAdvance",
+      "parameterTypes": [],
+      "old": "o",
+      "new": "candidate",
+      "line": 120
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueManager",
+      "name": "DialogueManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives dialogue playback line by line over the dialogue event channels, resolving each line\u0027s speaker from the configured actor list and reacting to player advance input."
+    },
+    {
+      "target": "method",
+      "type": "DialogueManager",
+      "name": null,
+      "method": "CutsceneDialogueEnded",
+      "parameterTypes": [],
+      "summary": "Notifies listeners that a cutscene-owned dialogue finished, reporting the default dialogue type before handing control back."
+    }
+  ]
+}

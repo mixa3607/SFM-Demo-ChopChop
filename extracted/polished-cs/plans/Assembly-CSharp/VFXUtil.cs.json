@@ -1,0 +1,98 @@
+{
+  "renames": [
+    {
+      "type": "VFXUtil",
+      "method": "RemapValue",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "offsetFromLow1",
+      "line": 6
+    },
+    {
+      "type": "VFXUtil",
+      "method": "RemapValue",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "targetRange",
+      "line": 7
+    },
+    {
+      "type": "VFXUtil",
+      "method": "RemapValue",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "sourceRange",
+      "line": 8
+    },
+    {
+      "type": "VFXUtil",
+      "method": "RemapValue",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "scaledOffset",
+      "line": 9
+    },
+    {
+      "type": "VFXUtil",
+      "method": "RemapValue",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "normalizedOffset",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VFXUtil",
+      "name": "VFXUtil",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static helper for remapping numeric ranges used by visual-effect math."
+    },
+    {
+      "target": "method",
+      "type": "VFXUtil",
+      "name": null,
+      "method": "RemapValue",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Linearly maps value from the [low1, high1] range into the [low2, high2] range without clamping."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputReader",
+      "name": "InputReader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject input facade that owns a GameInput asset and re-broadcasts its Gameplay, Menus, Dialogues and Cheats action callbacks as UnityEvents for gameplay and UI systems."
+    },
+    {
+      "target": "field",
+      "type": "InputReader",
+      "name": "_gameStateManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supplies the current game state so interaction input is only dispatched during Gameplay."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "OnInteract",
+      "parameterTypes": [
+        "UnityEngine.InputSystem.InputAction.CallbackContext"
+      ],
+      "summary": "Raises InteractEvent only while the game is in the Gameplay state."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "OnRotateCamera",
+      "parameterTypes": [
+        "UnityEngine.InputSystem.InputAction.CallbackContext"
+      ],
+      "summary": "Raises CameraMoveEvent with the look delta and whether the source device is the mouse."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "IsDeviceMouse",
+      "parameterTypes": [
+        "UnityEngine.InputSystem.InputAction.CallbackContext"
+      ],
+      "summary": "Checks the callback\u0027s source device name to distinguish mouse from gamepad camera input."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "EnableDialogueInput",
+      "parameterTypes": [],
+      "summary": "Activates the Menus and Dialogues maps while disabling Gameplay for conversations."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "EnableGameplayInput",
+      "parameterTypes": [],
+      "summary": "Activates the Gameplay map and disables Menus and Dialogues for normal play."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "EnableMenuInput",
+      "parameterTypes": [],
+      "summary": "Activates the Menus map and disables Gameplay and Dialogues for menu-driven interactions."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "DisableAllInput",
+      "parameterTypes": [],
+      "summary": "Disables the Gameplay, Menus and Dialogues action maps."
+    },
+    {
+      "target": "method",
+      "type": "InputReader",
+      "name": null,
+      "method": "LeftMouseDown",
+      "parameterTypes": [],
+      "summary": "Reports whether the left mouse button is currently pressed, bypassing the input action asset."
+    }
+  ]
+}

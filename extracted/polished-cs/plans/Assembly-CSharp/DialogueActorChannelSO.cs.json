@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueActorChannelSO",
+      "name": "DialogueActorChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel broadcast through InteractionManager that carries the ActorSO of the character entering dialogue."
+    },
+    {
+      "target": "field",
+      "type": "DialogueActorChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribers receive the ActorSO of the speaking character when RaiseEvent is invoked."
+    },
+    {
+      "target": "method",
+      "type": "DialogueActorChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "ActorSO"
+      ],
+      "summary": "Broadcasts the given actor to all subscribers, doing nothing when none are registered."
+    }
+  ]
+}

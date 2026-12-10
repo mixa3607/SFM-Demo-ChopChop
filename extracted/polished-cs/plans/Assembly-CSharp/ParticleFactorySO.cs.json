@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParticleFactorySO",
+      "name": "ParticleFactorySO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that spawns standalone ParticleSystem instances for ParticlePoolSO."
+    },
+    {
+      "target": "method",
+      "type": "ParticleFactorySO",
+      "name": null,
+      "method": "Create",
+      "parameterTypes": [],
+      "summary": "Creates a new GameObject named \u0022ParticleSystem\u0022 and attaches a ParticleSystem component to it."
+    }
+  ]
+}

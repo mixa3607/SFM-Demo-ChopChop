@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueType",
+      "name": "DialogueType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Classifies a DialogueDataSO so DialogueManager can report the dialogue\u0027s outcome by casting it to an int on the end-dialogue event channel."
+    }
+  ]
+}

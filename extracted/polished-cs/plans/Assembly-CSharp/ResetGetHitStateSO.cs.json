@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetGetHitStateSO",
+      "name": "ResetGetHitStateSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject that creates the ResetGetHitState action, which clears the Damageable\u0027s GetHit flag when the state exits."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HasHitHeadConditionSO",
+      "name": "HasHitHeadConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that spawns HasHitHeadCondition, which is true while the character is moving upward and colliding with a ceiling."
+    }
+  ]
+}

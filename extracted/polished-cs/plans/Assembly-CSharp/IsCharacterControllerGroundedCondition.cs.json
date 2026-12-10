@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsCharacterControllerGroundedCondition",
+      "name": "IsCharacterControllerGroundedCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State condition that evaluates true while the owning state machine\u0027s CharacterController reports isGrounded."
+    }
+  ]
+}

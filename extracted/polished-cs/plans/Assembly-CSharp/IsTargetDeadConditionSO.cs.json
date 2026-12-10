@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsTargetDeadConditionSO",
+      "name": "IsTargetDeadConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that creates an IsTargetDeadCondition, which succeeds when the critter\u0027s current target is dead (or when either the critter or target is missing)."
+    }
+  ]
+}

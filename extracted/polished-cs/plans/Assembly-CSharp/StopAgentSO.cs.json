@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StopAgentSO",
+      "name": "StopAgentSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that creates the StopAgent state action, which stops the NavMeshAgent when its state is entered."
+    }
+  ]
+}

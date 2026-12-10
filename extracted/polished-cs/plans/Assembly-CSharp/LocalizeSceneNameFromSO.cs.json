@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocalizeSceneNameFromSO",
+      "name": "LocalizeSceneNameFromSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds the serialized LocalizeStringEvent to the location\u0027s localized scene name at startup."
+    }
+  ]
+}

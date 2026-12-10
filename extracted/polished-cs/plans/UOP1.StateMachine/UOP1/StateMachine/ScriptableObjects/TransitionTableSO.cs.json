@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransitionTableSO",
+      "name": "TransitionTableSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset authoring state-machine edges that are compiled into runtime State and StateTransition graphs on initialization."
+    },
+    {
+      "target": "field",
+      "type": "TransitionTableSO",
+      "name": "_transitions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Authored edges grouped by FromState so each source state\u0027s outgoing transitions are built together."
+    },
+    {
+      "target": "type",
+      "type": "TransitionTableSO.TransitionItem",
+      "name": "TransitionItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One authored edge: the source state, the target state, and the conditions that must hold to take it."
+    },
+    {
+      "target": "type",
+      "type": "TransitionTableSO.ConditionUsage",
+      "name": "ConditionUsage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A condition reference paired with its required result and the operator combining it with the next condition."
+    },
+    {
+      "target": "method",
+      "type": "TransitionTableSO",
+      "name": null,
+      "method": "GetInitialState",
+      "parameterTypes": [
+        "StateMachine"
+      ],
+      "summary": "Instantiates every authored state and its outgoing transitions, returning the first state as the machine\u0027s initial state."
+    },
+    {
+      "target": "method",
+      "type": "TransitionTableSO",
+      "name": null,
+      "method": "ProcessConditionUsages",
+      "parameterTypes": [
+        "StateMachine",
+        "ConditionUsage[]",
+        "Dictionary\u003CScriptableObject, object\u003E",
+        "StateCondition[]",
+        "int[]"
+      ],
+      "summary": "Creates runtime StateConditions and counts per OR group, where consecutive conditions joined by And share one group."
+    }
+  ]
+}

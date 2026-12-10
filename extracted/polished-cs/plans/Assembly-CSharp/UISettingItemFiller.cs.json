@@ -1,0 +1,88 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingItemFiller",
+      "name": "UISettingItemFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single settings row that shows a localized title, a paginated option value, and next/previous buttons whose OnNextOption/OnPreviousOption events are subscribed by the owning settings component (audio, graphics, language)."
+    },
+    {
+      "target": "field",
+      "type": "UISettingItemFiller",
+      "name": "_fieldType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Setting kind used as the localization table entry key for the title and option label."
+    },
+    {
+      "target": "field",
+      "type": "UISettingItemFiller",
+      "name": "_pagination",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dot indicator showing how many options exist and which one is selected."
+    },
+    {
+      "target": "field",
+      "type": "UISettingItemFiller",
+      "name": "_currentSelectedOption_LocalizedEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized label for options whose display text comes from the string table."
+    },
+    {
+      "target": "method",
+      "type": "UISettingItemFiller",
+      "name": null,
+      "method": "FillSettingField_Localized",
+      "parameterTypes": [
+        "int",
+        "int",
+        "string"
+      ],
+      "summary": "Fills the row for a localized option, resolving the label from the \u0022{fieldType}_{selectedOption}\u0022 string table entry."
+    },
+    {
+      "target": "method",
+      "type": "UISettingItemFiller",
+      "name": null,
+      "method": "FillSettingField",
+      "parameterTypes": [
+        "int",
+        "int",
+        "string"
+      ],
+      "summary": "Fills the row with a plain (non-localized) option label such as a volume number or On/Off."
+    },
+    {
+      "target": "method",
+      "type": "UISettingItemFiller",
+      "name": null,
+      "method": "SelectItem",
+      "parameterTypes": [],
+      "summary": "Applies the highlighted background and text color when the row gains focus."
+    },
+    {
+      "target": "method",
+      "type": "UISettingItemFiller",
+      "name": null,
+      "method": "UnselectItem",
+      "parameterTypes": [],
+      "summary": "Restores the unselected background and text color when the row loses focus."
+    },
+    {
+      "target": "method",
+      "type": "UISettingItemFiller",
+      "name": null,
+      "method": "SetNavigation",
+      "parameterTypes": [
+        "MultiInputButton",
+        "MultiInputButton"
+      ],
+      "summary": "Wires explicit up/down navigation for every MultiInputButton in the row while preserving its left/right links, used by UISetButtonNavigation to chain rows vertically."
+    }
+  ]
+}

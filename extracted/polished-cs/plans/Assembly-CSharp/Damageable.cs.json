@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Damageable",
+      "name": "Damageable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central health component for an entity: Attack calls ReceiveAnAttack, state-machine actions read GetHit/IsDead and DroppableRewardConfig, and it raises health-UI and death event channels."
+    },
+    {
+      "target": "field",
+      "type": "Damageable",
+      "name": "_currentHealthSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-entity runtime health container; Awake creates a private instance from the config\u0027s InitialHealth when none is assigned in the inspector."
+    },
+    {
+      "target": "field",
+      "type": "Damageable",
+      "name": "_restoreHealth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Integer event channel whose payload is the amount to heal; Cure is subscribed only while this component is enabled."
+    },
+    {
+      "target": "property",
+      "type": "Damageable",
+      "name": "GetHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when an attack lands and cleared externally by ResetGetHitState when the hit-reaction state exits."
+    },
+    {
+      "target": "property",
+      "type": "Damageable",
+      "name": "IsDead",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Blocks further damage and healing until Revive resets it."
+    },
+    {
+      "target": "method",
+      "type": "Damageable",
+      "name": null,
+      "method": "ReceiveAnAttack",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Applies damage, flags the hit, refreshes the health UI, and on death raises OnDie and the death channel before resetting health to InitialHealth for reuse."
+    },
+    {
+      "target": "method",
+      "type": "Damageable",
+      "name": null,
+      "method": "Kill",
+      "parameterTypes": [],
+      "summary": "Deals exactly the current health as damage, guaranteeing a lethal hit (used by FallCatcher)."
+    },
+    {
+      "target": "method",
+      "type": "Damageable",
+      "name": null,
+      "method": "Cure",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Heals by the channel payload and refreshes the UI, but ignores the request while dead."
+    }
+  ]
+}

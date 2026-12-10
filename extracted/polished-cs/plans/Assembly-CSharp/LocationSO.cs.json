@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocationSO",
+      "name": "LocationSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene asset describing a teleportable location, adding a localized display name to the base GameSceneSO scene reference."
+    },
+    {
+      "target": "field",
+      "type": "LocationSO",
+      "name": "locationName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized location name bound into UI string events by LocalizeSceneNameFromSO."
+    }
+  ]
+}

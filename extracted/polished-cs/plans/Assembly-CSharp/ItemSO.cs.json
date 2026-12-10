@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemSO",
+      "name": "ItemSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scriptable object describing an inventory item\u0027s localized name, description, preview sprite, item type, world prefab, and health restoration; recipe and localized variants override its virtual recipe fields."
+    },
+    {
+      "target": "field",
+      "type": "ItemSO",
+      "name": "_name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized item name displayed in inventory and inspector UI via UIInspectorDescription."
+    },
+    {
+      "target": "field",
+      "type": "ItemSO",
+      "name": "_previewImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sprite used as the item\u0027s inventory icon."
+    },
+    {
+      "target": "field",
+      "type": "ItemSO",
+      "name": "_description",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized flavor text shown in the item inspector."
+    },
+    {
+      "target": "field",
+      "type": "ItemSO",
+      "name": "_healthResorationValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Health restored when the dish is eaten; UIInspectorDescription shows it as \u0022\u002BN\u0022 only when greater than zero."
+    },
+    {
+      "target": "field",
+      "type": "ItemSO",
+      "name": "_itemType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Item type whose ActionType drives interaction behavior (for example Cook opens the ingredients inspector) and inventory tab."
+    },
+    {
+      "target": "field",
+      "type": "ItemSO",
+      "name": "_prefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World prefab instantiated for collectable pickups and dropped items."
+    }
+  ]
+}

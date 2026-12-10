@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "UIDialogueChoicesManager",
+      "method": "FillChoices",
+      "parameterTypes": [
+        "List\u003CChoice\u003E"
+      ],
+      "old": "num",
+      "new": "maxCount",
+      "line": 17
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIDialogueChoicesManager",
+      "name": "UIDialogueChoicesManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the pooled dialogue choice buttons and fills them on demand for UIDialogueManager when a DialogueChoicesChannelSO raises a choice list."
+    },
+    {
+      "target": "method",
+      "type": "UIDialogueChoicesManager",
+      "name": null,
+      "method": "FillChoices",
+      "parameterTypes": [
+        "List\u003CChoice\u003E"
+      ],
+      "summary": "Shows one button per choice (marking the first as selected), hides surplus buttons, and logs an error when the choices outnumber the available buttons."
+    }
+  ]
+}

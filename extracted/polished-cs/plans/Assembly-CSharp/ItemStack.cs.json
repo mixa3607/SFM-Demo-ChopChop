@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemStack",
+      "name": "ItemStack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable inventory entry pairing an item definition with a stack quantity, stored and compared by InventorySO and its consumers."
+    },
+    {
+      "target": "field",
+      "type": "ItemStack",
+      "name": "Amount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stack quantity; InventorySO adds to or subtracts from it when items are gained, removed, or checked against ingredient requirements."
+    }
+  ]
+}

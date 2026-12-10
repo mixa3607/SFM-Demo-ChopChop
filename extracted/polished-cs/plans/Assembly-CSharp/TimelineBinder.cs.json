@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimelineBinder",
+      "name": "TimelineBinder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rebinds the playable director\u0027s track outputs to scene objects by matching each output\u0027s stream name against trackNames, triggered whenever the player is instantiated on _playerInstantiatedChannel."
+    },
+    {
+      "target": "field",
+      "type": "TimelineBinder",
+      "name": "objectsToBindTags",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tags looked up via GameObject.FindGameObjectWithTag; index-aligned with trackNames and the resulting bound objects."
+    },
+    {
+      "target": "field",
+      "type": "TimelineBinder",
+      "name": "trackNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playable output stream names; each entry at the same index matches an object tag in objectsToBindTags."
+    },
+    {
+      "target": "field",
+      "type": "TimelineBinder",
+      "name": "_playerInstantiatedChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel raised when the player is instantiated; its Transform payload triggers BindObjects."
+    },
+    {
+      "target": "method",
+      "type": "TimelineBinder",
+      "name": null,
+      "method": "BindObjects",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Resolves objects by tag and binds each playable output whose stream name matches its tag\u0027s track name; the player transform is unused."
+    }
+  ]
+}

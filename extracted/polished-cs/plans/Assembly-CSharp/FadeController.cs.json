@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FadeController",
+      "name": "FadeController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribes to a FadeChannelSO event channel and tweens the assigned Image\u0027s color when a fade request is raised."
+    },
+    {
+      "target": "field",
+      "type": "FadeController",
+      "name": "_fadeChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel whose OnEventRaised (fadeIn, duration, desiredColor) is bound to InitiateFade."
+    },
+    {
+      "target": "field",
+      "type": "FadeController",
+      "name": "_imageComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full-screen Image whose color is blended toward the requested fade color."
+    },
+    {
+      "target": "method",
+      "type": "FadeController",
+      "name": null,
+      "method": "InitiateFade",
+      "parameterTypes": [
+        "bool",
+        "float",
+        "Color"
+      ],
+      "summary": "Event handler that starts a blendable color tween on the image; fadeIn is unused because the target color already encodes direction."
+    }
+  ]
+}

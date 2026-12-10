@@ -1,0 +1,60 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueBehaviour",
+      "name": "DialogueBehaviour",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timeline playable behaviour that raises its dialogue channel once per clip, then signals pause or line-end when the clip finishes."
+    },
+    {
+      "target": "field",
+      "type": "DialogueBehaviour",
+      "name": "_pauseWhenClipEnds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, firing PauseTimelineEvent halts the timeline instead of signalling LineEndedEvent."
+    },
+    {
+      "target": "field",
+      "type": "DialogueBehaviour",
+      "name": "PlayDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Injected by DialogueClip.CreatePlayable to broadcast the line and speaker."
+    },
+    {
+      "target": "field",
+      "type": "DialogueBehaviour",
+      "name": "_dialoguePlayed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against re-raising the dialogue channel on subsequent frames."
+    },
+    {
+      "target": "method",
+      "type": "DialogueBehaviour",
+      "name": null,
+      "method": "ProcessFrame",
+      "parameterTypes": [
+        "Playable",
+        "FrameData",
+        "object"
+      ],
+      "summary": "Raises PlayDialogueEvent with the configured line and actor at most once while the graph plays."
+    },
+    {
+      "target": "method",
+      "type": "DialogueBehaviour",
+      "name": null,
+      "method": "OnBehaviourPause",
+      "parameterTypes": [
+        "Playable",
+        "FrameData"
+      ],
+      "summary": "Fires the pause or line-ended event only after dialogue played and before the root playable completes."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "UIInventoryTabs",
+      "method": "SetTabs",
+      "parameterTypes": [
+        "List\u003CInventoryTabSO\u003E",
+        "InventoryTabSO"
+      ],
+      "old": "num",
+      "new": "tabSlotCount",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInventoryTabs",
+      "name": "UIInventoryTabs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Refreshes the vertical strip of inventory category tabs and raises TabChanged when a tab is clicked, consumed by UIInventory."
+    },
+    {
+      "target": "field",
+      "type": "UIInventoryTabs",
+      "name": "_canDisableLayout",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the VerticalLayoutGroup should be disabled on the next OnEnable after the one-second layout settling delay."
+    },
+    {
+      "target": "method",
+      "type": "UIInventoryTabs",
+      "name": null,
+      "method": "SetTabs",
+      "parameterTypes": [
+        "List\u003CInventoryTabSO\u003E",
+        "InventoryTabSO"
+      ],
+      "summary": "Binds each tab to its InventoryTabSO, marks the matching one selected, deactivates surplus tabs, and defers layout-group shutdown unless inactive."
+    },
+    {
+      "target": "method",
+      "type": "UIInventoryTabs",
+      "name": null,
+      "method": "waitBeforeDesactiveLayout",
+      "parameterTypes": [],
+      "summary": "Keeps the VerticalLayoutGroup enabled for one second so tab layout settles, then disables it."
+    }
+  ]
+}

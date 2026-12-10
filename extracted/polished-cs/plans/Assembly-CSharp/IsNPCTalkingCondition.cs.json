@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCTalkingCondition",
+      "name": "IsNPCTalkingCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that is true while the owning NPC is in the Talk state, created via IsNPCTalkingSO."
+    },
+    {
+      "target": "field",
+      "type": "IsNPCTalkingCondition",
+      "name": "_npcScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NPC resolved once from the state machine\u0027s GameObject and queried each Statement evaluation."
+    },
+    {
+      "target": "method",
+      "type": "IsNPCTalkingCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true while the cached NPC\u0027s state is NPCState.Talk."
+    }
+  ]
+}

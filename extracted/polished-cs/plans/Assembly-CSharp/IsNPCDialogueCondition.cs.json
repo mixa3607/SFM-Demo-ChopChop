@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCDialogueCondition",
+      "name": "IsNPCDialogueCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that is true while the actor\u0027s StepController reports an active dialogue."
+    },
+    {
+      "target": "method",
+      "type": "IsNPCDialogueCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true when StepController.isInDialogue is set, entered or exited via a dialogue event."
+    }
+  ]
+}

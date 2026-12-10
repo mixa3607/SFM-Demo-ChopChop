@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IntEventChannelSO",
+      "name": "IntEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a single int payload (e.g. heal amount or dialogue type) to subscribers such as IntEventListener and StepController\u0027s EndDialogue handler."
+    },
+    {
+      "target": "method",
+      "type": "IntEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Broadcasts the supplied int to every subscribed listener, doing nothing when no listeners are registered."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioCueKey",
+      "name": "AudioCueKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value-type identity for a playing AudioCue instance, pairing a per-cue unique counter with the originating AudioCueSO so SoundEmitterVault and AudioManager can look up the matching emitters."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueKey",
+      "name": "Invalid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel key (Value -1, null cue) used to represent no active audio cue."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueKey",
+      "name": "Value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-cue instance counter assigned from SoundEmitterVault\u0027s running unique-key sequence."
+    },
+    {
+      "target": "field",
+      "type": "AudioCueKey",
+      "name": "AudioCue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject cue that produced the emitters this key refers to."
+    }
+  ]
+}

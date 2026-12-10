@@ -1,0 +1,5 @@
+classPolish:
+  assembly: UOP1.StateMachine
+  concurrency: 8
+  verifyConcurrency: 4
+  all: true

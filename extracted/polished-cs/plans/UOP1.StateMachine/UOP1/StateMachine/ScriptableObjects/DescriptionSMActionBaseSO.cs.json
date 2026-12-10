@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DescriptionSMActionBaseSO",
+      "name": "DescriptionSMActionBaseSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base ScriptableObject for state actions, exposing a designer-authored description shown in the inspector."
+    },
+    {
+      "target": "field",
+      "type": "DescriptionSMActionBaseSO",
+      "name": "description",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multi-line designer note describing the action\u0027s behavior, inherited by all StateActionSO subtypes."
+    }
+  ]
+}

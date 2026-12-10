@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ZoneTriggerController",
+      "name": "ZoneTriggerController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards trigger enter/exit of colliders on the configured layers to a BoolEvent carrying an enter flag and the other GameObject."
+    },
+    {
+      "target": "field",
+      "type": "ZoneTriggerController",
+      "name": "_enterZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Invoked with true on trigger enter and false on trigger exit, passing the colliding GameObject."
+    },
+    {
+      "target": "field",
+      "type": "ZoneTriggerController",
+      "name": "_layers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Layer mask filter; only colliders on these layers raise events."
+    },
+    {
+      "target": "method",
+      "type": "ZoneTriggerController",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Raises the enter event when the collider\u0027s layer is in the mask."
+    },
+    {
+      "target": "method",
+      "type": "ZoneTriggerController",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Raises the exit event when the collider\u0027s layer is in the mask."
+    }
+  ]
+}

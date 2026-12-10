@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInspectorPreview",
+      "name": "UIInspectorPreview",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector panel that displays the preview sprite of a selected ItemSO."
+    },
+    {
+      "target": "method",
+      "type": "UIInspectorPreview",
+      "name": null,
+      "method": "FillPreview",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Shows the preview image and assigns the inspected item\u0027s preview sprite to it."
+    }
+  ]
+}

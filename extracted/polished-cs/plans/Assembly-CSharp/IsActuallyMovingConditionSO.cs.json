@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsActuallyMovingConditionSO",
+      "name": "IsActuallyMovingConditionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Creates an IsActuallyMovingCondition from the inspector-configured speed threshold."
+    },
+    {
+      "target": "field",
+      "type": "IsActuallyMovingConditionSO",
+      "name": "_treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum CharacterController speed in units/second (default 0.02) above which the condition reports movement."
+    }
+  ]
+}

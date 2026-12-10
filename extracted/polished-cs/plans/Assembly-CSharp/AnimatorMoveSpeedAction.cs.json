@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AnimatorMoveSpeedAction",
+      "name": "AnimatorMoveSpeedAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that drives an animator float parameter from the protagonist\u0027s movement-input magnitude each update, wired by AnimatorMoveSpeedActionSO."
+    },
+    {
+      "target": "method",
+      "type": "AnimatorMoveSpeedAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Feeds the current movement-input magnitude into the hashed animator float parameter so the locomotion blend reflects input intensity."
+    }
+  ]
+}

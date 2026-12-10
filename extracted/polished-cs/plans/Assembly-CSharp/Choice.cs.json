@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Choice",
+      "name": "Choice",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A selectable dialogue response whose action type decides how DialogueManager advances or ends the conversation."
+    },
+    {
+      "target": "field",
+      "type": "Choice",
+      "name": "_actionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialog flow action applied when this choice is picked by the player."
+    },
+    {
+      "target": "method",
+      "type": "Choice",
+      "name": null,
+      "method": "SetChoiceAction",
+      "parameterTypes": [
+        "Comment"
+      ],
+      "summary": "Parses the enum name stored in a localization comment\u0027s text into the choice\u0027s action type."
+    }
+  ]
+}

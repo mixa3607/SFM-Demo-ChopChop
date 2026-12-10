@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsMovingCondition",
+      "name": "IsMovingCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that passes when the protagonist\u0027s squared horizontal input magnitude exceeds the threshold configured on its IsMovingConditionSO origin."
+    }
+  ]
+}

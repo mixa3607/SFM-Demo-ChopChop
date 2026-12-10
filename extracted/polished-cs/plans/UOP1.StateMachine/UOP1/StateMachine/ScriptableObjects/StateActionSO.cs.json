@@ -1,0 +1,16 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "method",
+      "type": "StateActionSO",
+      "name": null,
+      "method": "GetAction",
+      "parameterTypes": [
+        "StateMachine",
+        "Dictionary\u003CScriptableObject, object\u003E"
+      ],
+      "summary": "Returns the cached StateAction for this asset, or creates one, records it in createdInstances, links its origin SO, and awakens it."
+    }
+  ]
+}

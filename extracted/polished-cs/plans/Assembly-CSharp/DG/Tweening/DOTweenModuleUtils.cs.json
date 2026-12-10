@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "DOTweenModuleUtils.Physics",
+      "method": "SetOrientationOnPath",
+      "parameterTypes": [
+        "PathOptions",
+        "Tween",
+        "Quaternion",
+        "Transform"
+      ],
+      "old": "t",
+      "new": "tween",
+      "line": 16
+    },
+    {
+      "type": "DOTweenModuleUtils.Physics",
+      "method": "CreateDOTweenPathTween",
+      "parameterTypes": [
+        "MonoBehaviour",
+        "bool",
+        "bool",
+        "Path",
+        "float",
+        "PathMode"
+      ],
+      "old": "transform2",
+      "new": "worldTarget",
+      "line": 40
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DOTweenModuleUtils",
+      "name": "DOTweenModuleUtils",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges DOTween to Unity: lazily registers the physics orientation hook and exposes transform path-tween helpers."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUtils",
+      "name": null,
+      "method": "Preserver",
+      "parameterTypes": [],
+      "summary": "Forces references to Unity assemblies and stubs so the linker/AOT pass does not strip them."
+    }
+  ]
+}

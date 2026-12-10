@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovementConfigSO",
+      "name": "NPCMovementConfigSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base ScriptableObject asset holding the shared speed and stop duration for an NPC movement strategy, consumed via NPCMovement.NPCMovementConfig."
+    },
+    {
+      "target": "field",
+      "type": "NPCMovementConfigSO",
+      "name": "_stopDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the NPC pauses at a destination before moving on."
+    },
+    {
+      "target": "field",
+      "type": "NPCMovementConfigSO",
+      "name": "_speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Movement speed in units per second used by the NPC\u0027s NavMeshAgent."
+    }
+  ]
+}

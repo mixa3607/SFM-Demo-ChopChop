@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClickToPlaceHelper",
+      "name": "ClickToPlaceHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Edit-mode gizmo that previews a spawn position as a green cube and snaps the transform there when targeting ends."
+    },
+    {
+      "target": "field",
+      "type": "ClickToPlaceHelper",
+      "name": "_verticalOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Height added above the supplied spawn position so the preview floats above the placement surface."
+    },
+    {
+      "target": "method",
+      "type": "ClickToPlaceHelper",
+      "name": null,
+      "method": "EndTargeting",
+      "parameterTypes": [],
+      "summary": "Stops the preview and commits by moving the transform to the last targeted position."
+    }
+  ]
+}

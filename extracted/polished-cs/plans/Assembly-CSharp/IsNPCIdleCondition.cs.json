@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCIdleCondition",
+      "name": "IsNPCIdleCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that is true while the owning NPC\u0027s state is Idle, created by IsNPCIdleSO."
+    },
+    {
+      "target": "method",
+      "type": "IsNPCIdleCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true only when the NPC attached to the state machine is in NPCState.Idle."
+    }
+  ]
+}

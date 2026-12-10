@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueDataChannelSO",
+      "name": "DialogueDataChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that starts a dialogue; DialogueManager subscribes to OnEventRaised in Start to display the raised DialogueDataSO."
+    }
+  ]
+}

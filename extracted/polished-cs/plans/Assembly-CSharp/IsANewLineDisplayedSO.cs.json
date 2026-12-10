@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsANewLineDisplayedSO",
+      "name": "IsANewLineDisplayedSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State condition asset that reports whether a dialogue line has been displayed since the state was entered."
+    },
+    {
+      "target": "field",
+      "type": "IsANewLineDisplayedSO",
+      "name": "_onLineDisplayed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialogue line channel the condition subscribes to in order to detect a newly displayed line."
+    }
+  ]
+}

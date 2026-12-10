@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoolEventChannelSO",
+      "name": "BoolEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a boolean state (e.g. combat mode) to any subscribed listeners via OnEventRaised."
+    },
+    {
+      "target": "method",
+      "type": "BoolEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Publishes the given boolean to all currently subscribed OnEventRaised listeners; does nothing when no one is subscribed."
+    }
+  ]
+}

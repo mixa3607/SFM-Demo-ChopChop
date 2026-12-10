@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsAttackReloadedCondition",
+      "name": "IsAttackReloadedCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that becomes true once the child Attack\u0027s configured reload duration has elapsed since the state was entered."
+    }
+  ]
+}

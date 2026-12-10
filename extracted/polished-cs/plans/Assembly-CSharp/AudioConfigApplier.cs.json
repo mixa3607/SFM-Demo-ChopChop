@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioConfigApplier",
+      "name": "AudioConfigApplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Copies an AudioConfigurationSO onto the AudioSource on the same GameObject, both in the editor and at runtime."
+    },
+    {
+      "target": "field",
+      "type": "AudioConfigApplier",
+      "name": "config",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio settings asset whose values are pushed to the sibling AudioSource; nothing is applied when null."
+    },
+    {
+      "target": "method",
+      "type": "AudioConfigApplier",
+      "name": null,
+      "method": "OnValidate",
+      "parameterTypes": [],
+      "summary": "Re-applies the configuration in the editor whenever this component or its config changes."
+    },
+    {
+      "target": "method",
+      "type": "AudioConfigApplier",
+      "name": null,
+      "method": "ConfigureAudioSource",
+      "parameterTypes": [],
+      "summary": "Applies the config to the AudioSource on this GameObject, if one exists."
+    }
+  ]
+}

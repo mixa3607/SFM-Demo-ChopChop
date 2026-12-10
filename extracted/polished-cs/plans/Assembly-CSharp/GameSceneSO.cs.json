@@ -1,0 +1,85 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameSceneSO",
+      "name": "GameSceneSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Addressable scene descriptor consumed by SceneLoader, InitializationLoader and the load event channels; bundles the scene\u0027s role, asset reference and ambient music cue."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO.GameSceneType",
+      "name": "Location",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Explorable gameplay location loaded additively by SceneLoader; LocationSO extends this kind with localized level data."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO.GameSceneType",
+      "name": "Menu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI menu scene such as the main menu requested through LoadEventChannelSO."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO.GameSceneType",
+      "name": "Initialisation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Boot scene containing InitializationLoader, which loads the managers scene and then the main menu."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO.GameSceneType",
+      "name": "PersistentManagers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene holding manager objects that must stay loaded across location transitions."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO.GameSceneType",
+      "name": "Gameplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gameplay manager scene that SceneLoader loads before any location and keeps alive during gameplay."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO.GameSceneType",
+      "name": "Art",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Art and lighting overlay scene loaded alongside a gameplay scene."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO",
+      "name": "sceneType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Declares the scene\u0027s role so loaders can select the appropriate loading flow."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO",
+      "name": "sceneReference",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Addressable reference used to load and unload the scene additively."
+    },
+    {
+      "target": "field",
+      "type": "GameSceneSO",
+      "name": "musicTrack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ambient music cue that MusicPlayer raises when this scene becomes ready."
+    }
+  ]
+}

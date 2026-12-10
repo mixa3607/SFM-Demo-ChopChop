@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HorizontalMoveActionSO",
+      "name": "HorizontalMoveActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scriptable-object configuration for HorizontalMoveAction, supplying the speed applied to the protagonist\u0027s horizontal input each frame."
+    },
+    {
+      "target": "field",
+      "type": "HorizontalMoveActionSO",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier applied to the protagonist\u0027s X and Z movement input to produce the horizontal movement vector."
+    }
+  ]
+}

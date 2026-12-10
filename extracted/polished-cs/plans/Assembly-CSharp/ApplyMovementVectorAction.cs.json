@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ApplyMovementVectorAction",
+      "name": "ApplyMovementVectorAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that drives the protagonist through a CharacterController using its movementVector each frame, then feeds the resulting controller velocity back into the protagonist."
+    },
+    {
+      "target": "method",
+      "type": "ApplyMovementVectorAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Converts the protagonist\u0027s desired movementVector into a time-scaled CharacterController displacement and writes the realized velocity back into movementVector so the next frame reflects actual collision response."
+    }
+  ]
+}

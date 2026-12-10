@@ -1,0 +1,25 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RandomIdleAnimationBehaviour",
+      "name": "RandomIdleAnimationBehaviour",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "StateMachineBehaviour that picks one of two idle variants on state entry and exposes it through the animator\u0027s \u0022RandomIdle\u0022 integer parameter."
+    },
+    {
+      "target": "method",
+      "type": "RandomIdleAnimationBehaviour",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [
+        "Animator",
+        "AnimatorStateInfo",
+        "int"
+      ],
+      "summary": "Sets the \u0022RandomIdle\u0022 animator integer to 0 or 1 so the blend tree plays a random idle animation variant."
+    }
+  ]
+}

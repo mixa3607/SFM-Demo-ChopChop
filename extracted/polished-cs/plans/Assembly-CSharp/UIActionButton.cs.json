@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIActionButton",
+      "name": "UIActionButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inventory action button that shows an item\u0027s localized action label, sets its keyboard prompt, and forwards the input reader\u0027s inventory action event to the Clicked callback."
+    },
+    {
+      "target": "field",
+      "type": "UIActionButton",
+      "name": "_buttonPromptSetter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prompt widget updated to show the keyboard interaction key when the button is filled."
+    },
+    {
+      "target": "field",
+      "type": "UIActionButton",
+      "name": "_hasEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether this button is currently subscribed to InputReader.InventoryActionButtonEvent to avoid duplicate or dangling subscriptions."
+    },
+    {
+      "target": "method",
+      "type": "UIActionButton",
+      "name": null,
+      "method": "FillInventoryButton",
+      "parameterTypes": [
+        "ItemTypeSO",
+        "bool"
+      ],
+      "summary": "Configures the button for the given item type, subscribing to the input action event only when the button is interactable."
+    },
+    {
+      "target": "method",
+      "type": "UIActionButton",
+      "name": null,
+      "method": "ClickActionButton",
+      "parameterTypes": [],
+      "summary": "Raised by the input reader\u0027s inventory action event and forwards it to the Clicked callback consumed by UIInventory."
+    },
+    {
+      "target": "method",
+      "type": "UIActionButton",
+      "name": null,
+      "method": "OnDisable",
+      "parameterTypes": [],
+      "summary": "Unsubscribes from the input reader\u0027s inventory action event so disabled buttons no longer fire Clicked."
+    }
+  ]
+}

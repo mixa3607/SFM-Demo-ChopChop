@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DepthNormalsFeature",
+      "name": "DepthNormalsFeature",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableRendererFeature that enqueues a depth\u002Bnormals prepass writing to the global _CameraDepthNormalsTexture right after URP\u0027s prepass stage."
+    },
+    {
+      "target": "type",
+      "type": "DepthNormalsFeature.DepthNormalsPass",
+      "name": "DepthNormalsPass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Render pass that draws opaque geometry with the Hidden/Internal-DepthNormalsTexture override material using the \u0022DepthOnly\u0022 shader tag into a temporary 32-bit depth target."
+    },
+    {
+      "target": "field",
+      "type": "DepthNormalsFeature.DepthNormalsPass",
+      "name": "kDepthBufferBits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fixed depth-attachment bit depth; 32 matches the precision expected by the internal depth-normals shader."
+    },
+    {
+      "target": "field",
+      "type": "DepthNormalsFeature.DepthNormalsPass",
+      "name": "m_ShaderTagId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shader tag limiting the prepass to renderers whose \u0022DepthOnly\u0022 pass is used with the override material."
+    },
+    {
+      "target": "method",
+      "type": "DepthNormalsFeature.DepthNormalsPass",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "RenderTextureDescriptor",
+        "RenderTargetHandle"
+      ],
+      "summary": "Stores the per-frame depth target and forces an ARGB32 color format with the fixed depth bits in the descriptor."
+    },
+    {
+      "target": "method",
+      "type": "DepthNormalsFeature",
+      "name": null,
+      "method": "Create",
+      "parameterTypes": [],
+      "summary": "Builds the engine depth-normals material and an opaque-queue pass for all layers, then initializes the global texture handle."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AnimatorParameterActionSO",
+      "name": "AnimatorParameterActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject action that writes a configured Animator parameter when its owning state is entered or exited."
+    },
+    {
+      "target": "field",
+      "type": "AnimatorParameterActionSO",
+      "name": "parameterType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which Animator setter (bool, int, float, or trigger) is used; trigger ignores the stored value fields."
+    },
+    {
+      "target": "field",
+      "type": "AnimatorParameterActionSO",
+      "name": "parameterName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animator parameter name, hashed once in CreateAction and forwarded to the runtime action."
+    },
+    {
+      "target": "field",
+      "type": "AnimatorParameterActionSO",
+      "name": "whenToRun",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State lifecycle moment at which the runtime action applies the parameter."
+    }
+  ]
+}

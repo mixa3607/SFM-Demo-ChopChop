@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsSlidingCondition",
+      "name": "IsSlidingCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine condition that is true when the last controller hit is on a slope steeper than the character\u0027s slope limit and above the step offset, indicating the protagonist is sliding."
+    },
+    {
+      "target": "method",
+      "type": "IsSlidingCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Compares the last hit surface angle and height difference against the character controller\u0027s slope limit and step offset to detect sliding."
+    }
+  ]
+}

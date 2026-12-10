@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IFactory",
+      "name": "IFactory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generic factory contract for producing instances of T, implemented by ScriptableObject factories and consumed by pools to obtain new items."
+    },
+    {
+      "target": "method",
+      "type": "IFactory",
+      "name": null,
+      "method": "Create",
+      "parameterTypes": [],
+      "summary": "Creates a fresh instance of T; pools call this when their available stack is empty."
+    }
+  ]
+}

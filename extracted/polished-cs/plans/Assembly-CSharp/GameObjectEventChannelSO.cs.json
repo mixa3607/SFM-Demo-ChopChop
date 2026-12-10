@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameObjectEventChannelSO",
+      "name": "GameObjectEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a GameObject payload to all subscribed listeners when RaiseEvent is called."
+    },
+    {
+      "target": "field",
+      "type": "GameObjectEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Listener callback invoked with the raised GameObject; publishers expose this for subscribers to register on."
+    },
+    {
+      "target": "method",
+      "type": "GameObjectEventChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Notifies all registered listeners with the given GameObject, if any are subscribed."
+    }
+  ]
+}

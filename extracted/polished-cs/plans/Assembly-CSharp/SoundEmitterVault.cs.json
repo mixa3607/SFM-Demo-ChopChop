@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundEmitterVault",
+      "name": "SoundEmitterVault",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the SoundEmitter arrays currently playing for each AudioCueKey, letting AudioManager look up and release them by handle."
+    },
+    {
+      "target": "field",
+      "type": "SoundEmitterVault",
+      "name": "_nextUniqueKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Monotonic counter that supplies the Value of each new AudioCueKey; never reused within a vault."
+    },
+    {
+      "target": "field",
+      "type": "SoundEmitterVault",
+      "name": "_emittersKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lookup keys parallel to _emittersList; both lists mutate together in Add and RemoveAt."
+    },
+    {
+      "target": "field",
+      "type": "SoundEmitterVault",
+      "name": "_emittersList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emitter arrays indexed identically to _emittersKey, one array per active audio cue."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitterVault",
+      "name": null,
+      "method": "GetKey",
+      "parameterTypes": [
+        "AudioCueSO"
+      ],
+      "summary": "Allocates a fresh unique key for the cue without registering any emitters."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitterVault",
+      "name": null,
+      "method": "Add",
+      "parameterTypes": [
+        "AudioCueSO",
+        "SoundEmitter[]"
+      ],
+      "summary": "Issues a new key for the cue, registers the playing emitters, and returns the key used by AudioManager to stop or finish the cue."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitterVault",
+      "name": null,
+      "method": "Get",
+      "parameterTypes": [
+        "AudioCueKey",
+        "SoundEmitter[]"
+      ],
+      "summary": "Resolves a cue key to its emitter array, returning false (and a null array) when the key is unknown."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitterVault",
+      "name": null,
+      "method": "RemoveAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Removes the key and emitter entries at a shared index, guarding against negative indices."
+    }
+  ]
+}

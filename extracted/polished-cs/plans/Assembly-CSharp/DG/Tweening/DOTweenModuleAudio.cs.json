@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DOTweenModuleAudio",
+      "name": "DOTweenModuleAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "DOTween extension methods for tweening AudioSource volume/pitch and AudioMixer exposed float parameters, plus batch control of tweens targeting an AudioMixer."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleAudio",
+      "name": null,
+      "method": "DOFade",
+      "parameterTypes": [
+        "AudioSource",
+        "float",
+        "float"
+      ],
+      "summary": "Tweens AudioSource.volume to endValue, clamped to the valid 0..1 volume range."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleAudio",
+      "name": null,
+      "method": "DOSetFloat",
+      "parameterTypes": [
+        "AudioMixer",
+        "string",
+        "float",
+        "float"
+      ],
+      "summary": "Tweens an exposed AudioMixer float parameter (by name) from its current value to endValue."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleAudio",
+      "name": null,
+      "method": "DOComplete",
+      "parameterTypes": [
+        "AudioMixer",
+        "bool"
+      ],
+      "summary": "Completes all tweens targeting the given AudioMixer, optionally firing their callbacks."
+    }
+  ]
+}

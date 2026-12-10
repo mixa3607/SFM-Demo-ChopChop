@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCFaceProtagonistSO",
+      "name": "NPCFaceProtagonistSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject that configures an NPCFaceProtagonist action to continuously rotate its owner toward the player."
+    },
+    {
+      "target": "field",
+      "type": "NPCFaceProtagonistSO",
+      "name": "playerAnchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform anchor providing the protagonist position that the owning NPC faces while the action is active."
+    }
+  ]
+}

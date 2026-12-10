@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIMenuManager",
+      "name": "UIMenuManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the main menu panels and wires UIMainMenu button actions to settings, credits, confirmation popups, and the new/continue game event channels."
+    },
+    {
+      "target": "field",
+      "type": "UIMenuManager",
+      "name": "_hasSaveData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached result of the disk save check; drives Continue-button availability and whether starting a new game needs confirmation."
+    },
+    {
+      "target": "method",
+      "type": "UIMenuManager",
+      "name": null,
+      "method": "SetMenuScreen",
+      "parameterTypes": [],
+      "summary": "Loads save presence from disk and subscribes the main menu button callbacks to the popup, settings, and credits flows."
+    },
+    {
+      "target": "method",
+      "type": "UIMenuManager",
+      "name": null,
+      "method": "StartNewGamePopupResponse",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Resolves the New Game confirmation: raises the start event when confirmed, otherwise raises the continue event for the existing save."
+    },
+    {
+      "target": "method",
+      "type": "UIMenuManager",
+      "name": null,
+      "method": "HideExitConfirmationPopup",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Resolves the Quit confirmation, quitting the application when accepted and always restoring the main menu screen."
+    }
+  ]
+}

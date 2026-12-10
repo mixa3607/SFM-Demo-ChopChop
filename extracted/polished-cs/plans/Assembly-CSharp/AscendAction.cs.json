@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AscendAction",
+      "name": "AscendAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action driving the protagonist\u0027s vertical velocity during a jump ascent, applying gravity accumulation and writing the result into Protagonist.movementVector.y."
+    },
+    {
+      "target": "field",
+      "type": "AscendAction",
+      "name": "_verticalMovement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current vertical velocity; seeded from initialJumpForce on state entry and integrated each update."
+    },
+    {
+      "target": "field",
+      "type": "AscendAction",
+      "name": "_gravityContributionMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ramped gravity weighting (accumulated by 0.03 then scaled by 0.6 per update) that eases in falling acceleration."
+    },
+    {
+      "target": "method",
+      "type": "AscendAction",
+      "name": null,
+      "method": "OnUpdate",
+      "parameterTypes": [],
+      "summary": "Advances the vertical velocity using Physics.gravity.y scaled by 5 and the ramped multiplier, then publishes it to Protagonist.movementVector.y."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIInventoryTab",
+      "name": "UIInventoryTab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single clickable tab view inside UIInventoryTabs that renders an InventoryTabSO icon and forwards clicks to its TabClicked listener."
+    },
+    {
+      "target": "field",
+      "type": "UIInventoryTab",
+      "name": "TabClicked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with the current tab when the tab button is pressed; UIInventoryTabs subscribes it to relay TabChanged."
+    },
+    {
+      "target": "field",
+      "type": "UIInventoryTab",
+      "name": "_currentTabType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tab data last assigned via SetTab; UIInventoryTabs compares it against the selected type to refresh selection state."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StopMovementActionSO",
+      "name": "StopMovementActionSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that creates StopMovement state actions, selecting which state-machine phase zeroes the protagonist\u0027s movement."
+    },
+    {
+      "target": "field",
+      "type": "StopMovementActionSO",
+      "name": "_moment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine phase (update, enter, or exit) at which the created StopMovement action clears the protagonist\u0027s movement."
+    }
+  ]
+}

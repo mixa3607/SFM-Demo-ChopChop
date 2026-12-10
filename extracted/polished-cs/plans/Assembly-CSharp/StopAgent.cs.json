@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StopAgent",
+      "name": "StopAgent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action, instantiated by StopAgentSO, that stops the NavMeshAgent when its state is entered."
+    },
+    {
+      "target": "field",
+      "type": "StopAgent",
+      "name": "_agentDefined",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches whether the state machine\u0027s GameObject has a NavMeshAgent, guarding the stop call."
+    }
+  ]
+}

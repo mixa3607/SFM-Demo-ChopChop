@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueChoiceChannelSO",
+      "name": "DialogueChoiceChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts the Choice picked in the dialogue choice UI to interested listeners such as DialogueManager."
+    },
+    {
+      "target": "field",
+      "type": "DialogueChoiceChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribers react to the player\u0027s selected Choice; DialogueManager.MakeDialogueChoice subscribes while choices are displayed."
+    },
+    {
+      "target": "method",
+      "type": "DialogueChoiceChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "Choice"
+      ],
+      "summary": "Broadcasts the selected Choice; called by UIDialogueChoiceFiller.ButtonClicked when a choice button is pressed."
+    }
+  ]
+}

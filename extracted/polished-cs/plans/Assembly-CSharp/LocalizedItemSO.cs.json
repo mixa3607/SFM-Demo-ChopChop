@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocalizedItemSO",
+      "name": "LocalizedItemSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ItemSO variant that opts into the localization system, overriding IsLocalized and supplying a LocalizedSprite preview instead of the base Sprite."
+    },
+    {
+      "target": "field",
+      "type": "LocalizedItemSO",
+      "name": "_isLocalized",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized opt-in flag returned by IsLocalized so consumers know to resolve this item\u0027s text and preview through localization tables."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DropReward",
+      "name": "DropReward",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that spawns the owner\u0027s configured rewards when the state machine enters the state, reading the config from its Damageable."
+    },
+    {
+      "target": "field",
+      "type": "DropReward",
+      "name": "_dropRewardConfig",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reward configuration resolved from the owner\u0027s Damageable during Awake."
+    },
+    {
+      "target": "method",
+      "type": "DropReward",
+      "name": null,
+      "method": "DropAllRewards",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Drops the config\u0027s special item (if any), then walks the drop groups and stops at the first group whose DropRate falls below a random roll."
+    },
+    {
+      "target": "method",
+      "type": "DropReward",
+      "name": null,
+      "method": "DropOneReward",
+      "parameterTypes": [
+        "DropGroup",
+        "Vector3"
+      ],
+      "summary": "Picks a drop via cumulative drop-rate roulette, then instantiates its prefab at the position with a random circular scatter offset."
+    }
+  ]
+}

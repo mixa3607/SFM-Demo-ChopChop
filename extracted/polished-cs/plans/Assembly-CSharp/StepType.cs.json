@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StepType",
+      "name": "StepType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quest step objective kind consumed by QuestManagerSO when validating the current step."
+    },
+    {
+      "target": "field",
+      "type": "StepType",
+      "name": "GiveItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player must hand the step\u0027s item over; QuestManagerSO raises the give-item event."
+    },
+    {
+      "target": "field",
+      "type": "StepType",
+      "name": "CheckItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Step completes only if the player\u0027s inventory already contains the step\u0027s item."
+    }
+  ]
+}

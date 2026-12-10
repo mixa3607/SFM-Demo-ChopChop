@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChasingTargetAction",
+      "name": "ChasingTargetAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that drives a NavMeshAgent toward the target tracked by its ChasingTargetActionSO config."
+    },
+    {
+      "target": "field",
+      "type": "ChasingTargetAction",
+      "name": "_isActiveAgent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached at Awake: whether the agent exists, is enabled, and is placed on a NavMesh, gating all steering per frame."
+    }
+  ]
+}

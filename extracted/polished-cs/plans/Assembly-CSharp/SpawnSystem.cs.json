@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SpawnSystem",
+      "name": "SpawnSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Places the protagonist at the location matching the last path taken when the scene becomes ready, then re-broadcasts the spawned transform."
+    },
+    {
+      "target": "field",
+      "type": "SpawnSystem",
+      "name": "_playerTransformAnchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared runtime anchor that downstream systems read to locate the active player."
+    },
+    {
+      "target": "field",
+      "type": "SpawnSystem",
+      "name": "_playerInstantiatedChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with the spawned protagonist\u0027s transform so other listeners can bind to the new player instance."
+    },
+    {
+      "target": "field",
+      "type": "SpawnSystem",
+      "name": "_pathTaken",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores the last entrance path; null falls back to the default spawn point."
+    },
+    {
+      "target": "field",
+      "type": "SpawnSystem",
+      "name": "_onSceneReady",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signals that the scene is fully loaded, triggering player spawning."
+    },
+    {
+      "target": "field",
+      "type": "SpawnSystem",
+      "name": "_spawnLocations",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "All entrances discovered in the scene, matched against the stored path on respawn."
+    },
+    {
+      "target": "method",
+      "type": "SpawnSystem",
+      "name": null,
+      "method": "GetSpawnLocation",
+      "parameterTypes": [],
+      "summary": "Returns the entrance transform whose path equals the last path taken, or the first child transform as fallback."
+    },
+    {
+      "target": "method",
+      "type": "SpawnSystem",
+      "name": null,
+      "method": "SpawnPlayer",
+      "parameterTypes": [],
+      "summary": "Instantiates the player prefab at the resolved spawn point, then publishes the transform and enables gameplay input."
+    }
+  ]
+}

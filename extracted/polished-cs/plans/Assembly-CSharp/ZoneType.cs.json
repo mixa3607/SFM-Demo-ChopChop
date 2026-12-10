@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ZoneType",
+      "name": "ZoneType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which critter proximity zone a PlayerIsInZone state condition checks."
+    },
+    {
+      "target": "field",
+      "type": "ZoneType",
+      "name": "Alert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Corresponds to Critter.isPlayerInAlertZone, the wider awareness zone."
+    },
+    {
+      "target": "field",
+      "type": "ZoneType",
+      "name": "Attack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Corresponds to Critter.isPlayerInAttackZone, the closer engagement zone."
+    }
+  ]
+}

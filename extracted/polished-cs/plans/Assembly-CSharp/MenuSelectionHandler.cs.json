@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuSelectionHandler",
+      "name": "MenuSelectionHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns menu focus state, bridging keyboard/gamepad selection and mouse hover with the EventSystem for multi-input UI elements."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelectionHandler",
+      "name": "_defaultSelection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Element focused automatically shortly after the menu is enabled."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelectionHandler",
+      "name": "_currentSelection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gamepad/keyboard-selected element that focus is restored to when the EventSystem loses its selection."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelectionHandler",
+      "name": "_mouseSelection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Element currently hovered by the mouse pointer, or null when the cursor is over empty space."
+    },
+    {
+      "target": "method",
+      "type": "MenuSelectionHandler",
+      "name": null,
+      "method": "SelectDefault",
+      "parameterTypes": [],
+      "summary": "Delays briefly so the EventSystem finishes initializing before applying the default selection."
+    },
+    {
+      "target": "method",
+      "type": "MenuSelectionHandler",
+      "name": null,
+      "method": "AllowsSubmit",
+      "parameterTypes": [],
+      "summary": "Blocks mouse submit unless the pointer hovers the currently selected element, while always allowing keyboard/gamepad submit."
+    },
+    {
+      "target": "method",
+      "type": "MenuSelectionHandler",
+      "name": null,
+      "method": "UpdateSelection",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Records the element as both mouse and current selection only when it is a MultiInputSelectableElement or MultiInputButton."
+    }
+  ]
+}

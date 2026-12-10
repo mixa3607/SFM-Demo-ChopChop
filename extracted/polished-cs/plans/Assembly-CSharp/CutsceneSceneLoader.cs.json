@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CutsceneSceneLoader",
+      "name": "CutsceneSceneLoader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Requests loading the assigned cutscene scene through the scene load event channel, with fading but no loading screen."
+    },
+    {
+      "target": "method",
+      "type": "CutsceneSceneLoader",
+      "name": null,
+      "method": "LoadScene",
+      "parameterTypes": [],
+      "summary": "Raises the load request for the assigned scene with fade enabled and the loading screen suppressed, suitable for cutscene transitions."
+    }
+  ]
+}

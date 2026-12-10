@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueLineChannelSO",
+      "name": "DialogueLineChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a localized dialogue line together with the actor speaking it; DialogueManager raises it and the dialogue UI and cutscene conditions subscribe."
+    },
+    {
+      "target": "field",
+      "type": "DialogueLineChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribers (such as UIManager and dialogue conditions) receive the line and its speaking actor when RaiseEvent is called."
+    },
+    {
+      "target": "method",
+      "type": "DialogueLineChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "LocalizedString",
+        "ActorSO"
+      ],
+      "summary": "Broadcasts the given dialogue line and speaking actor to all registered listeners, if any."
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "renames": [
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFade",
+      "parameterTypes": [
+        "CanvasGroup",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 15
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOColor",
+      "parameterTypes": [
+        "Graphic",
+        "Color",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 25
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFade",
+      "parameterTypes": [
+        "Graphic",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 35
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOColor",
+      "parameterTypes": [
+        "Image",
+        "Color",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 45
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFade",
+      "parameterTypes": [
+        "Image",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 55
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFillAmount",
+      "parameterTypes": [
+        "Image",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 73
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Image",
+        "Gradient",
+        "float"
+      ],
+      "old": "s",
+      "new": "sequence",
+      "line": 83
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Image",
+        "Gradient",
+        "float"
+      ],
+      "old": "c",
+      "new": "colorKey",
+      "line": 88
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFlexibleSize",
+      "parameterTypes": [
+        "LayoutElement",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 103
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOMinSize",
+      "parameterTypes": [
+        "LayoutElement",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 114
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOPreferredSize",
+      "parameterTypes": [
+        "LayoutElement",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 125
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOColor",
+      "parameterTypes": [
+        "Outline",
+        "Color",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 136
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFade",
+      "parameterTypes": [
+        "Outline",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 146
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOScale",
+      "parameterTypes": [
+        "Outline",
+        "Vector2",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 156
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPos",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 166
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPosX",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 176
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPosY",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 186
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPos3D",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector3",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 196
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPos3DX",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 206
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPos3DY",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 216
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorPos3DZ",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 226
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorMax",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 236
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOAnchorMin",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 246
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOPivot",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 256
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOPivotX",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 266
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOPivotY",
+      "parameterTypes": [
+        "RectTransform",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 276
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOSizeDelta",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 286
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOJumpAnchorPos",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float",
+        "int",
+        "float",
+        "bool"
+      ],
+      "old": "s",
+      "new": "sequence",
+      "line": 329
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOValue",
+      "parameterTypes": [
+        "Slider",
+        "float",
+        "float",
+        "bool"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 387
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOColor",
+      "parameterTypes": [
+        "Text",
+        "Color",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 397
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOCounter",
+      "parameterTypes": [
+        "Text",
+        "int",
+        "int",
+        "float",
+        "bool",
+        "CultureInfo"
+      ],
+      "old": "v",
+      "new": "currentValue",
+      "line": 407
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOCounter",
+      "parameterTypes": [
+        "Text",
+        "int",
+        "int",
+        "float",
+        "bool",
+        "CultureInfo"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 409
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOFade",
+      "parameterTypes": [
+        "Text",
+        "float",
+        "float"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 420
+    },
+    {
+      "type": "DOTweenModuleUI",
+      "method": "DOText",
+      "parameterTypes": [
+        "Text",
+        "string",
+        "float",
+        "bool",
+        "ScrambleMode",
+        "string"
+      ],
+      "old": "t",
+      "new": "tweener",
+      "line": 438
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DOTweenModuleUI",
+      "name": "DOTweenModuleUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extension methods that create DOTween tweens for Unity UI components and RectTransforms."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUI",
+      "name": null,
+      "method": "DOFillAmount",
+      "parameterTypes": [
+        "Image",
+        "float",
+        "float"
+      ],
+      "summary": "Tweens Image.fillAmount after clamping the requested value to the valid 0-1 range."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUI",
+      "name": null,
+      "method": "DOGradientColor",
+      "parameterTypes": [
+        "Image",
+        "Gradient",
+        "float"
+      ],
+      "summary": "Builds a sequence that steps the image color through each gradient key, scaling segment times to the total duration."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUI",
+      "name": null,
+      "method": "DOJumpAnchorPos",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2",
+        "float",
+        "int",
+        "float",
+        "bool"
+      ],
+      "summary": "Animates a horizontal move blended with a looping eased vertical jump arc over the requested number of jumps."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUI",
+      "name": null,
+      "method": "DOCounter",
+      "parameterTypes": [
+        "Text",
+        "int",
+        "int",
+        "float",
+        "bool",
+        "CultureInfo"
+      ],
+      "summary": "Counts a Text value from fromValue to endValue, optionally formatting with a culture-aware thousands separator."
+    },
+    {
+      "target": "method",
+      "type": "DOTweenModuleUI.Utils",
+      "name": null,
+      "method": "SwitchToRectTransform",
+      "parameterTypes": [
+        "RectTransform",
+        "RectTransform"
+      ],
+      "summary": "Converts a position from one RectTransform into the local anchored space of another."
+    }
+  ]
+}

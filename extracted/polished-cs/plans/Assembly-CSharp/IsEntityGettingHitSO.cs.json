@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsEntityGettingHitSO",
+      "name": "IsEntityGettingHitSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject factory that produces the IsEntityGettingHit condition, which is true while the state machine\u0027s Damageable reports an active hit."
+    }
+  ]
+}

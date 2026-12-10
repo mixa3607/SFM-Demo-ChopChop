@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UICreditsRoller",
+      "name": "UICreditsRoller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scrolls the credits text vertically inside a masked viewport and raises OnRollingEnded when the roll completes, consumed by UICredits to close the screen or loop."
+    },
+    {
+      "target": "field",
+      "type": "UICreditsRoller",
+      "name": "_expectedFinishingPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Y position at which the text has fully scrolled past the mask, derived as half the combined text and mask heights."
+    },
+    {
+      "target": "field",
+      "type": "UICreditsRoller",
+      "name": "_speedPreset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base scroll speed in pixels per second, restored when vertical input is neutral."
+    },
+    {
+      "target": "field",
+      "type": "UICreditsRoller",
+      "name": "_rollAgain",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the roller restarts from the bottom instead of raising OnRollingEnded on completion."
+    },
+    {
+      "target": "method",
+      "type": "UICreditsRoller",
+      "name": null,
+      "method": "OnMove",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "summary": "Maps vertical input to scroll speed: neutral resets to the preset, upward doubles it, downward reverses to negative preset."
+    }
+  ]
+}

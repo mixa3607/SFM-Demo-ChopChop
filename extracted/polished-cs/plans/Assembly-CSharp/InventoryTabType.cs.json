@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InventoryTabType",
+      "name": "InventoryTabType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which inventory category a tab and its item listings belong to; consumed by UIInventory to filter items via ItemTypeSO.TabType."
+    },
+    {
+      "target": "field",
+      "type": "InventoryTabType",
+      "name": "Customization",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tab listing equippable/customization items."
+    },
+    {
+      "target": "field",
+      "type": "InventoryTabType",
+      "name": "CookingItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tab listing usable ingredients; default tab when the inventory is opened normally."
+    },
+    {
+      "target": "field",
+      "type": "InventoryTabType",
+      "name": "Recipe",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tab listing cookable recipes; auto-selected when the inventory opens for cooking near a pot."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiInputButton",
+      "name": "MultiInputButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Button that routes pointer/selection changes to the root MenuSelectionHandler so mouse and keyboard navigation stay in sync."
+    },
+    {
+      "target": "field",
+      "type": "MultiInputButton",
+      "name": "IsSelected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when this button receives a selection event; read-only in the inspector for debugging which menu item is active."
+    },
+    {
+      "target": "method",
+      "type": "MultiInputButton",
+      "name": null,
+      "method": "UpdateSelected",
+      "parameterTypes": null,
+      "summary": "Lazily resolves the root MenuSelectionHandler if Awake ran before the handler existed, then re-pushes selection."
+    },
+    {
+      "target": "method",
+      "type": "MultiInputButton",
+      "name": null,
+      "method": "OnSubmit",
+      "parameterTypes": [
+        "BaseEventData"
+      ],
+      "summary": "Suppresses submission while the mouse button is held on a different element, and replays the pressed fade via an unscaled-time coroutine."
+    }
+  ]
+}

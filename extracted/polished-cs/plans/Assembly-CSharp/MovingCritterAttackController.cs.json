@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MovingCritterAttackController",
+      "name": "MovingCritterAttackController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a critter\u0027s attack lunge by steering it toward a TransformAnchor-provided player transform for a fixed duration."
+    },
+    {
+      "target": "field",
+      "type": "MovingCritterAttackController",
+      "name": "_playerTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime anchor supplying the player transform whose position is the attack target."
+    },
+    {
+      "target": "field",
+      "type": "MovingCritterAttackController",
+      "name": "_propelFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier applied to the player-to-critter offset to scale lunge speed."
+    },
+    {
+      "target": "field",
+      "type": "MovingCritterAttackController",
+      "name": "_propelDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lunge duration in seconds; also the divisor that converts distance into velocity."
+    },
+    {
+      "target": "field",
+      "type": "MovingCritterAttackController",
+      "name": "_innerTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining lunge time; the critter moves while this is above zero."
+    },
+    {
+      "target": "field",
+      "type": "MovingCritterAttackController",
+      "name": "_propelTargetVector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Velocity applied each frame during the lunge, recomputed by SetAttackTarget."
+    },
+    {
+      "target": "method",
+      "type": "MovingCritterAttackController",
+      "name": null,
+      "method": "SetAttackTarget",
+      "parameterTypes": [],
+      "summary": "Computes the lunge velocity toward the player, scaled by factor and inversely by duration."
+    },
+    {
+      "target": "method",
+      "type": "MovingCritterAttackController",
+      "name": null,
+      "method": "AttackPropelTrigger",
+      "parameterTypes": [],
+      "summary": "Starts (or restarts) the lunge by resetting the remaining time to the full duration."
+    },
+    {
+      "target": "method",
+      "type": "MovingCritterAttackController",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Integrates the lunge velocity into the transform position and counts down the remaining lunge time."
+    }
+  ]
+}

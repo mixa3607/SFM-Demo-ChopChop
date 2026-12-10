@@ -1,0 +1,64 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraManager",
+      "name": "CameraManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the Cinemachine free-look camera from InputReader events, publishes the camera transform anchor, and routes camera-shake requests through an impulse source."
+    },
+    {
+      "target": "field",
+      "type": "CameraManager",
+      "name": "_speedMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the raw camera input applied to the free-look axes."
+    },
+    {
+      "target": "field",
+      "type": "CameraManager",
+      "name": "_cameraMovementLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses camera input for the frame right after right-mouse control is engaged, avoiding a jump on the first mouse delta."
+    },
+    {
+      "target": "method",
+      "type": "CameraManager",
+      "name": null,
+      "method": "OnEnableMouseControlCamera",
+      "parameterTypes": [],
+      "summary": "Locks and hides the cursor when right-mouse camera control starts, then locks movement for the current frame."
+    },
+    {
+      "target": "method",
+      "type": "CameraManager",
+      "name": null,
+      "method": "OnDisableMouseControlCamera",
+      "parameterTypes": [],
+      "summary": "Restores the cursor and zeroes the free-look axis values when right-mouse camera control ends."
+    },
+    {
+      "target": "method",
+      "type": "CameraManager",
+      "name": null,
+      "method": "OnCameraMove",
+      "parameterTypes": [
+        "Vector2",
+        "bool"
+      ],
+      "summary": "Applies camera input using a fixed 0.02 mouse sensitivity (only while RMB is held) or a deltaTime-scaled gamepad value."
+    },
+    {
+      "target": "method",
+      "type": "CameraManager",
+      "name": null,
+      "method": "SetupProtagonistVirtualCamera",
+      "parameterTypes": [],
+      "summary": "Binds the free-look camera\u0027s Follow/LookAt to the supplied protagonist anchor and rewarps its target."
+    }
+  ]
+}

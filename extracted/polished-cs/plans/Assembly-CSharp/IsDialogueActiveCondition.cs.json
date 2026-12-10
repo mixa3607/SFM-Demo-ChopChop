@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsDialogueActiveCondition",
+      "name": "IsDialogueActiveCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that stays true between a start-dialogue and end-dialogue channel event, subscribing to both only while the state is active."
+    },
+    {
+      "target": "field",
+      "type": "IsDialogueActiveCondition",
+      "name": "_isDialogueActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched flag set by the start event and cleared by the end event; read by Statement while the state is running."
+    },
+    {
+      "target": "method",
+      "type": "IsDialogueActiveCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns the latched dialogue-active flag so the state machine can evaluate the transition."
+    },
+    {
+      "target": "method",
+      "type": "IsDialogueActiveCondition",
+      "name": null,
+      "method": "OnDialogueEnd",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Clears the active flag regardless of the dialogue type payload, since any end-dialogue signal terminates the condition."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DestroyEntity",
+      "name": "DestroyEntity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State action that destroys the owning StateMachine\u0027s GameObject when the state is entered (e.g. on prey death); instantiated by DestroyEntitySO."
+    },
+    {
+      "target": "method",
+      "type": "DestroyEntity",
+      "name": null,
+      "method": "OnStateEnter",
+      "parameterTypes": [],
+      "summary": "Destroys the GameObject captured from the StateMachine in Awake, removing the entity from the scene."
+    }
+  ]
+}

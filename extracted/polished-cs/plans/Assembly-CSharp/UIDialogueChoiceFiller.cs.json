@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIDialogueChoiceFiller",
+      "name": "UIDialogueChoiceFiller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI row that displays a single dialogue Choice and raises it on the shared DialogueChoiceChannelSO when its button is clicked."
+    },
+    {
+      "target": "field",
+      "type": "UIDialogueChoiceFiller",
+      "name": "_choiceText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized label bound to the displayed choice\u0027s Response text."
+    },
+    {
+      "target": "field",
+      "type": "UIDialogueChoiceFiller",
+      "name": "_actionButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Button whose interactable and selection state reflect this row\u0027s current choice."
+    },
+    {
+      "target": "field",
+      "type": "UIDialogueChoiceFiller",
+      "name": "_onChoiceMade",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared channel that receives the chosen Choice when this row is clicked."
+    },
+    {
+      "target": "method",
+      "type": "UIDialogueChoiceFiller",
+      "name": null,
+      "method": "FillChoice",
+      "parameterTypes": [
+        "Choice",
+        "bool"
+      ],
+      "summary": "Binds the row to the given Choice, enables its button, and highlights it when isSelected marks it as the initial selection."
+    },
+    {
+      "target": "method",
+      "type": "UIDialogueChoiceFiller",
+      "name": null,
+      "method": "ButtonClicked",
+      "parameterTypes": [],
+      "summary": "Raises the currently bound Choice on the choice channel, if any listener is registered."
+    }
+  ]
+}

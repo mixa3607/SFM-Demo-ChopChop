@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsHoldingAttackActionCondition",
+      "name": "IsHoldingAttackActionCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that is satisfied while the protagonist holds the attack input."
+    },
+    {
+      "target": "field",
+      "type": "IsHoldingAttackActionCondition",
+      "name": "_protagonistScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Protagonist resolved from the state machine, whose attackInput gates this condition."
+    }
+  ]
+}

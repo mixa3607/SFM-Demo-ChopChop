@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShowTime",
+      "name": "ShowTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-frame display driver that mirrors the level\u0027s elapsed time into the UI Text on the same GameObject as \u0022Time:\u003Cseconds\u003E\u0022."
+    },
+    {
+      "target": "field",
+      "type": "ShowTime",
+      "name": "currentTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed seconds since level load, refreshed from Time.timeSinceLevelLoad each Update and rendered into the label."
+    }
+  ]
+}

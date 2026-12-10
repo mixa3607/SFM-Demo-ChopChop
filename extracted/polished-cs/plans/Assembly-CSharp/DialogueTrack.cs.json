@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueTrack",
+      "name": "DialogueTrack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timeline track that copies its dialogue and pause event channels onto every DialogueClip asset when the track mixer is created."
+    },
+    {
+      "target": "field",
+      "type": "DialogueTrack",
+      "name": "PlayDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel raised with the localized line and actor to start each dialogue clip."
+    },
+    {
+      "target": "field",
+      "type": "DialogueTrack",
+      "name": "PauseTimelineEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel raised by dialogue clips to pause this timeline while a line is shown."
+    },
+    {
+      "target": "method",
+      "type": "DialogueTrack",
+      "name": null,
+      "method": "CreateTrackMixer",
+      "parameterTypes": [
+        "PlayableGraph",
+        "GameObject",
+        "int"
+      ],
+      "summary": "Propagates the track\u0027s event channels to each clip asset so the clips can raise them at playback time."
+    }
+  ]
+}

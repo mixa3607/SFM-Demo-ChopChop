@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MazeTile",
+      "name": "MazeTile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume on one maze tile that hands its world position and layout variant to the MazeLoadManager when the player enters, then rebuilds the surrounding 3x3 arrangement."
+    },
+    {
+      "target": "field",
+      "type": "MazeTile",
+      "name": "mazeManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameObject holding the MazeLoadManager that orchestrates tile placement; queried on player contact."
+    },
+    {
+      "target": "field",
+      "type": "MazeTile",
+      "name": "tileDirectionId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Compass slot assigned by MazeLoadManager.ArrangeSurroundingTiles relative to the active center tile (Center while this tile is the player\u0027s current tile)."
+    },
+    {
+      "target": "field",
+      "type": "MazeTile",
+      "name": "tileId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Layout variant id (tile0..tile8) matching MazeLoadManager.Tile, used to select the 3x3 surrounding-tile arrangement."
+    },
+    {
+      "target": "method",
+      "type": "MazeTile",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "On player entry, reports this tile\u0027s position and variant to MazeLoadManager and calls SurroundingTiles to reposition the neighboring tiles."
+    }
+  ]
+}

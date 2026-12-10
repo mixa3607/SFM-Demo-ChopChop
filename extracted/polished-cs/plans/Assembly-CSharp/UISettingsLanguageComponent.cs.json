@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "UISettingsLanguageComponent",
+      "method": "InitializeCompleted",
+      "parameterTypes": [
+        "AsyncOperationHandle"
+      ],
+      "old": "obj",
+      "new": "completedOperation",
+      "line": 59
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UISettingsLanguageComponent",
+      "name": "UISettingsLanguageComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Settings tab that paginates the available localization locales, previews the selected locale live, and raises _save with the chosen Locale for UISettingsController to persist."
+    },
+    {
+      "target": "field",
+      "type": "UISettingsLanguageComponent",
+      "name": "_currentSelectedOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index into the available-locales list currently being previewed; may diverge from the saved index until SaveSettings is called."
+    },
+    {
+      "target": "field",
+      "type": "UISettingsLanguageComponent",
+      "name": "_savedSelectedOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the locale that was last confirmed; restored on OnDisable/ResetSettings to discard unconfirmed previews."
+    },
+    {
+      "target": "method",
+      "type": "UISettingsLanguageComponent",
+      "name": null,
+      "method": "SaveSettings",
+      "parameterTypes": [],
+      "summary": "Commits the current preview index and raises _save with the selected Locale."
+    }
+  ]
+}

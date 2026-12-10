@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCSayingTheLineCondition",
+      "name": "IsNPCSayingTheLineCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that holds true when the most recently displayed dialogue line is spoken by someone other than the protagonist actor."
+    },
+    {
+      "target": "field",
+      "type": "IsNPCSayingTheLineCondition",
+      "name": "_sayLineEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialogue-line channel subscribed while the state is active; each raised line updates the NPC-speaking flag."
+    },
+    {
+      "target": "field",
+      "type": "IsNPCSayingTheLineCondition",
+      "name": "_protagonistActor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Actor whose lines are treated as the protagonist\u0027s and therefore do not count as NPC speech."
+    },
+    {
+      "target": "field",
+      "type": "IsNPCSayingTheLineCondition",
+      "name": "_isNPCSayingTheLine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latest evaluation of whether the displayed speaker differs from the protagonist."
+    },
+    {
+      "target": "method",
+      "type": "IsNPCSayingTheLineCondition",
+      "name": null,
+      "method": "OnLineDisplayed",
+      "parameterTypes": [
+        "LocalizedString",
+        "ActorSO"
+      ],
+      "summary": "Compares the speaking actor\u0027s name against the protagonist to update the NPC-speaking flag."
+    }
+  ]
+}

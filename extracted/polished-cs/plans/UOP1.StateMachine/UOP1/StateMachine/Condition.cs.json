@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Condition",
+      "name": "Condition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class for per-asset condition instances created by StateConditionSO; caches the result of Statement() between cache clears."
+    },
+    {
+      "target": "field",
+      "type": "Condition",
+      "name": "_isCached",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether Statement() has already been evaluated, making _cachedStatement the authoritative result."
+    },
+    {
+      "target": "field",
+      "type": "Condition",
+      "name": "_originSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that created this instance; assigned by StateConditionSO.GetCondition and exposed as OriginSO."
+    },
+    {
+      "target": "method",
+      "type": "Condition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Evaluates the condition\u0027s raw boolean result; implemented by concrete condition subclasses."
+    },
+    {
+      "target": "method",
+      "type": "Condition",
+      "name": null,
+      "method": "GetStatement",
+      "parameterTypes": [],
+      "summary": "Returns the cached result, evaluating Statement() only on the first call after the cache is cleared."
+    },
+    {
+      "target": "method",
+      "type": "Condition",
+      "name": null,
+      "method": "ClearStatementCache",
+      "parameterTypes": [],
+      "summary": "Invalidates the cached result so the next GetStatement re-evaluates Statement()."
+    }
+  ]
+}

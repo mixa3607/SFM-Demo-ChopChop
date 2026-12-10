@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsNPCWalkingCondition",
+      "name": "IsNPCWalkingCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that is true while the NPC owned by the state machine is in NPCState.Walk."
+    },
+    {
+      "target": "method",
+      "type": "IsNPCWalkingCondition",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [
+        "StateMachine"
+      ],
+      "summary": "Caches the NPC component from the state machine so Statement can query its current state."
+    },
+    {
+      "target": "method",
+      "type": "IsNPCWalkingCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true only when the cached NPC\u0027s npcState equals NPCState.Walk."
+    }
+  ]
+}

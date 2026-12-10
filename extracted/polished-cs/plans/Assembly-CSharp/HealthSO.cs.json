@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "HealthSO",
+      "method": "RestoreHealth",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "restoredHealth",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HealthSO",
+      "name": "HealthSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding the max and current health values shared by Damageable (mutates them) and UIHealthBarManager (reads them)."
+    },
+    {
+      "target": "method",
+      "type": "HealthSO",
+      "name": null,
+      "method": "RestoreHealth",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Adds the given amount to current health and clamps the result to max health."
+    }
+  ]
+}

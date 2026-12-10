@@ -1,0 +1,148 @@
+{
+  "renames": [
+    {
+      "type": "InventoryManager",
+      "method": "AddItemWithUIUpdate",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToAdd",
+      "line": 54
+    },
+    {
+      "type": "InventoryManager",
+      "method": "AddItemWithUIUpdate",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "o",
+      "new": "stack",
+      "line": 59
+    },
+    {
+      "type": "InventoryManager",
+      "method": "RemoveItemWithUIUpdate",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToRemove",
+      "line": 63
+    },
+    {
+      "type": "InventoryManager",
+      "method": "RemoveItemWithUIUpdate",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "o",
+      "new": "stack",
+      "line": 68
+    },
+    {
+      "type": "InventoryManager",
+      "method": "RemoveItemWithUIUpdate",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "flag",
+      "new": "stillContained",
+      "line": 71
+    },
+    {
+      "type": "InventoryManager",
+      "method": "AddItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToAdd",
+      "line": 74
+    },
+    {
+      "type": "InventoryManager",
+      "method": "RemoveItem",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "itemToRemove",
+      "line": 86
+    },
+    {
+      "type": "InventoryManager",
+      "method": "UseItemEventRaised",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "usedItem",
+      "line": 113
+    },
+    {
+      "type": "InventoryManager",
+      "method": "EquipItemEventRaised",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "old": "item",
+      "new": "equippedItem",
+      "line": 119
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InventoryManager",
+      "name": "InventoryManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges item event channels to the active InventorySO and persists every mutation to disk via SaveSystem."
+    },
+    {
+      "target": "field",
+      "type": "InventoryManager",
+      "name": "_currentInventory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Live inventory asset mutated by all item event handlers."
+    },
+    {
+      "target": "field",
+      "type": "InventoryManager",
+      "name": "_giveItemEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised when an NPC hands over inventory; handled by removing the item via RemoveItem."
+    },
+    {
+      "target": "method",
+      "type": "InventoryManager",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Subscribes each item event channel to its inventory handler."
+    },
+    {
+      "target": "method",
+      "type": "InventoryManager",
+      "name": null,
+      "method": "RemoveItemWithUIUpdate",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Removes the item and caches whether it is still present, intended for a UI refresh that is not yet wired up."
+    },
+    {
+      "target": "method",
+      "type": "InventoryManager",
+      "name": null,
+      "method": "EquipItemEventRaised",
+      "parameterTypes": [
+        "ItemSO"
+      ],
+      "summary": "Placeholder handler; equipment effects are not implemented yet."
+    }
+  ]
+}

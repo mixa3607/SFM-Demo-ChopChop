@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "QuestlineSO",
+      "name": "QuestlineSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset holding an ordered list of quests whose completion marks the whole questline as done."
+    },
+    {
+      "target": "field",
+      "type": "QuestlineSO",
+      "name": "_idQuestLine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime questline identifier; only mutated through SetQuestlineId rather than serialized authoring."
+    },
+    {
+      "target": "field",
+      "type": "QuestlineSO",
+      "name": "_endQuestlineEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event channel whose OnEventRaised is invoked by FinishQuestline to signal questline completion."
+    },
+    {
+      "target": "method",
+      "type": "QuestlineSO",
+      "name": null,
+      "method": "FinishQuestline",
+      "parameterTypes": [],
+      "summary": "Raises the end-questline event if a listener is wired, then flags the questline as done."
+    }
+  ]
+}

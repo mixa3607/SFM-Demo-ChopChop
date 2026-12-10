@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMoveToNextDestinationSO",
+      "name": "NPCMoveToNextDestinationSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CreateAssetMenu-backed StateActionSO that instantiates the NPCMoveToNextDestination action, which advances an NPC\u0027s movement strategy toward its next roaming or pathway destination."
+    }
+  ]
+}

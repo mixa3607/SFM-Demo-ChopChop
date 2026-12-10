@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PopupButtonType",
+      "name": "PopupButtonType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies a popup button role; UIPopup combines its name with a PopupType into localization table entry keys such as \u0022Confirm_Quit\u0022."
+    }
+  ]
+}

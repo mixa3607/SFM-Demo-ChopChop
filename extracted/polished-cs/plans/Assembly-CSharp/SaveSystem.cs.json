@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SaveSystem",
+      "name": "SaveSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject that persists inventory, finished questlines, settings, and the last loaded location to save.chop, rotating the previous file to save.chop.bak, driven by save/load event channels."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "CacheLoadLocations",
+      "parameterTypes": [
+        "GameSceneSO",
+        "bool",
+        "bool"
+      ],
+      "summary": "Records the requested LocationSO\u0027s GUID before persisting, so loading resumes at the last visited scene."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "LoadSaveDataFromDisk",
+      "parameterTypes": [],
+      "summary": "Reads save.chop through FileManager and overwrites saveData in place; returns false when the file cannot be read."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "LoadSavedInventory",
+      "parameterTypes": [],
+      "summary": "Clears the live inventory and repopulates it by addressable-loading each saved item stack\u0027s ItemSO."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "SaveDataToDisk",
+      "parameterTypes": [],
+      "summary": "Snapshots inventory and finished questlines into saveData, rotates the old file to the backup, then writes compact JSON."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "SetNewGameData",
+      "parameterTypes": [],
+      "summary": "Resets inventory and questlines and clears the save file before writing a fresh snapshot."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "SaveSettings",
+      "parameterTypes": [],
+      "summary": "Copies the current SettingsSO values into saveData when the save-settings event is raised."
+    }
+  ]
+}

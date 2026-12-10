@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RoamingMovementAction",
+      "name": "RoamingMovementAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Movement strategy that sends an NPC to random NavMesh destinations within a radius around its spawn point or a configured center."
+    },
+    {
+      "target": "field",
+      "type": "RoamingMovementAction",
+      "name": "_isActiveAgent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached check that the NavMeshAgent is valid and on the NavMesh before any roaming commands are issued."
+    },
+    {
+      "target": "field",
+      "type": "RoamingMovementAction",
+      "name": "_roamingDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum roam radius; each destination is chosen between half this value and the full radius from the center."
+    },
+    {
+      "target": "method",
+      "type": "RoamingMovementAction",
+      "name": null,
+      "method": "GetRoamingPositionAroundPosition",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns a random point 50%-100% of the roam radius away from the given center on the horizontal plane."
+    }
+  ]
+}

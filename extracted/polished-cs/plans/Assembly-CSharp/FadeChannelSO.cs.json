@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FadeChannelSO",
+      "name": "FadeChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts screen-fade requests, consumed by FadeController to animate the full-screen image."
+    },
+    {
+      "target": "field",
+      "type": "FadeChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Broadcast as (fadeIn, durationSeconds, targetColor); subscribers such as FadeController tween the screen toward targetColor."
+    },
+    {
+      "target": "method",
+      "type": "FadeChannelSO",
+      "name": null,
+      "method": "FadeIn",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Requests a fade-in over the given duration using a fully transparent target color to reveal the scene."
+    },
+    {
+      "target": "method",
+      "type": "FadeChannelSO",
+      "name": null,
+      "method": "FadeOut",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Requests a fade-out over the given duration using opaque black to cover the screen before a scene transition."
+    },
+    {
+      "target": "method",
+      "type": "FadeChannelSO",
+      "name": null,
+      "method": "Fade",
+      "parameterTypes": [
+        "bool",
+        "float",
+        "Color"
+      ],
+      "summary": "Forwards a fade request with explicit direction and target color to the channel\u0027s subscribers."
+    }
+  ]
+}

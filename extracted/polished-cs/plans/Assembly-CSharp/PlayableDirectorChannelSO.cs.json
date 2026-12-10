@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayableDirectorChannelSO",
+      "name": "PlayableDirectorChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts a PlayableDirector to subscribers, used to start cutscenes (e.g. by CutsceneTrigger and CutsceneManager)."
+    },
+    {
+      "target": "field",
+      "type": "PlayableDirectorChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribers (such as CutsceneManager.PlayCutscene) receive the PlayableDirector to play when a cutscene is requested."
+    },
+    {
+      "target": "method",
+      "type": "PlayableDirectorChannelSO",
+      "name": null,
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "PlayableDirector"
+      ],
+      "summary": "Invokes OnEventRaised with the given director so all registered listeners begin the cutscene."
+    }
+  ]
+}

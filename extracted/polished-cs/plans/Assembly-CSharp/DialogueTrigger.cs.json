@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueTrigger",
+      "name": "DialogueTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starts playback of its assigned DialogueDataSO through the DialogueManager whenever a collider enters this trigger."
+    }
+  ]
+}

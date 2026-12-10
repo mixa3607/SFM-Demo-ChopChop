@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameInput",
+      "name": "GameInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generated Input System action collection exposing the Gameplay, Menus, Dialogues and Cheats action maps that InputReader binds its callbacks to."
+    },
+    {
+      "target": "field",
+      "type": "GameInput",
+      "name": "m_KeyboardOrGamepadSchemeIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached control-scheme index for \u0022KeyboardOrGamepad\u0022; -1 means the index has not yet been looked up in the asset."
+    },
+    {
+      "target": "property",
+      "type": "GameInput",
+      "name": "KeyboardOrGamepadScheme",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves the KeyboardOrGamepad control scheme on first access and caches its index for subsequent calls."
+    }
+  ]
+}

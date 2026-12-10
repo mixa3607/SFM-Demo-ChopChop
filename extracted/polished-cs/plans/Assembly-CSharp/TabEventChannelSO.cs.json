@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "TabEventChannelSO",
+      "method": "RaiseEvent",
+      "parameterTypes": [
+        "InventoryTabSO"
+      ],
+      "old": "item",
+      "new": "tab",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TabEventChannelSO",
+      "name": "TabEventChannelSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject event channel that broadcasts an InventoryTabSO selection to all subscribers of OnEventRaised."
+    },
+    {
+      "target": "field",
+      "type": "TabEventChannelSO",
+      "name": "OnEventRaised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Listeners invoked with the selected inventory tab when RaiseEvent is called."
+    }
+  ]
+}

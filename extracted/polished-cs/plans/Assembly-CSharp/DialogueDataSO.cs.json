@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogueDataSO",
+      "name": "DialogueDataSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset describing one dialogue: its ordered lines, its DialogueType classification, and the end-of-dialogue channel raised when it completes."
+    },
+    {
+      "target": "field",
+      "type": "DialogueDataSO",
+      "name": "_endOfDialogueEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel raised by FinishDialogue so listeners such as StepController can react to dialogue completion."
+    },
+    {
+      "target": "field",
+      "type": "DialogueDataSO",
+      "name": "_dialogueType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Classifies this dialogue (start/completion/incompletion/default) so DialogueManager can report the outcome via the int end-dialogue event."
+    },
+    {
+      "target": "method",
+      "type": "DialogueDataSO",
+      "name": null,
+      "method": "FinishDialogue",
+      "parameterTypes": [],
+      "summary": "Raises the end-of-dialogue channel when it is assigned and has at least one subscriber."
+    }
+  ]
+}

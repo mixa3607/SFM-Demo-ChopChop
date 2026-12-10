@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UIPause",
+      "name": "UIPause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause-menu screen owned by UIManager that raises Resumed, SettingsScreenOpened, and BackToMainRequested events from its buttons and the menu-close input."
+    },
+    {
+      "target": "field",
+      "type": "UIPause",
+      "name": "_onPauseOpened",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with true while the pause screen is enabled and false when disabled, so listeners can track whether the menu is open."
+    },
+    {
+      "target": "field",
+      "type": "UIPause",
+      "name": "_resumeButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resume button; also becomes the default selection when the screen opens."
+    },
+    {
+      "target": "field",
+      "type": "UIPause",
+      "name": "_backToMenuButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Triggers BackToMainRequested so UIManager can show the back-to-menu confirmation popup."
+    },
+    {
+      "target": "method",
+      "type": "UIPause",
+      "name": null,
+      "method": "CloseScreen",
+      "parameterTypes": [],
+      "summary": "Raises Resumed directly, allowing external callers to close the pause screen through the same path as the resume button."
+    }
+  ]
+}

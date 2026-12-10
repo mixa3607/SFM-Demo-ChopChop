@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "FireLight",
+      "method": "Update",
+      "parameterTypes": [],
+      "old": "time2",
+      "new": "curveTime",
+      "line": 28
+    },
+    {
+      "type": "FireLight",
+      "method": "Update",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "curveValue",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FireLight",
+      "name": "FireLight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animates a Light component\u0027s intensity by sampling an AnimationCurve scaled by its initial intensity."
+    },
+    {
+      "target": "field",
+      "type": "FireLight",
+      "name": "lightCurve",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Curve sampled over time; its value multiplies the light\u0027s initial intensity."
+    },
+    {
+      "target": "field",
+      "type": "FireLight",
+      "name": "fireSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier on Time.time when sampling lightCurve; higher values make the flicker faster."
+    }
+  ]
+}

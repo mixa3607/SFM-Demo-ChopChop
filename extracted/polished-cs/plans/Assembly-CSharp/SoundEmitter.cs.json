@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundEmitter",
+      "name": "SoundEmitter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled AudioSource wrapper that plays one clip at a time and raises OnSoundFinishedPlaying when non-looping playback ends or a fade-out completes."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitter",
+      "name": null,
+      "method": "PlayAudioClip",
+      "parameterTypes": [
+        "AudioClip",
+        "AudioConfigurationSO",
+        "bool",
+        "Vector3"
+      ],
+      "summary": "Starts the clip at the given world position using the configuration\u0027s mixer settings; non-looping playback schedules a finished callback after the clip length."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitter",
+      "name": null,
+      "method": "FadeMusicIn",
+      "parameterTypes": [
+        "AudioClip",
+        "AudioConfigurationSO",
+        "float",
+        "float"
+      ],
+      "summary": "Starts looping playback silently, seeks to startTime when the clip is long enough, then fades up to the configuration\u0027s volume over duration."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitter",
+      "name": null,
+      "method": "FadeMusicOut",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Fades to silence over duration and raises OnSoundFinishedPlaying on completion; returns the current playback time so it can be handed to the next track."
+    },
+    {
+      "target": "method",
+      "type": "SoundEmitter",
+      "name": null,
+      "method": "Finish",
+      "parameterTypes": [],
+      "summary": "For looping emitters, disables looping and schedules a finished callback after the remaining portion of the clip."
+    }
+  ]
+}

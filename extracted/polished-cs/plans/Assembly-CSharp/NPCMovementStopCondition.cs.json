@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NPCMovementStopCondition",
+      "name": "NPCMovementStopCondition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State-machine condition that becomes true once the NPC has remained in the state for the configured StopDuration, driving timed pauses in NPCMovement."
+    },
+    {
+      "target": "field",
+      "type": "NPCMovementStopCondition",
+      "name": "_startTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene time captured on state enter, used as the baseline for measuring elapsed stop duration."
+    },
+    {
+      "target": "method",
+      "type": "NPCMovementStopCondition",
+      "name": null,
+      "method": "Statement",
+      "parameterTypes": [],
+      "summary": "Returns true when the time elapsed since state entry reaches the NPCMovementConfig StopDuration."
+    }
+  ]
+}
