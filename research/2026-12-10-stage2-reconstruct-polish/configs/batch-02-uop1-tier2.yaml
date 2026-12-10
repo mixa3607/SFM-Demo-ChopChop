@@ -1,0 +1,8 @@
+classReconstruct:
+  assembly: UOP1.StateMachine
+  concurrency: 8
+  types:
+    - UOP1.StateMachine.Condition
+    - UOP1.StateMachine.StateAction
+    - UOP1.StateMachine.InitOnlyAttribute
+    - UOP1.StateMachine.ScriptableObjects.DescriptionSMActionBaseSO

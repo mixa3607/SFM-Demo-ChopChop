@@ -1,0 +1,5264 @@
+{
+  "UOP1.StateMachine": {
+    "tier1": [
+      {
+        "type": "UOP1.StateMachine.ScriptableObjects.TransitionTableSO",
+        "allTypes": [
+          "UOP1.StateMachine.ScriptableObjects.TransitionTableSO"
+        ],
+        "file": "UOP1/StateMachine/ScriptableObjects/TransitionTableSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 12,
+        "csc": 50,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "UOP1.StateMachine.StateMachine",
+        "allTypes": [
+          "UOP1.StateMachine.StateMachine"
+        ],
+        "file": "UOP1/StateMachine/StateMachine.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 22,
+        "csc": 34,
+        "art": true,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "UOP1.StateMachine.State",
+        "allTypes": [
+          "UOP1.StateMachine.State"
+        ],
+        "file": "UOP1/StateMachine/State.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 16,
+        "csc": 21,
+        "art": true,
+        "nativeMethods": 8,
+        "nativeMethodsWithNested": 8
+      },
+      {
+        "type": "UOP1.StateMachine.ScriptableObjects.StateSO",
+        "allTypes": [
+          "UOP1.StateMachine.ScriptableObjects.StateSO"
+        ],
+        "file": "UOP1/StateMachine/ScriptableObjects/StateSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 4,
+        "csc": 12,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "UOP1.StateMachine.ScriptableObjects.StateConditionSO",
+        "allTypes": [
+          "UOP1.StateMachine.ScriptableObjects.StateConditionSO",
+          "UOP1.StateMachine.ScriptableObjects.StateConditionSO<T>"
+        ],
+        "file": "UOP1/StateMachine/ScriptableObjects/StateConditionSO.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 1,
+        "csc": 10,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UOP1.StateMachine.ScriptableObjects.StateActionSO",
+        "allTypes": [
+          "UOP1.StateMachine.ScriptableObjects.StateActionSO",
+          "UOP1.StateMachine.ScriptableObjects.StateActionSO<T>"
+        ],
+        "file": "UOP1/StateMachine/ScriptableObjects/StateActionSO.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 2,
+        "csc": 8,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UOP1.StateMachine.StateTransition",
+        "allTypes": [
+          "UOP1.StateMachine.StateTransition"
+        ],
+        "file": "UOP1/StateMachine/StateTransition.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 0,
+        "csc": 7,
+        "art": true,
+        "nativeMethods": 8,
+        "nativeMethodsWithNested": 8
+      },
+      {
+        "type": "UOP1.StateMachine.StateCondition",
+        "allTypes": [
+          "UOP1.StateMachine.StateCondition"
+        ],
+        "file": "UOP1/StateMachine/StateCondition.cs",
+        "kind": "struct",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 5,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      }
+    ],
+    "tier2": [
+      {
+        "type": "UOP1.StateMachine.Condition",
+        "allTypes": [
+          "UOP1.StateMachine.Condition"
+        ],
+        "file": "UOP1/StateMachine/Condition.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "UOP1.StateMachine.StateAction",
+        "allTypes": [
+          "UOP1.StateMachine.StateAction"
+        ],
+        "file": "UOP1/StateMachine/StateAction.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "UOP1.StateMachine.InitOnlyAttribute",
+        "allTypes": [
+          "UOP1.StateMachine.InitOnlyAttribute"
+        ],
+        "file": "UOP1/StateMachine/InitOnlyAttribute.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "UOP1.StateMachine.ScriptableObjects.DescriptionSMActionBaseSO",
+        "allTypes": [
+          "UOP1.StateMachine.ScriptableObjects.DescriptionSMActionBaseSO"
+        ],
+        "file": "UOP1/StateMachine/ScriptableObjects/DescriptionSMActionBaseSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      }
+    ],
+    "skipped": [],
+    "multiTypeFiles": [
+      [
+        "UOP1/StateMachine/ScriptableObjects/StateActionSO.cs",
+        [
+          "UOP1.StateMachine.ScriptableObjects.StateActionSO",
+          "UOP1.StateMachine.ScriptableObjects.StateActionSO<T>"
+        ]
+      ],
+      [
+        "UOP1/StateMachine/ScriptableObjects/StateConditionSO.cs",
+        [
+          "UOP1.StateMachine.ScriptableObjects.StateConditionSO",
+          "UOP1.StateMachine.ScriptableObjects.StateConditionSO<T>"
+        ]
+      ]
+    ],
+    "unmatched": [],
+    "noNativeMethods": [
+      {
+        "type": "UOP1.StateMachine.IStateComponent",
+        "allTypes": [
+          "UOP1.StateMachine.IStateComponent"
+        ],
+        "file": "UOP1/StateMachine/IStateComponent.cs",
+        "kind": "interface",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      }
+    ]
+  },
+  "Assembly-CSharp": {
+    "tier1": [
+      {
+        "type": "GameInput",
+        "allTypes": [
+          "GameInput"
+        ],
+        "file": "GameInput.cs",
+        "kind": "class",
+        "methods": 18,
+        "ndi": 403,
+        "csc": 1296,
+        "art": true,
+        "nativeMethods": 18,
+        "nativeMethodsWithNested": 73
+      },
+      {
+        "type": "DG.Tweening.DOTweenModuleUI",
+        "allTypes": [
+          "DG.Tweening.DOTweenModuleUI"
+        ],
+        "file": "DG/Tweening/DOTweenModuleUI.cs",
+        "kind": "class",
+        "methods": 41,
+        "ndi": 30,
+        "csc": 619,
+        "art": true,
+        "nativeMethods": 41,
+        "nativeMethodsWithNested": 41
+      },
+      {
+        "type": "QuestManagerSO",
+        "allTypes": [
+          "QuestManagerSO"
+        ],
+        "file": "QuestManagerSO.cs",
+        "kind": "class",
+        "methods": 20,
+        "ndi": 20,
+        "csc": 310,
+        "art": true,
+        "nativeMethods": 20,
+        "nativeMethodsWithNested": 41
+      },
+      {
+        "type": "InputReader",
+        "allTypes": [
+          "InputReader"
+        ],
+        "file": "InputReader.cs",
+        "kind": "class",
+        "methods": 85,
+        "ndi": 31,
+        "csc": 290,
+        "art": true,
+        "nativeMethods": 85,
+        "nativeMethodsWithNested": 112
+      },
+      {
+        "type": "UIManager",
+        "allTypes": [
+          "UIManager"
+        ],
+        "file": "UIManager.cs",
+        "kind": "class",
+        "methods": 20,
+        "ndi": 3,
+        "csc": 294,
+        "art": true,
+        "nativeMethods": 20,
+        "nativeMethodsWithNested": 20
+      },
+      {
+        "type": "UISettingsGraphicsComponent",
+        "allTypes": [
+          "UISettingsGraphicsComponent"
+        ],
+        "file": "UISettingsGraphicsComponent.cs",
+        "kind": "class",
+        "methods": 34,
+        "ndi": 7,
+        "csc": 231,
+        "art": true,
+        "nativeMethods": 34,
+        "nativeMethodsWithNested": 37
+      },
+      {
+        "type": "DG.Tweening.DOTweenModuleUnityVersion",
+        "allTypes": [
+          "DG.Tweening.DOTweenModuleUnityVersion"
+        ],
+        "file": "DG/Tweening/DOTweenModuleUnityVersion.cs",
+        "kind": "class",
+        "methods": 16,
+        "ndi": 26,
+        "csc": 199,
+        "art": true,
+        "nativeMethods": 16,
+        "nativeMethodsWithNested": 16
+      },
+      {
+        "type": "UIInventory",
+        "allTypes": [
+          "UIInventory"
+        ],
+        "file": "UIInventory.cs",
+        "kind": "class",
+        "methods": 21,
+        "ndi": 1,
+        "csc": 223,
+        "art": true,
+        "nativeMethods": 21,
+        "nativeMethodsWithNested": 33
+      },
+      {
+        "type": "UISettingsLanguageComponent",
+        "allTypes": [
+          "UISettingsLanguageComponent"
+        ],
+        "file": "UISettingsLanguageComponent.cs",
+        "kind": "class",
+        "methods": 12,
+        "ndi": 33,
+        "csc": 145,
+        "art": true,
+        "nativeMethods": 12,
+        "nativeMethodsWithNested": 15
+      },
+      {
+        "type": "UISettingsController",
+        "allTypes": [
+          "UISettingsController"
+        ],
+        "file": "UISettingsController.cs",
+        "kind": "class",
+        "methods": 10,
+        "ndi": 0,
+        "csc": 149,
+        "art": true,
+        "nativeMethods": 10,
+        "nativeMethodsWithNested": 10
+      },
+      {
+        "type": "AudioManager",
+        "allTypes": [
+          "AudioManager"
+        ],
+        "file": "AudioManager.cs",
+        "kind": "class",
+        "methods": 21,
+        "ndi": 1,
+        "csc": 129,
+        "art": true,
+        "nativeMethods": 21,
+        "nativeMethodsWithNested": 21
+      },
+      {
+        "type": "DepthNormalsFeature",
+        "allTypes": [
+          "DepthNormalsFeature"
+        ],
+        "file": "DepthNormalsFeature.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 10,
+        "csc": 119,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 12
+      },
+      {
+        "type": "InventorySO",
+        "allTypes": [
+          "InventorySO"
+        ],
+        "file": "InventorySO.cs",
+        "kind": "class",
+        "methods": 10,
+        "ndi": 0,
+        "csc": 126,
+        "art": false,
+        "nativeMethods": 10,
+        "nativeMethodsWithNested": 14
+      },
+      {
+        "type": "DialogueManager",
+        "allTypes": [
+          "DialogueManager"
+        ],
+        "file": "DialogueManager.cs",
+        "kind": "class",
+        "methods": 14,
+        "ndi": 2,
+        "csc": 116,
+        "art": true,
+        "nativeMethods": 14,
+        "nativeMethodsWithNested": 14
+      },
+      {
+        "type": "Protagonist",
+        "allTypes": [
+          "Protagonist"
+        ],
+        "file": "Protagonist.cs",
+        "kind": "class",
+        "methods": 13,
+        "ndi": 0,
+        "csc": 114,
+        "art": true,
+        "nativeMethods": 13,
+        "nativeMethodsWithNested": 13
+      },
+      {
+        "type": "UIMenuManager",
+        "allTypes": [
+          "UIMenuManager"
+        ],
+        "file": "UIMenuManager.cs",
+        "kind": "class",
+        "methods": 15,
+        "ndi": 0,
+        "csc": 112,
+        "art": false,
+        "nativeMethods": 15,
+        "nativeMethodsWithNested": 21
+      },
+      {
+        "type": "SaveSystem",
+        "allTypes": [
+          "SaveSystem"
+        ],
+        "file": "SaveSystem.cs",
+        "kind": "class",
+        "methods": 11,
+        "ndi": 2,
+        "csc": 97,
+        "art": true,
+        "nativeMethods": 11,
+        "nativeMethodsWithNested": 18
+      },
+      {
+        "type": "InventoryManager",
+        "allTypes": [
+          "InventoryManager"
+        ],
+        "file": "InventoryManager.cs",
+        "kind": "class",
+        "methods": 11,
+        "ndi": 0,
+        "csc": 95,
+        "art": false,
+        "nativeMethods": 11,
+        "nativeMethodsWithNested": 15
+      },
+      {
+        "type": "CameraManager",
+        "allTypes": [
+          "CameraManager"
+        ],
+        "file": "CameraManager.cs",
+        "kind": "class",
+        "methods": 9,
+        "ndi": 0,
+        "csc": 94,
+        "art": false,
+        "nativeMethods": 9,
+        "nativeMethodsWithNested": 15
+      },
+      {
+        "type": "UISettingsAudioComponent",
+        "allTypes": [
+          "UISettingsAudioComponent"
+        ],
+        "file": "UISettingsAudioComponent.cs",
+        "kind": "class",
+        "methods": 32,
+        "ndi": 0,
+        "csc": 88,
+        "art": false,
+        "nativeMethods": 32,
+        "nativeMethodsWithNested": 35
+      },
+      {
+        "type": "UICredits",
+        "allTypes": [
+          "UICredits"
+        ],
+        "file": "UICredits.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 14,
+        "csc": 70,
+        "art": true,
+        "nativeMethods": 8,
+        "nativeMethodsWithNested": 8
+      },
+      {
+        "type": "InteractionManager",
+        "allTypes": [
+          "InteractionManager"
+        ],
+        "file": "InteractionManager.cs",
+        "kind": "class",
+        "methods": 11,
+        "ndi": 1,
+        "csc": 74,
+        "art": true,
+        "nativeMethods": 11,
+        "nativeMethodsWithNested": 11
+      },
+      {
+        "type": "CutsceneManager",
+        "allTypes": [
+          "CutsceneManager"
+        ],
+        "file": "CutsceneManager.cs",
+        "kind": "class",
+        "methods": 13,
+        "ndi": 2,
+        "csc": 72,
+        "art": true,
+        "nativeMethods": 13,
+        "nativeMethodsWithNested": 13
+      },
+      {
+        "type": "SoundEmitterVault",
+        "allTypes": [
+          "SoundEmitterVault"
+        ],
+        "file": "SoundEmitterVault.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 7,
+        "csc": 66,
+        "art": true,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 11
+      },
+      {
+        "type": "UIPopup",
+        "allTypes": [
+          "UIPopup"
+        ],
+        "file": "UIPopup.cs",
+        "kind": "class",
+        "methods": 10,
+        "ndi": 10,
+        "csc": 63,
+        "art": true,
+        "nativeMethods": 10,
+        "nativeMethodsWithNested": 10
+      },
+      {
+        "type": "MenuSelectionHandler",
+        "allTypes": [
+          "MenuSelectionHandler"
+        ],
+        "file": "MenuSelectionHandler.cs",
+        "kind": "class",
+        "methods": 13,
+        "ndi": 0,
+        "csc": 70,
+        "art": false,
+        "nativeMethods": 13,
+        "nativeMethodsWithNested": 19
+      },
+      {
+        "type": "DG.Tweening.DOTweenModuleAudio",
+        "allTypes": [
+          "DG.Tweening.DOTweenModuleAudio"
+        ],
+        "file": "DG/Tweening/DOTweenModuleAudio.cs",
+        "kind": "class",
+        "methods": 15,
+        "ndi": 0,
+        "csc": 59,
+        "art": false,
+        "nativeMethods": 15,
+        "nativeMethodsWithNested": 15
+      },
+      {
+        "type": "UIInventoryTabs",
+        "allTypes": [
+          "UIInventoryTabs"
+        ],
+        "file": "UIInventoryTabs.cs",
+        "kind": "class",
+        "methods": 9,
+        "ndi": 0,
+        "csc": 51,
+        "art": true,
+        "nativeMethods": 9,
+        "nativeMethodsWithNested": 15
+      },
+      {
+        "type": "SceneLoader",
+        "allTypes": [
+          "SceneLoader"
+        ],
+        "file": "SceneLoader.cs",
+        "kind": "class",
+        "methods": 11,
+        "ndi": 1,
+        "csc": 48,
+        "art": true,
+        "nativeMethods": 11,
+        "nativeMethodsWithNested": 17
+      },
+      {
+        "type": "StartGame",
+        "allTypes": [
+          "StartGame"
+        ],
+        "file": "StartGame.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 2,
+        "csc": 45,
+        "art": true,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 13
+      },
+      {
+        "type": "UIPause",
+        "allTypes": [
+          "UIPause"
+        ],
+        "file": "UIPause.cs",
+        "kind": "class",
+        "methods": 13,
+        "ndi": 0,
+        "csc": 46,
+        "art": false,
+        "nativeMethods": 13,
+        "nativeMethodsWithNested": 13
+      },
+      {
+        "type": "GameManager",
+        "allTypes": [
+          "GameManager"
+        ],
+        "file": "GameManager.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 0,
+        "csc": 44,
+        "art": false,
+        "nativeMethods": 8,
+        "nativeMethodsWithNested": 8
+      },
+      {
+        "type": "StepController",
+        "allTypes": [
+          "StepController"
+        ],
+        "file": "StepController.cs",
+        "kind": "class",
+        "methods": 10,
+        "ndi": 0,
+        "csc": 38,
+        "art": false,
+        "nativeMethods": 10,
+        "nativeMethodsWithNested": 10
+      },
+      {
+        "type": "InitializationLoader",
+        "allTypes": [
+          "InitializationLoader"
+        ],
+        "file": "InitializationLoader.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 9,
+        "csc": 27,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "SettingsSystem",
+        "allTypes": [
+          "SettingsSystem"
+        ],
+        "file": "SettingsSystem.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 35,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "UISetButtonNavigation",
+        "allTypes": [
+          "UISetButtonNavigation"
+        ],
+        "file": "UISetButtonNavigation.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 14,
+        "csc": 20,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "Damageable",
+        "allTypes": [
+          "Damageable"
+        ],
+        "file": "Damageable.cs",
+        "kind": "class",
+        "methods": 17,
+        "ndi": 0,
+        "csc": 33,
+        "art": false,
+        "nativeMethods": 17,
+        "nativeMethodsWithNested": 17
+      },
+      {
+        "type": "DG.Tweening.DOTweenModuleUtils",
+        "allTypes": [
+          "DG.Tweening.DOTweenModuleUtils"
+        ],
+        "file": "DG/Tweening/DOTweenModuleUtils.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 9,
+        "csc": 23,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UICreditsRoller",
+        "allTypes": [
+          "UICreditsRoller"
+        ],
+        "file": "UICreditsRoller.cs",
+        "kind": "class",
+        "methods": 10,
+        "ndi": 0,
+        "csc": 32,
+        "art": true,
+        "nativeMethods": 10,
+        "nativeMethodsWithNested": 16
+      },
+      {
+        "type": "UISettingItemFiller",
+        "allTypes": [
+          "UISettingItemFiller"
+        ],
+        "file": "UISettingItemFiller.cs",
+        "kind": "class",
+        "methods": 12,
+        "ndi": 6,
+        "csc": 26,
+        "art": true,
+        "nativeMethods": 12,
+        "nativeMethodsWithNested": 16
+      },
+      {
+        "type": "ChangeGameStateAction",
+        "allTypes": [
+          "ChangeGameStateAction"
+        ],
+        "file": "ChangeGameStateAction.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 31,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "UISettingTabsFiller",
+        "allTypes": [
+          "UISettingTabsFiller"
+        ],
+        "file": "UISettingTabsFiller.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 2,
+        "csc": 28,
+        "art": true,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "DialogueClip",
+        "allTypes": [
+          "DialogueClip"
+        ],
+        "file": "DialogueClip.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 13,
+        "csc": 16,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "TimelineBinder",
+        "allTypes": [
+          "TimelineBinder"
+        ],
+        "file": "TimelineBinder.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 10,
+        "csc": 19,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "SpawnSystem",
+        "allTypes": [
+          "SpawnSystem"
+        ],
+        "file": "SpawnSystem.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 1,
+        "csc": 27,
+        "art": true,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "DropReward",
+        "allTypes": [
+          "DropReward"
+        ],
+        "file": "DropReward.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 1,
+        "csc": 24,
+        "art": true,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "IsDialogueActiveCondition",
+        "allTypes": [
+          "IsDialogueActiveCondition"
+        ],
+        "file": "IsDialogueActiveCondition.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 24,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "AudioCue",
+        "allTypes": [
+          "AudioCue"
+        ],
+        "file": "AudioCue.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 4,
+        "csc": 19,
+        "art": true,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 13
+      },
+      {
+        "type": "UIActionButton",
+        "allTypes": [
+          "UIActionButton"
+        ],
+        "file": "UIActionButton.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 23,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "EditorTeleporter",
+        "allTypes": [
+          "EditorTeleporter"
+        ],
+        "file": "EditorTeleporter.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 22,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "AudioCueKey",
+        "allTypes": [
+          "AudioCueKey"
+        ],
+        "file": "AudioCueKey.cs",
+        "kind": "struct",
+        "methods": 6,
+        "ndi": 8,
+        "csc": 13,
+        "art": true,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "GameStateSO",
+        "allTypes": [
+          "GameStateSO"
+        ],
+        "file": "GameStateSO.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 21,
+        "art": true,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "UIHealthBarManager",
+        "allTypes": [
+          "UIHealthBarManager"
+        ],
+        "file": "UIHealthBarManager.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 21,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "MusicPlayer",
+        "allTypes": [
+          "MusicPlayer"
+        ],
+        "file": "MusicPlayer.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 20,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "UISettingFieldsFiller",
+        "allTypes": [
+          "UISettingFieldsFiller"
+        ],
+        "file": "UISettingFieldsFiller.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 4,
+        "csc": 15,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "LocalPoolTester",
+        "allTypes": [
+          "LocalPoolTester"
+        ],
+        "file": "LocalPoolTester.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 18,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 18
+      },
+      {
+        "type": "LocationEntrance",
+        "allTypes": [
+          "LocationEntrance"
+        ],
+        "file": "LocationEntrance.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 18,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 11
+      },
+      {
+        "type": "NPCMoveToNextDestination",
+        "allTypes": [
+          "NPCMoveToNextDestination"
+        ],
+        "file": "NPCMoveToNextDestination.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 16,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "ProtagonistAudio",
+        "allTypes": [
+          "ProtagonistAudio"
+        ],
+        "file": "ProtagonistAudio.cs",
+        "kind": "class",
+        "methods": 9,
+        "ndi": 0,
+        "csc": 16,
+        "art": false,
+        "nativeMethods": 9,
+        "nativeMethodsWithNested": 9
+      },
+      {
+        "type": "UIInspectorIngredientFiller",
+        "allTypes": [
+          "UIInspectorIngredientFiller"
+        ],
+        "file": "UIInspectorIngredientFiller.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 1,
+        "csc": 15,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "UIInspectorIngredients",
+        "allTypes": [
+          "UIInspectorIngredients"
+        ],
+        "file": "UIInspectorIngredients.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 16,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UIInventoryItem",
+        "allTypes": [
+          "UIInventoryItem"
+        ],
+        "file": "UIInventoryItem.cs",
+        "kind": "class",
+        "methods": 9,
+        "ndi": 1,
+        "csc": 15,
+        "art": true,
+        "nativeMethods": 9,
+        "nativeMethodsWithNested": 9
+      },
+      {
+        "type": "ClickToPlaceHelper",
+        "allTypes": [
+          "ClickToPlaceHelper"
+        ],
+        "file": "ClickToPlaceHelper.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 1,
+        "csc": 14,
+        "art": true,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "PathwayMovementAction",
+        "allTypes": [
+          "PathwayMovementAction"
+        ],
+        "file": "PathwayMovementAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 15,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "PlayerEffectController",
+        "allTypes": [
+          "PlayerEffectController"
+        ],
+        "file": "PlayerEffectController.cs",
+        "kind": "class",
+        "methods": 10,
+        "ndi": 0,
+        "csc": 15,
+        "art": true,
+        "nativeMethods": 10,
+        "nativeMethodsWithNested": 16
+      },
+      {
+        "type": "UIInspectorDescription",
+        "allTypes": [
+          "UIInspectorDescription"
+        ],
+        "file": "UIInspectorDescription.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 1,
+        "csc": 14,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UIPaginationFiller",
+        "allTypes": [
+          "UIPaginationFiller"
+        ],
+        "file": "UIPaginationFiller.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 15,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "IsNPCSayingTheLineCondition",
+        "allTypes": [
+          "IsNPCSayingTheLineCondition"
+        ],
+        "file": "IsNPCSayingTheLineCondition.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 14,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "AudioCueSO",
+        "allTypes": [
+          "AudioCueSO"
+        ],
+        "file": "AudioCueSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 1,
+        "csc": 12,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "CollectableItem",
+        "allTypes": [
+          "CollectableItem"
+        ],
+        "file": "CollectableItem.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 13,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "DissolveHelper",
+        "allTypes": [
+          "DissolveHelper"
+        ],
+        "file": "DissolveHelper.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 13,
+        "art": true,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 11
+      },
+      {
+        "type": "SoundEmitter",
+        "allTypes": [
+          "SoundEmitter"
+        ],
+        "file": "SoundEmitter.cs",
+        "kind": "class",
+        "methods": 17,
+        "ndi": 0,
+        "csc": 13,
+        "art": false,
+        "nativeMethods": 17,
+        "nativeMethodsWithNested": 23
+      },
+      {
+        "type": "ChangeGameStateActionSO",
+        "allTypes": [
+          "ChangeGameStateActionSO"
+        ],
+        "file": "ChangeGameStateActionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 2,
+        "csc": 10,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "CutsceneTrigger",
+        "allTypes": [
+          "CutsceneTrigger"
+        ],
+        "file": "CutsceneTrigger.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "DialogueBehaviour",
+        "allTypes": [
+          "DialogueBehaviour"
+        ],
+        "file": "DialogueBehaviour.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 1,
+        "csc": 11,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IntEventListener",
+        "allTypes": [
+          "IntEventListener"
+        ],
+        "file": "IntEventListener.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "IsANewLineDisplayedCondition",
+        "allTypes": [
+          "IsANewLineDisplayedCondition"
+        ],
+        "file": "IsANewLineDisplayedCondition.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "MultiInputButton",
+        "allTypes": [
+          "MultiInputButton"
+        ],
+        "file": "MultiInputButton.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "PoolTester",
+        "allTypes": [
+          "PoolTester"
+        ],
+        "file": "PoolTester.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 12,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 11
+      },
+      {
+        "type": "Save",
+        "allTypes": [
+          "Save"
+        ],
+        "file": "Save.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "StopMovement",
+        "allTypes": [
+          "StopMovement"
+        ],
+        "file": "StopMovement.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "VoidEventListener",
+        "allTypes": [
+          "VoidEventListener"
+        ],
+        "file": "VoidEventListener.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 12,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "RoamingMovementAction",
+        "allTypes": [
+          "RoamingMovementAction"
+        ],
+        "file": "RoamingMovementAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 11,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "Critter",
+        "allTypes": [
+          "Critter"
+        ],
+        "file": "Critter.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 10,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "CritterAudio",
+        "allTypes": [
+          "CritterAudio"
+        ],
+        "file": "CritterAudio.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 10,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "CutsceneAudioConfigSetter",
+        "allTypes": [
+          "CutsceneAudioConfigSetter"
+        ],
+        "file": "CutsceneAudioConfigSetter.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 10,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "LoadingInterfaceController",
+        "allTypes": [
+          "LoadingInterfaceController"
+        ],
+        "file": "LoadingInterfaceController.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 10,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "MazeLoadManager",
+        "allTypes": [
+          "MazeLoadManager"
+        ],
+        "file": "MazeLoadManager.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 10,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "UIHeartDisplay",
+        "allTypes": [
+          "UIHeartDisplay"
+        ],
+        "file": "UIHeartDisplay.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 10,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "HasReceivedEventCondition",
+        "allTypes": [
+          "HasReceivedEventCondition"
+        ],
+        "file": "HasReceivedEventCondition.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 9,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "ResetHealth",
+        "allTypes": [
+          "ResetHealth"
+        ],
+        "file": "ResetHealth.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 9,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "RotateAction",
+        "allTypes": [
+          "RotateAction"
+        ],
+        "file": "RotateAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 9,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "UIInteraction",
+        "allTypes": [
+          "UIInteraction"
+        ],
+        "file": "UIInteraction.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 9,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "ChasingTargetAction",
+        "allTypes": [
+          "ChasingTargetAction"
+        ],
+        "file": "ChasingTargetAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 8,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "NPCAudio",
+        "allTypes": [
+          "NPCAudio"
+        ],
+        "file": "NPCAudio.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 8,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "NPCFaceProtagonist",
+        "allTypes": [
+          "NPCFaceProtagonist"
+        ],
+        "file": "NPCFaceProtagonist.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 8,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "ViewCreatorCamera",
+        "allTypes": [
+          "ViewCreatorCamera"
+        ],
+        "file": "ViewCreatorCamera.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 8,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "AerialMovementAction",
+        "allTypes": [
+          "AerialMovementAction"
+        ],
+        "file": "AerialMovementAction.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 7,
+        "art": true,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "GetHitFlashingEffectAction",
+        "allTypes": [
+          "GetHitFlashingEffectAction"
+        ],
+        "file": "GetHitFlashingEffectAction.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 7,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "NPC",
+        "allTypes": [
+          "NPC"
+        ],
+        "file": "NPC.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 7,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 9
+      },
+      {
+        "type": "UIDialogueChoicesManager",
+        "allTypes": [
+          "UIDialogueChoicesManager"
+        ],
+        "file": "UIDialogueChoicesManager.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 7,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UIDialogueManager",
+        "allTypes": [
+          "UIDialogueManager"
+        ],
+        "file": "UIDialogueManager.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 2,
+        "csc": 5,
+        "art": true,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "AnimatorMoveSpeedAction",
+        "allTypes": [
+          "AnimatorMoveSpeedAction"
+        ],
+        "file": "AnimatorMoveSpeedAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 6,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AnimatorParameterAction",
+        "allTypes": [
+          "AnimatorParameterAction"
+        ],
+        "file": "AnimatorParameterAction.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 6,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "CritterFaceProtagonist",
+        "allTypes": [
+          "CritterFaceProtagonist"
+        ],
+        "file": "CritterFaceProtagonist.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 6,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "FadeController",
+        "allTypes": [
+          "FadeController"
+        ],
+        "file": "FadeController.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 2,
+        "csc": 4,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "NPCMovement",
+        "allTypes": [
+          "NPCMovement"
+        ],
+        "file": "NPCMovement.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 6,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "ShakeCamAction",
+        "allTypes": [
+          "ShakeCamAction"
+        ],
+        "file": "ShakeCamAction.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 1,
+        "csc": 5,
+        "art": true,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "SlideAction",
+        "allTypes": [
+          "SlideAction"
+        ],
+        "file": "SlideAction.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 6,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "UIItemForAnimation",
+        "allTypes": [
+          "UIItemForAnimation"
+        ],
+        "file": "UIItemForAnimation.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 1,
+        "csc": 5,
+        "art": true,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "AscendAction",
+        "allTypes": [
+          "AscendAction"
+        ],
+        "file": "AscendAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 5,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "IsSlidingCondition",
+        "allTypes": [
+          "IsSlidingCondition"
+        ],
+        "file": "IsSlidingCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 5,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "UISettingTabFiller",
+        "allTypes": [
+          "UISettingTabFiller"
+        ],
+        "file": "UISettingTabFiller.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 2,
+        "csc": 3,
+        "art": true,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "GroundGravityAction",
+        "allTypes": [
+          "GroundGravityAction"
+        ],
+        "file": "GroundGravityAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "IsInSpecificGameStateCondition",
+        "allTypes": [
+          "IsInSpecificGameStateCondition"
+        ],
+        "file": "IsInSpecificGameStateCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsMovingCondition",
+        "allTypes": [
+          "IsMovingCondition"
+        ],
+        "file": "IsMovingCondition.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "MovingCritterAttackController",
+        "allTypes": [
+          "MovingCritterAttackController"
+        ],
+        "file": "MovingCritterAttackController.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 4,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "OrientListener",
+        "allTypes": [
+          "OrientListener"
+        ],
+        "file": "OrientListener.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "PlayAudioCueAction",
+        "allTypes": [
+          "PlayAudioCueAction"
+        ],
+        "file": "PlayAudioCueAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "SceneLoadScript",
+        "allTypes": [
+          "SceneLoadScript"
+        ],
+        "file": "SceneLoadScript.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 4,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "SceneUnloadScript",
+        "allTypes": [
+          "SceneUnloadScript"
+        ],
+        "file": "SceneUnloadScript.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "TimeElapsedCondition",
+        "allTypes": [
+          "TimeElapsedCondition"
+        ],
+        "file": "TimeElapsedCondition.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 4,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "FadeChannelSO",
+        "allTypes": [
+          "FadeChannelSO"
+        ],
+        "file": "FadeChannelSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 1,
+        "csc": 2,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "HorizontalMoveAction",
+        "allTypes": [
+          "HorizontalMoveAction"
+        ],
+        "file": "HorizontalMoveAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 3,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "IsAttackReloadedCondition",
+        "allTypes": [
+          "IsAttackReloadedCondition"
+        ],
+        "file": "IsAttackReloadedCondition.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 1,
+        "csc": 2,
+        "art": true,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "IsDialogueActiveConditionSO",
+        "allTypes": [
+          "IsDialogueActiveConditionSO"
+        ],
+        "file": "IsDialogueActiveConditionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 3,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsNPCSayingTheLineSO",
+        "allTypes": [
+          "IsNPCSayingTheLineSO"
+        ],
+        "file": "IsNPCSayingTheLineSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 3,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "MazeTile",
+        "allTypes": [
+          "MazeTile"
+        ],
+        "file": "MazeTile.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 3,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "TimeElapsedRandomCondition",
+        "allTypes": [
+          "TimeElapsedRandomCondition"
+        ],
+        "file": "TimeElapsedRandomCondition.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 3,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AnimatorMoveSpeedActionSO",
+        "allTypes": [
+          "AnimatorMoveSpeedActionSO"
+        ],
+        "file": "AnimatorMoveSpeedActionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "AnimatorParameterActionSO",
+        "allTypes": [
+          "AnimatorParameterActionSO"
+        ],
+        "file": "AnimatorParameterActionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ApplyMovementVectorAction",
+        "allTypes": [
+          "ApplyMovementVectorAction"
+        ],
+        "file": "ApplyMovementVectorAction.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "Attack",
+        "allTypes": [
+          "Attack"
+        ],
+        "file": "Attack.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "BoolEvent",
+        "allTypes": [
+          "BoolEvent"
+        ],
+        "file": "BoolEvent.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "ControlWalkingParticlesAction",
+        "allTypes": [
+          "ControlWalkingParticlesAction"
+        ],
+        "file": "ControlWalkingParticlesAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "DialogueTrack",
+        "allTypes": [
+          "DialogueTrack"
+        ],
+        "file": "DialogueTrack.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "FallCatcher",
+        "allTypes": [
+          "FallCatcher"
+        ],
+        "file": "FallCatcher.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IntEvent",
+        "allTypes": [
+          "IntEvent"
+        ],
+        "file": "IntEvent.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsANewLineDisplayedSO",
+        "allTypes": [
+          "IsANewLineDisplayedSO"
+        ],
+        "file": "IsANewLineDisplayedSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsActuallyMovingConditionSO",
+        "allTypes": [
+          "IsActuallyMovingConditionSO"
+        ],
+        "file": "IsActuallyMovingConditionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsEntityGettingHit",
+        "allTypes": [
+          "IsEntityGettingHit"
+        ],
+        "file": "IsEntityGettingHit.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsTargetDeadCondition",
+        "allTypes": [
+          "IsTargetDeadCondition"
+        ],
+        "file": "IsTargetDeadCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "LoadEventChannelSO",
+        "allTypes": [
+          "LoadEventChannelSO"
+        ],
+        "file": "LoadEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 1,
+        "csc": 1,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "NPCMovementStopCondition",
+        "allTypes": [
+          "NPCMovementStopCondition"
+        ],
+        "file": "NPCMovementStopCondition.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "NPCMovementSwitcher",
+        "allTypes": [
+          "NPCMovementSwitcher"
+        ],
+        "file": "NPCMovementSwitcher.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "PlayLandParticlesAction",
+        "allTypes": [
+          "PlayLandParticlesAction"
+        ],
+        "file": "PlayLandParticlesAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "PlayerIsInZone",
+        "allTypes": [
+          "PlayerIsInZone"
+        ],
+        "file": "PlayerIsInZone.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "QuestSO",
+        "allTypes": [
+          "QuestSO"
+        ],
+        "file": "QuestSO.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 8,
+        "nativeMethodsWithNested": 8
+      },
+      {
+        "type": "QuestlineSO",
+        "allTypes": [
+          "QuestlineSO"
+        ],
+        "file": "QuestlineSO.cs",
+        "kind": "class",
+        "methods": 8,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 8,
+        "nativeMethodsWithNested": 8
+      },
+      {
+        "type": "RandomIdleAnimationBehaviour",
+        "allTypes": [
+          "RandomIdleAnimationBehaviour"
+        ],
+        "file": "RandomIdleAnimationBehaviour.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ShowTime",
+        "allTypes": [
+          "ShowTime"
+        ],
+        "file": "ShowTime.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 2,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "SpecialDroppableRewardConfigSO",
+        "allTypes": [
+          "SpecialDroppableRewardConfigSO"
+        ],
+        "file": "SpecialDroppableRewardConfigSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UIInventoryInspector",
+        "allTypes": [
+          "UIInventoryInspector"
+        ],
+        "file": "UIInventoryInspector.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 2,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "AudioClipsGroup",
+        "allTypes": [
+          "AudioClipsGroup"
+        ],
+        "file": "AudioClipsGroup.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 1,
+        "art": true,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "AudioConfigApplier",
+        "allTypes": [
+          "AudioConfigApplier"
+        ],
+        "file": "AudioConfigApplier.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AudioConfigurationSO",
+        "allTypes": [
+          "AudioConfigurationSO"
+        ],
+        "file": "AudioConfigurationSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "CharacterAudio",
+        "allTypes": [
+          "CharacterAudio"
+        ],
+        "file": "CharacterAudio.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ChasingTargetActionSO",
+        "allTypes": [
+          "ChasingTargetActionSO"
+        ],
+        "file": "ChasingTargetActionSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "Choice",
+        "allTypes": [
+          "Choice"
+        ],
+        "file": "Choice.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "DescendAction",
+        "allTypes": [
+          "DescendAction"
+        ],
+        "file": "DescendAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "DialogueDataSO",
+        "allTypes": [
+          "DialogueDataSO"
+        ],
+        "file": "DialogueDataSO.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "DroppableRewardConfigSO",
+        "allTypes": [
+          "DroppableRewardConfigSO"
+        ],
+        "file": "DroppableRewardConfigSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "HasReachedWaypoint",
+        "allTypes": [
+          "HasReachedWaypoint"
+        ],
+        "file": "HasReachedWaypoint.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 1,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsActuallyMovingCondition",
+        "allTypes": [
+          "IsActuallyMovingCondition"
+        ],
+        "file": "IsActuallyMovingCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsDeadCondition",
+        "allTypes": [
+          "IsDeadCondition"
+        ],
+        "file": "IsDeadCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "ItemPicker",
+        "allTypes": [
+          "ItemPicker"
+        ],
+        "file": "ItemPicker.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ItemRecipeSO",
+        "allTypes": [
+          "ItemRecipeSO"
+        ],
+        "file": "ItemRecipeSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "Line",
+        "allTypes": [
+          "Line"
+        ],
+        "file": "Line.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "MenuController",
+        "allTypes": [
+          "MenuController"
+        ],
+        "file": "MenuController.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "MultiInputSelectableElement",
+        "allTypes": [
+          "MultiInputSelectableElement"
+        ],
+        "file": "MultiInputSelectableElement.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "PlayJumpParticlesAction",
+        "allTypes": [
+          "PlayJumpParticlesAction"
+        ],
+        "file": "PlayJumpParticlesAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "RaiseVoidEventAction",
+        "allTypes": [
+          "RaiseVoidEventAction"
+        ],
+        "file": "RaiseVoidEventAction.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 5,
+        "nativeMethodsWithNested": 5
+      },
+      {
+        "type": "ResetGetHitState",
+        "allTypes": [
+          "ResetGetHitState"
+        ],
+        "file": "ResetGetHitState.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "StepSO",
+        "allTypes": [
+          "StepSO"
+        ],
+        "file": "StepSO.cs",
+        "kind": "class",
+        "methods": 20,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 20,
+        "nativeMethodsWithNested": 20
+      },
+      {
+        "type": "StopAgent",
+        "allTypes": [
+          "StopAgent"
+        ],
+        "file": "StopAgent.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "UIDialogueChoiceFiller",
+        "allTypes": [
+          "UIDialogueChoiceFiller"
+        ],
+        "file": "UIDialogueChoiceFiller.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "UIGenericButton",
+        "allTypes": [
+          "UIGenericButton"
+        ],
+        "file": "UIGenericButton.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "UIInspectorPreview",
+        "allTypes": [
+          "UIInspectorPreview"
+        ],
+        "file": "UIInspectorPreview.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UIInventoryTab",
+        "allTypes": [
+          "UIInventoryTab"
+        ],
+        "file": "UIInventoryTab.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 1,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "ZoneTriggerController",
+        "allTypes": [
+          "ZoneTriggerController"
+        ],
+        "file": "ZoneTriggerController.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": true,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      }
+    ],
+    "tier2": [
+      {
+        "type": "SettingsSO",
+        "allTypes": [
+          "SettingsSO"
+        ],
+        "file": "SettingsSO.cs",
+        "kind": "class",
+        "methods": 13,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 13,
+        "nativeMethodsWithNested": 13
+      },
+      {
+        "type": "ItemSO",
+        "allTypes": [
+          "ItemSO"
+        ],
+        "file": "ItemSO.cs",
+        "kind": "class",
+        "methods": 11,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 11,
+        "nativeMethodsWithNested": 11
+      },
+      {
+        "type": "HealthSO",
+        "allTypes": [
+          "HealthSO"
+        ],
+        "file": "HealthSO.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "UIMainMenu",
+        "allTypes": [
+          "UIMainMenu"
+        ],
+        "file": "UIMainMenu.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 7,
+        "nativeMethodsWithNested": 7
+      },
+      {
+        "type": "ItemTypeSO",
+        "allTypes": [
+          "ItemTypeSO"
+        ],
+        "file": "ItemTypeSO.cs",
+        "kind": "class",
+        "methods": 6,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 6,
+        "nativeMethodsWithNested": 6
+      },
+      {
+        "type": "AerialMovementActionSO",
+        "allTypes": [
+          "AerialMovementActionSO"
+        ],
+        "file": "AerialMovementActionSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AreaLoad",
+        "allTypes": [
+          "AreaLoad"
+        ],
+        "file": "AreaLoad.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AudioCueEventChannelSO",
+        "allTypes": [
+          "AudioCueEventChannelSO"
+        ],
+        "file": "AudioCueEventChannelSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AudioCueFinishAction",
+        "allTypes": [
+          "AudioCueFinishAction"
+        ],
+        "file": "AudioCueFinishAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AudioCuePlayAction",
+        "allTypes": [
+          "AudioCuePlayAction"
+        ],
+        "file": "AudioCuePlayAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "AudioCueStopAction",
+        "allTypes": [
+          "AudioCueStopAction"
+        ],
+        "file": "AudioCueStopAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "BoolEventChannelSO",
+        "allTypes": [
+          "BoolEventChannelSO"
+        ],
+        "file": "BoolEventChannelSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "ClearInputCache_OnEnter",
+        "allTypes": [
+          "ClearInputCache_OnEnter"
+        ],
+        "file": "ClearInputCache_OnEnter.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "DestroyEntity",
+        "allTypes": [
+          "DestroyEntity"
+        ],
+        "file": "DestroyEntity.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "GetHitEffectConfigSO",
+        "allTypes": [
+          "GetHitEffectConfigSO"
+        ],
+        "file": "GetHitEffectConfigSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "InteractionSO",
+        "allTypes": [
+          "InteractionSO"
+        ],
+        "file": "InteractionSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "ItemStack",
+        "allTypes": [
+          "ItemStack"
+        ],
+        "file": "ItemStack.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "LocationTeleporterButton",
+        "allTypes": [
+          "LocationTeleporterButton"
+        ],
+        "file": "LocationTeleporterButton.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "NPCMovementAction",
+        "allTypes": [
+          "NPCMovementAction"
+        ],
+        "file": "NPCMovementAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PlayLiftoffJumpParticlesAction",
+        "allTypes": [
+          "PlayLiftoffJumpParticlesAction"
+        ],
+        "file": "PlayLiftoffJumpParticlesAction.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "RoamingAroundCenterConfigSO",
+        "allTypes": [
+          "RoamingAroundCenterConfigSO"
+        ],
+        "file": "RoamingAroundCenterConfigSO.cs",
+        "kind": "class",
+        "methods": 4,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 4,
+        "nativeMethodsWithNested": 4
+      },
+      {
+        "type": "ActorSO",
+        "allTypes": [
+          "ActorSO"
+        ],
+        "file": "ActorSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "AttackConfigSO",
+        "allTypes": [
+          "AttackConfigSO"
+        ],
+        "file": "AttackConfigSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "Attacker",
+        "allTypes": [
+          "Attacker"
+        ],
+        "file": "Attacker.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "DropGroup",
+        "allTypes": [
+          "DropGroup"
+        ],
+        "file": "DropGroup.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "DropItem",
+        "allTypes": [
+          "DropItem"
+        ],
+        "file": "DropItem.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "FileManager",
+        "allTypes": [
+          "FileManager"
+        ],
+        "file": "FileManager.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "FireLight",
+        "allTypes": [
+          "FireLight"
+        ],
+        "file": "FireLight.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "HasHitHeadCondition",
+        "allTypes": [
+          "HasHitHeadCondition"
+        ],
+        "file": "HasHitHeadCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "InventoryTabSO",
+        "allTypes": [
+          "InventoryTabSO"
+        ],
+        "file": "InventoryTabSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsCharacterControllerGroundedCondition",
+        "allTypes": [
+          "IsCharacterControllerGroundedCondition"
+        ],
+        "file": "IsCharacterControllerGroundedCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsHoldingAttackActionCondition",
+        "allTypes": [
+          "IsHoldingAttackActionCondition"
+        ],
+        "file": "IsHoldingAttackActionCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsHoldingJumpCondition",
+        "allTypes": [
+          "IsHoldingJumpCondition"
+        ],
+        "file": "IsHoldingJumpCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsNPCDialogueCondition",
+        "allTypes": [
+          "IsNPCDialogueCondition"
+        ],
+        "file": "IsNPCDialogueCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsNPCIdleCondition",
+        "allTypes": [
+          "IsNPCIdleCondition"
+        ],
+        "file": "IsNPCIdleCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsNPCTalkingCondition",
+        "allTypes": [
+          "IsNPCTalkingCondition"
+        ],
+        "file": "IsNPCTalkingCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsNPCWalkingCondition",
+        "allTypes": [
+          "IsNPCWalkingCondition"
+        ],
+        "file": "IsNPCWalkingCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "IsPickingUpCondition",
+        "allTypes": [
+          "IsPickingUpCondition"
+        ],
+        "file": "IsPickingUpCondition.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "LocalizedItemSO",
+        "allTypes": [
+          "LocalizedItemSO"
+        ],
+        "file": "LocalizedItemSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "NPCMovementConfigSO",
+        "allTypes": [
+          "NPCMovementConfigSO"
+        ],
+        "file": "NPCMovementConfigSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "ParticlePoolSO",
+        "allTypes": [
+          "ParticlePoolSO"
+        ],
+        "file": "ParticlePoolSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "SoundEmitterPoolSO",
+        "allTypes": [
+          "SoundEmitterPoolSO"
+        ],
+        "file": "SoundEmitterPoolSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "StopMovementActionSO",
+        "allTypes": [
+          "StopMovementActionSO"
+        ],
+        "file": "StopMovementActionSO.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "UISpinner",
+        "allTypes": [
+          "UISpinner"
+        ],
+        "file": "UISpinner.cs",
+        "kind": "class",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 3,
+        "nativeMethodsWithNested": 3
+      },
+      {
+        "type": "AlwaysFalseCondition",
+        "allTypes": [
+          "AlwaysFalseCondition"
+        ],
+        "file": "AlwaysFalseCondition.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "Assets.Scripts.Audio.AudioCueOnTriggerEnter",
+        "allTypes": [
+          "Assets.Scripts.Audio.AudioCueOnTriggerEnter"
+        ],
+        "file": "Assets/Scripts/Audio/AudioCueOnTriggerEnter.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ClearInputCache_OnEnterSO",
+        "allTypes": [
+          "ClearInputCache_OnEnterSO"
+        ],
+        "file": "ClearInputCache_OnEnterSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ContributerProfile",
+        "allTypes": [
+          "ContributerProfile"
+        ],
+        "file": "ContributerProfile.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "CritterFaceProtagonistSO",
+        "allTypes": [
+          "CritterFaceProtagonistSO"
+        ],
+        "file": "CritterFaceProtagonistSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "CutsceneSceneLoader",
+        "allTypes": [
+          "CutsceneSceneLoader"
+        ],
+        "file": "CutsceneSceneLoader.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DestroyEntitySO",
+        "allTypes": [
+          "DestroyEntitySO"
+        ],
+        "file": "DestroyEntitySO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DialogueActorChannelSO",
+        "allTypes": [
+          "DialogueActorChannelSO"
+        ],
+        "file": "DialogueActorChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DialogueChoiceChannelSO",
+        "allTypes": [
+          "DialogueChoiceChannelSO"
+        ],
+        "file": "DialogueChoiceChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DialogueChoicesChannelSO",
+        "allTypes": [
+          "DialogueChoicesChannelSO"
+        ],
+        "file": "DialogueChoicesChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DialogueDataChannelSO",
+        "allTypes": [
+          "DialogueDataChannelSO"
+        ],
+        "file": "DialogueDataChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DialogueLineChannelSO",
+        "allTypes": [
+          "DialogueLineChannelSO"
+        ],
+        "file": "DialogueLineChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DialogueTrigger",
+        "allTypes": [
+          "DialogueTrigger"
+        ],
+        "file": "DialogueTrigger.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "DropRewardSO",
+        "allTypes": [
+          "DropRewardSO"
+        ],
+        "file": "DropRewardSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "FloatEventChannelSO",
+        "allTypes": [
+          "FloatEventChannelSO"
+        ],
+        "file": "FloatEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "GameObjectEventChannelSO",
+        "allTypes": [
+          "GameObjectEventChannelSO"
+        ],
+        "file": "GameObjectEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "GetHitFlashingEffectActionSO",
+        "allTypes": [
+          "GetHitFlashingEffectActionSO"
+        ],
+        "file": "GetHitFlashingEffectActionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "HasReachedWaypointSO",
+        "allTypes": [
+          "HasReachedWaypointSO"
+        ],
+        "file": "HasReachedWaypointSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "HealthConfigSO",
+        "allTypes": [
+          "HealthConfigSO"
+        ],
+        "file": "HealthConfigSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IntEventChannelSO",
+        "allTypes": [
+          "IntEventChannelSO"
+        ],
+        "file": "IntEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "InteractionUIEventChannelSO",
+        "allTypes": [
+          "InteractionUIEventChannelSO"
+        ],
+        "file": "InteractionUIEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsAttackReloadedConditionSO",
+        "allTypes": [
+          "IsAttackReloadedConditionSO"
+        ],
+        "file": "IsAttackReloadedConditionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsDeadConditionSO",
+        "allTypes": [
+          "IsDeadConditionSO"
+        ],
+        "file": "IsDeadConditionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsEntityGettingHitSO",
+        "allTypes": [
+          "IsEntityGettingHitSO"
+        ],
+        "file": "IsEntityGettingHitSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsInSpecificGameStateSO",
+        "allTypes": [
+          "IsInSpecificGameStateSO"
+        ],
+        "file": "IsInSpecificGameStateSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "IsTargetDeadConditionSO",
+        "allTypes": [
+          "IsTargetDeadConditionSO"
+        ],
+        "file": "IsTargetDeadConditionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ItemEventChannelSO",
+        "allTypes": [
+          "ItemEventChannelSO"
+        ],
+        "file": "ItemEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ItemInstance",
+        "allTypes": [
+          "ItemInstance"
+        ],
+        "file": "ItemInstance.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ItemStackEventChannelSO",
+        "allTypes": [
+          "ItemStackEventChannelSO"
+        ],
+        "file": "ItemStackEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "LocalizeSceneNameFromSO",
+        "allTypes": [
+          "LocalizeSceneNameFromSO"
+        ],
+        "file": "LocalizeSceneNameFromSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "LocationExit",
+        "allTypes": [
+          "LocationExit"
+        ],
+        "file": "LocationExit.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "NPCFaceProtagonistSO",
+        "allTypes": [
+          "NPCFaceProtagonistSO"
+        ],
+        "file": "NPCFaceProtagonistSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "NPCMoveToNextDestinationSO",
+        "allTypes": [
+          "NPCMoveToNextDestinationSO"
+        ],
+        "file": "NPCMoveToNextDestinationSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "NPCMovementEventChannelSO",
+        "allTypes": [
+          "NPCMovementEventChannelSO"
+        ],
+        "file": "NPCMovementEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ParticleFactorySO",
+        "allTypes": [
+          "ParticleFactorySO"
+        ],
+        "file": "ParticleFactorySO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "PlayableDirectorChannelSO",
+        "allTypes": [
+          "PlayableDirectorChannelSO"
+        ],
+        "file": "PlayableDirectorChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "PlayerIsInZoneSO",
+        "allTypes": [
+          "PlayerIsInZoneSO"
+        ],
+        "file": "PlayerIsInZoneSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "RaiseVoidEventActionSO",
+        "allTypes": [
+          "RaiseVoidEventActionSO"
+        ],
+        "file": "RaiseVoidEventActionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ResetGetHitStateSO",
+        "allTypes": [
+          "ResetGetHitStateSO"
+        ],
+        "file": "ResetGetHitStateSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ResetHealthSO",
+        "allTypes": [
+          "ResetHealthSO"
+        ],
+        "file": "ResetHealthSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "SerializableScriptableObject",
+        "allTypes": [
+          "SerializableScriptableObject"
+        ],
+        "file": "SerializableScriptableObject.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "ShakeCamActionSO",
+        "allTypes": [
+          "ShakeCamActionSO"
+        ],
+        "file": "ShakeCamActionSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "SoundEmitterFactorySO",
+        "allTypes": [
+          "SoundEmitterFactorySO"
+        ],
+        "file": "SoundEmitterFactorySO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "StepChannelSO",
+        "allTypes": [
+          "StepChannelSO"
+        ],
+        "file": "StepChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "StopAgentSO",
+        "allTypes": [
+          "StopAgentSO"
+        ],
+        "file": "StopAgentSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "TabEventChannelSO",
+        "allTypes": [
+          "TabEventChannelSO"
+        ],
+        "file": "TabEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "TransformEventChannelSO",
+        "allTypes": [
+          "TransformEventChannelSO"
+        ],
+        "file": "TransformEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "UIButtonPrompt",
+        "allTypes": [
+          "UIButtonPrompt"
+        ],
+        "file": "UIButtonPrompt.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "VFXUtil",
+        "allTypes": [
+          "VFXUtil"
+        ],
+        "file": "VFXUtil.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "VoidEventChannelSO",
+        "allTypes": [
+          "VoidEventChannelSO"
+        ],
+        "file": "VoidEventChannelSO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "Watermill",
+        "allTypes": [
+          "Watermill"
+        ],
+        "file": "Watermill.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 2,
+        "nativeMethodsWithNested": 2
+      },
+      {
+        "type": "AlwaysFalseConditionSO",
+        "allTypes": [
+          "AlwaysFalseConditionSO"
+        ],
+        "file": "AlwaysFalseConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "ApplyMovementVectorActionSO",
+        "allTypes": [
+          "ApplyMovementVectorActionSO"
+        ],
+        "file": "ApplyMovementVectorActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "AscendActionSO",
+        "allTypes": [
+          "AscendActionSO"
+        ],
+        "file": "AscendActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "ControlWalkingParticlesActionSO",
+        "allTypes": [
+          "ControlWalkingParticlesActionSO"
+        ],
+        "file": "ControlWalkingParticlesActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "CreditsList",
+        "allTypes": [
+          "CreditsList"
+        ],
+        "file": "CreditsList.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "DescendActionSO",
+        "allTypes": [
+          "DescendActionSO"
+        ],
+        "file": "DescendActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "DescriptionBaseSO",
+        "allTypes": [
+          "DescriptionBaseSO"
+        ],
+        "file": "DescriptionBaseSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "EditorColdStartup",
+        "allTypes": [
+          "EditorColdStartup"
+        ],
+        "file": "EditorColdStartup.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "GameSceneSO",
+        "allTypes": [
+          "GameSceneSO"
+        ],
+        "file": "GameSceneSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "GameplaySO",
+        "allTypes": [
+          "GameplaySO"
+        ],
+        "file": "GameplaySO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "GroundGravityActionSO",
+        "allTypes": [
+          "GroundGravityActionSO"
+        ],
+        "file": "GroundGravityActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "HasHitHeadConditionSO",
+        "allTypes": [
+          "HasHitHeadConditionSO"
+        ],
+        "file": "HasHitHeadConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "HasReceivedEventSO",
+        "allTypes": [
+          "HasReceivedEventSO"
+        ],
+        "file": "HasReceivedEventSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "HorizontalMoveActionSO",
+        "allTypes": [
+          "HorizontalMoveActionSO"
+        ],
+        "file": "HorizontalMoveActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "Interaction",
+        "allTypes": [
+          "Interaction"
+        ],
+        "file": "Interaction.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsCharacterControllerGroundedConditionSO",
+        "allTypes": [
+          "IsCharacterControllerGroundedConditionSO"
+        ],
+        "file": "IsCharacterControllerGroundedConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsHoldingAttackActionConditionSO",
+        "allTypes": [
+          "IsHoldingAttackActionConditionSO"
+        ],
+        "file": "IsHoldingAttackActionConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsHoldingJumpConditionSO",
+        "allTypes": [
+          "IsHoldingJumpConditionSO"
+        ],
+        "file": "IsHoldingJumpConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsMovingConditionSO",
+        "allTypes": [
+          "IsMovingConditionSO"
+        ],
+        "file": "IsMovingConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsNPCIdleSO",
+        "allTypes": [
+          "IsNPCIdleSO"
+        ],
+        "file": "IsNPCIdleSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsNPCInDialogueSO",
+        "allTypes": [
+          "IsNPCInDialogueSO"
+        ],
+        "file": "IsNPCInDialogueSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsNPCTalkingSO",
+        "allTypes": [
+          "IsNPCTalkingSO"
+        ],
+        "file": "IsNPCTalkingSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsNPCWalkingSO",
+        "allTypes": [
+          "IsNPCWalkingSO"
+        ],
+        "file": "IsNPCWalkingSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsPickingUpSO",
+        "allTypes": [
+          "IsPickingUpSO"
+        ],
+        "file": "IsPickingUpSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "IsSlidingConditionSO",
+        "allTypes": [
+          "IsSlidingConditionSO"
+        ],
+        "file": "IsSlidingConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "LightmapScaleSetter",
+        "allTypes": [
+          "LightmapScaleSetter"
+        ],
+        "file": "LightmapScaleSetter.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "LocationSO",
+        "allTypes": [
+          "LocationSO"
+        ],
+        "file": "LocationSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "MenuSO",
+        "allTypes": [
+          "MenuSO"
+        ],
+        "file": "MenuSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "NPCMovementStopConditionSO",
+        "allTypes": [
+          "NPCMovementStopConditionSO"
+        ],
+        "file": "NPCMovementStopConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PathSO",
+        "allTypes": [
+          "PathSO"
+        ],
+        "file": "PathSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PathStorageSO",
+        "allTypes": [
+          "PathStorageSO"
+        ],
+        "file": "PathStorageSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PathwayConfigSO",
+        "allTypes": [
+          "PathwayConfigSO"
+        ],
+        "file": "PathwayConfigSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PersistentManagersSO",
+        "allTypes": [
+          "PersistentManagersSO"
+        ],
+        "file": "PersistentManagersSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PlayAudioCueActionSO",
+        "allTypes": [
+          "PlayAudioCueActionSO"
+        ],
+        "file": "PlayAudioCueActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PlayJumpParticlesActionSO",
+        "allTypes": [
+          "PlayJumpParticlesActionSO"
+        ],
+        "file": "PlayJumpParticlesActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PlayLandParticlesActionSO",
+        "allTypes": [
+          "PlayLandParticlesActionSO"
+        ],
+        "file": "PlayLandParticlesActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "PlayLiftoffJumpParticlesActionSO",
+        "allTypes": [
+          "PlayLiftoffJumpParticlesActionSO"
+        ],
+        "file": "PlayLiftoffJumpParticlesActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "ReadOnlyAttribute",
+        "allTypes": [
+          "ReadOnlyAttribute"
+        ],
+        "file": "ReadOnlyAttribute.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "RotateActionSO",
+        "allTypes": [
+          "RotateActionSO"
+        ],
+        "file": "RotateActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "SerializedItemStack",
+        "allTypes": [
+          "SerializedItemStack"
+        ],
+        "file": "SerializedItemStack.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "SettingField",
+        "allTypes": [
+          "SettingField"
+        ],
+        "file": "SettingField.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "SettingTab",
+        "allTypes": [
+          "SettingTab"
+        ],
+        "file": "SettingTab.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "ShadowDistanceTier",
+        "allTypes": [
+          "ShadowDistanceTier"
+        ],
+        "file": "ShadowDistanceTier.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "SlideActionSO",
+        "allTypes": [
+          "SlideActionSO"
+        ],
+        "file": "SlideActionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "TimeElapsedConditionSO",
+        "allTypes": [
+          "TimeElapsedConditionSO"
+        ],
+        "file": "TimeElapsedConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "TimeElapsedRandomConditionSO",
+        "allTypes": [
+          "TimeElapsedRandomConditionSO"
+        ],
+        "file": "TimeElapsedRandomConditionSO.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "TransformAnchor",
+        "allTypes": [
+          "TransformAnchor"
+        ],
+        "file": "TransformAnchor.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      },
+      {
+        "type": "WaypointData",
+        "allTypes": [
+          "WaypointData"
+        ],
+        "file": "WaypointData.cs",
+        "kind": "class",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 1,
+        "nativeMethodsWithNested": 1
+      }
+    ],
+    "skipped": [
+      {
+        "type": "ActorID",
+        "allTypes": [
+          "ActorID"
+        ],
+        "file": "ActorID.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ChoiceActionType",
+        "allTypes": [
+          "ChoiceActionType"
+        ],
+        "file": "ChoiceActionType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "DialogueType",
+        "allTypes": [
+          "DialogueType"
+        ],
+        "file": "DialogueType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "GameState",
+        "allTypes": [
+          "GameState"
+        ],
+        "file": "GameState.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "InteractionType",
+        "allTypes": [
+          "InteractionType"
+        ],
+        "file": "InteractionType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "InventoryTabType",
+        "allTypes": [
+          "InventoryTabType"
+        ],
+        "file": "InventoryTabType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ItemInventoryActionType",
+        "allTypes": [
+          "ItemInventoryActionType"
+        ],
+        "file": "ItemInventoryActionType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "NPCState",
+        "allTypes": [
+          "NPCState"
+        ],
+        "file": "NPCState.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "PopupButtonType",
+        "allTypes": [
+          "PopupButtonType"
+        ],
+        "file": "PopupButtonType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "PopupType",
+        "allTypes": [
+          "PopupType"
+        ],
+        "file": "PopupType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "SettingFieldType",
+        "allTypes": [
+          "SettingFieldType"
+        ],
+        "file": "SettingFieldType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "SettingsType",
+        "allTypes": [
+          "SettingsType"
+        ],
+        "file": "SettingsType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "StepType",
+        "allTypes": [
+          "StepType"
+        ],
+        "file": "StepType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ZoneType",
+        "allTypes": [
+          "ZoneType"
+        ],
+        "file": "ZoneType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "itemInventoryType",
+        "allTypes": [
+          "itemInventoryType"
+        ],
+        "file": "itemInventoryType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      }
+    ],
+    "multiTypeFiles": [],
+    "unmatched": [],
+    "noNativeMethods": [
+      {
+        "type": "DG.Tweening.DOTweenCYInstruction",
+        "allTypes": [
+          "DG.Tweening.DOTweenCYInstruction"
+        ],
+        "file": "DG/Tweening/DOTweenCYInstruction.cs",
+        "kind": "class",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 14,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "UOP1.Pool.PoolSO<T>",
+        "allTypes": [
+          "UOP1.Pool.PoolSO<T>"
+        ],
+        "file": "UOP1/Pool/PoolSO.cs",
+        "kind": "class",
+        "methods": 12,
+        "ndi": 5,
+        "csc": 6,
+        "art": true,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "RuntimeAnchorBase<T>",
+        "allTypes": [
+          "RuntimeAnchorBase<T>"
+        ],
+        "file": "RuntimeAnchorBase.cs",
+        "kind": "class",
+        "methods": 5,
+        "ndi": 1,
+        "csc": 2,
+        "art": true,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "UOP1.Pool.ComponentPoolSO<T>",
+        "allTypes": [
+          "UOP1.Pool.ComponentPoolSO<T>"
+        ],
+        "file": "UOP1/Pool/ComponentPoolSO.cs",
+        "kind": "class",
+        "methods": 7,
+        "ndi": 0,
+        "csc": 3,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "UOP1.Pool.IPool<T>",
+        "allTypes": [
+          "UOP1.Pool.IPool<T>"
+        ],
+        "file": "UOP1/Pool/IPool.cs",
+        "kind": "interface",
+        "methods": 3,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "UOP1.Factory.FactorySO<T>",
+        "allTypes": [
+          "UOP1.Factory.FactorySO<T>"
+        ],
+        "file": "UOP1/Factory/FactorySO.cs",
+        "kind": "class",
+        "methods": 2,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "UOP1.Factory.IFactory<T>",
+        "allTypes": [
+          "UOP1.Factory.IFactory<T>"
+        ],
+        "file": "UOP1/Factory/IFactory.cs",
+        "kind": "interface",
+        "methods": 1,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ActorID",
+        "allTypes": [
+          "ActorID"
+        ],
+        "file": "ActorID.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ChoiceActionType",
+        "allTypes": [
+          "ChoiceActionType"
+        ],
+        "file": "ChoiceActionType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "DialogueType",
+        "allTypes": [
+          "DialogueType"
+        ],
+        "file": "DialogueType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "GameState",
+        "allTypes": [
+          "GameState"
+        ],
+        "file": "GameState.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "InteractionType",
+        "allTypes": [
+          "InteractionType"
+        ],
+        "file": "InteractionType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "InventoryTabType",
+        "allTypes": [
+          "InventoryTabType"
+        ],
+        "file": "InventoryTabType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ItemInventoryActionType",
+        "allTypes": [
+          "ItemInventoryActionType"
+        ],
+        "file": "ItemInventoryActionType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "NPCState",
+        "allTypes": [
+          "NPCState"
+        ],
+        "file": "NPCState.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "PopupButtonType",
+        "allTypes": [
+          "PopupButtonType"
+        ],
+        "file": "PopupButtonType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "PopupType",
+        "allTypes": [
+          "PopupType"
+        ],
+        "file": "PopupType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "SettingFieldType",
+        "allTypes": [
+          "SettingFieldType"
+        ],
+        "file": "SettingFieldType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "SettingsType",
+        "allTypes": [
+          "SettingsType"
+        ],
+        "file": "SettingsType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "StepType",
+        "allTypes": [
+          "StepType"
+        ],
+        "file": "StepType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "ZoneType",
+        "allTypes": [
+          "ZoneType"
+        ],
+        "file": "ZoneType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      },
+      {
+        "type": "itemInventoryType",
+        "allTypes": [
+          "itemInventoryType"
+        ],
+        "file": "itemInventoryType.cs",
+        "kind": "enum",
+        "methods": 0,
+        "ndi": 0,
+        "csc": 0,
+        "art": false,
+        "nativeMethods": 0,
+        "nativeMethodsWithNested": 0
+      }
+    ]
+  }
+}

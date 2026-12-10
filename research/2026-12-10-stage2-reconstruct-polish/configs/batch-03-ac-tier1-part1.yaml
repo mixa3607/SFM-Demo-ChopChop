@@ -1,0 +1,28 @@
+classReconstruct:
+  assembly: Assembly-CSharp
+  concurrency: 8
+  types:
+    - GameInput
+    - QuestManagerSO
+    - InputReader
+    - UIManager
+    - UISettingsGraphicsComponent
+    - UIInventory
+    - UISettingsLanguageComponent
+    - UISettingsController
+    - AudioManager
+    - DepthNormalsFeature
+    - InventorySO
+    - DialogueManager
+    - Protagonist
+    - UIMenuManager
+    - SaveSystem
+    - InventoryManager
+    - CameraManager
+    - UISettingsAudioComponent
+    - UICredits
+    - InteractionManager
+    - CutsceneManager
+    - SoundEmitterVault
+    - UIPopup
+    - MenuSelectionHandler

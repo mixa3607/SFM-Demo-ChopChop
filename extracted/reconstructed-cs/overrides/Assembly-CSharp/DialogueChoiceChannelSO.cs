@@ -1,0 +1,17 @@
+using UnityEngine;
+using UnityEngine.Events;
+
+[Sfm.Reconstruction(Model = "opencode-go/deepseek-v4.1-flash#high", Run = "2026-12-10T00-28-30-685Z-e0d9e489", Notes = 0)]
+[CreateAssetMenu]
+public class DialogueChoiceChannelSO : ScriptableObject
+{
+	public UnityAction<Choice> OnEventRaised;
+
+	public void RaiseEvent(Choice choice)
+	{
+		if (OnEventRaised != null)
+		{
+			OnEventRaised(choice);
+		}
+	}
+}

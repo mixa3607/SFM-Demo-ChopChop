@@ -1,0 +1,12 @@
+classReconstruct:
+  assembly: Assembly-CSharp
+  concurrency: 8
+  types:
+    - DG.Tweening.DOTweenModuleUI
+    - DG.Tweening.DOTweenModuleUnityVersion
+    - DG.Tweening.DOTweenModuleAudio
+    - DG.Tweening.DOTweenModuleUtils
+    - UOP1.Pool.PoolSO<T>
+    - RuntimeAnchorBase<T>
+    - UOP1.Pool.ComponentPoolSO<T>
+    - DG.Tweening.DOTweenCYInstruction

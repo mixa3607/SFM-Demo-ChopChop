@@ -1,0 +1,12 @@
+classReconstruct:
+  assembly: UOP1.StateMachine
+  concurrency: 8
+  types:
+    - UOP1.StateMachine.ScriptableObjects.TransitionTableSO
+    - UOP1.StateMachine.StateMachine
+    - UOP1.StateMachine.State
+    - UOP1.StateMachine.ScriptableObjects.StateSO
+    - UOP1.StateMachine.ScriptableObjects.StateConditionSO
+    - UOP1.StateMachine.ScriptableObjects.StateActionSO
+    - UOP1.StateMachine.StateTransition
+    - UOP1.StateMachine.StateCondition

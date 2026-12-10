@@ -1,0 +1,2681 @@
+{
+  "schemaVersion": 1,
+  "assembly": "Assembly-CSharp",
+  "count": 328,
+  "classes": [
+    {
+      "fullType": "ActorSO",
+      "path": "ActorSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "AerialMovementAction",
+      "path": "AerialMovementAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "AerialMovementActionSO",
+      "path": "AerialMovementActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "AlwaysFalseCondition",
+      "path": "AlwaysFalseCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "AlwaysFalseConditionSO",
+      "path": "AlwaysFalseConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "AnimatorMoveSpeedAction",
+      "path": "AnimatorMoveSpeedAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "AnimatorMoveSpeedActionSO",
+      "path": "AnimatorMoveSpeedActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "AnimatorParameterAction",
+      "path": "AnimatorParameterAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "AnimatorParameterActionSO",
+      "path": "AnimatorParameterActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "ApplyMovementVectorAction",
+      "path": "ApplyMovementVectorAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "ApplyMovementVectorActionSO",
+      "path": "ApplyMovementVectorActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "AreaLoad",
+      "path": "AreaLoad.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "AscendAction",
+      "path": "AscendAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "AscendActionSO",
+      "path": "AscendActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "Assets.Scripts.Audio.AudioCueOnTriggerEnter",
+      "path": "Assets/Scripts/Audio/AudioCueOnTriggerEnter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "Attack",
+      "path": "Attack.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "AttackConfigSO",
+      "path": "AttackConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "Attacker",
+      "path": "Attacker.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioClipsGroup",
+      "path": "AudioClipsGroup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioConfigApplier",
+      "path": "AudioConfigApplier.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioConfigurationSO",
+      "path": "AudioConfigurationSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": [
+        {
+          "category": "ambiguity",
+          "message": "Metadata RVAs for AudioConfigurationSO::get_Priority (0x306340) and set_Priority (0x38A0F0) resolve to QuestlineSO::get_IdQuestline / QuestlineSO::SetQuestlineId, which read/write [this\u002B0x20]. Those are unrelated classes; the real Priority accessors were inlined (ApplyTo reads [this\u002B0x20] directly as int). Reconstructed Priority as a simple int view over the _priorityLevel enum at offset 0x20; only ApplyTo and .ctor were native-verifiable (2/4), and checker passes."
+        }
+      ]
+    },
+    {
+      "fullType": "AudioCue",
+      "path": "AudioCue.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioCueEventChannelSO",
+      "path": "AudioCueEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioCueFinishAction",
+      "path": "AudioCueFinishAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioCueKey",
+      "path": "AudioCueKey.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioCuePlayAction",
+      "path": "AudioCuePlayAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioCueSO",
+      "path": "AudioCueSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioCueStopAction",
+      "path": "AudioCueStopAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "AudioManager",
+      "path": "AudioManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "BoolEvent",
+      "path": "BoolEvent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "BoolEventChannelSO",
+      "path": "BoolEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "CameraManager",
+      "path": "CameraManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "ChangeGameStateAction",
+      "path": "ChangeGameStateAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "ChangeGameStateActionSO",
+      "path": "ChangeGameStateActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "CharacterAudio",
+      "path": "CharacterAudio.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "ChasingTargetAction",
+      "path": "ChasingTargetAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "ChasingTargetActionSO",
+      "path": "ChasingTargetActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "Choice",
+      "path": "Choice.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "ClearInputCache_OnEnter",
+      "path": "ClearInputCache_OnEnter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "ClearInputCache_OnEnterSO",
+      "path": "ClearInputCache_OnEnterSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "ClickToPlaceHelper",
+      "path": "ClickToPlaceHelper.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "CollectableItem",
+      "path": "CollectableItem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "ContributerProfile",
+      "path": "ContributerProfile.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "ControlWalkingParticlesAction",
+      "path": "ControlWalkingParticlesAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "ControlWalkingParticlesActionSO",
+      "path": "ControlWalkingParticlesActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "CreditsList",
+      "path": "CreditsList.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "Critter",
+      "path": "Critter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "CritterAudio",
+      "path": "CritterAudio.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "CritterFaceProtagonist",
+      "path": "CritterFaceProtagonist.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "CritterFaceProtagonistSO",
+      "path": "CritterFaceProtagonistSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "CutsceneAudioConfigSetter",
+      "path": "CutsceneAudioConfigSetter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "CutsceneManager",
+      "path": "CutsceneManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "CutsceneSceneLoader",
+      "path": "CutsceneSceneLoader.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "CutsceneTrigger",
+      "path": "CutsceneTrigger.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "DG.Tweening.DOTweenCYInstruction",
+      "path": "DG/Tweening/DOTweenCYInstruction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Original DOTweenCYInstruction keepWaiting bodies read Tween\u0027s \u0060internal\u0060 fields isComplete/completedLoops directly (confirmed at \u002B0x111/\u002B0x10C). The checker compiles Candidate.cs against Tween as an external assembly, so those internal members are inaccessible (CS0122). Replaced the two field reads with the public \u0060TweenExtensions.IsComplete()\u0060 / \u0060TweenExtensions.CompletedLoops()\u0060 wrappers, whose native bodies (0xDF3CB0 / 0xDF36F0) read exactly the same fields after the same \u0060active\u0060 guard, so behavior is identical. Public properties active/playedOnce/position were used for the rest."
+        }
+      ]
+    },
+    {
+      "fullType": "DG.Tweening.DOTweenModuleAudio",
+      "path": "DG/Tweening/DOTweenModuleAudio.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": []
+    },
+    {
+      "fullType": "DG.Tweening.DOTweenModuleUI",
+      "path": "DG/Tweening/DOTweenModuleUI.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": []
+    },
+    {
+      "fullType": "DG.Tweening.DOTweenModuleUnityVersion",
+      "path": "DG/Tweening/DOTweenModuleUnityVersion.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": []
+    },
+    {
+      "fullType": "DG.Tweening.DOTweenModuleUtils",
+      "path": "DG/Tweening/DOTweenModuleUtils.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Native Preserver calls the 6-arg Type.GetMethod(name, BindingFlags, Binder, CallingConventions, Type[], ParameterModifier[]) overload (types=null, CallingConventions.Any), matching Cpp2IL\u0027s GetMethodImpl rendering. The checker\u0027s reference set has no 6-argument Type.GetMethod overload (CS1501), so I used the equivalent 5-arg overload GetMethod(name, bindingAttr, binder, Type.EmptyTypes, modifiers). Native callee/string facts still pass."
+        }
+      ]
+    },
+    {
+      "fullType": "Damageable",
+      "path": "Damageable.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "DepthNormalsFeature",
+      "path": "DepthNormalsFeature.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "DescendAction",
+      "path": "DescendAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "DescendActionSO",
+      "path": "DescendActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "DescriptionBaseSO",
+      "path": "DescriptionBaseSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "DestroyEntity",
+      "path": "DestroyEntity.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "DestroyEntitySO",
+      "path": "DestroyEntitySO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueActorChannelSO",
+      "path": "DialogueActorChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueBehaviour",
+      "path": "DialogueBehaviour.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueChoiceChannelSO",
+      "path": "DialogueChoiceChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueChoicesChannelSO",
+      "path": "DialogueChoicesChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueClip",
+      "path": "DialogueClip.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueDataChannelSO",
+      "path": "DialogueDataChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueDataSO",
+      "path": "DialogueDataSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueLineChannelSO",
+      "path": "DialogueLineChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueManager",
+      "path": "DialogueManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueTrack",
+      "path": "DialogueTrack.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "DialogueTrigger",
+      "path": "DialogueTrigger.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DissolveHelper",
+      "path": "DissolveHelper.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "DropGroup",
+      "path": "DropGroup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "DropItem",
+      "path": "DropItem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "DropReward",
+      "path": "DropReward.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "DropRewardSO",
+      "path": "DropRewardSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "DroppableRewardConfigSO",
+      "path": "DroppableRewardConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "EditorColdStartup",
+      "path": "EditorColdStartup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "EditorTeleporter",
+      "path": "EditorTeleporter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "FadeChannelSO",
+      "path": "FadeChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "FadeController",
+      "path": "FadeController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "FallCatcher",
+      "path": "FallCatcher.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": [
+        {
+          "category": "ambiguity",
+          "message": "Cpp2IL decompile shows FallCatcher reading Damageable._currentHealthSO and HealthSO._currentHealth directly, but both are private and inaccessible from another class (CS1061). Hex-Rays shows the exact inlined body of the public Damageable.Kill() (load _currentHealthSO @0x20, read _currentHealth @0x1C, call ReceiveAnAttack), so reconstructing via Damageable.Kill() is the correct public-API translation; it passes compile, contract, and native-callee checks."
+        }
+      ]
+    },
+    {
+      "fullType": "FileManager",
+      "path": "FileManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "FireLight",
+      "path": "FireLight.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "FloatEventChannelSO",
+      "path": "FloatEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "GameInput",
+      "path": "GameInput.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "GameManager",
+      "path": "GameManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "GameObjectEventChannelSO",
+      "path": "GameObjectEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "GameSceneSO",
+      "path": "GameSceneSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "GameStateSO",
+      "path": "GameStateSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "GameplaySO",
+      "path": "GameplaySO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "GetHitEffectConfigSO",
+      "path": "GetHitEffectConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "GetHitFlashingEffectAction",
+      "path": "GetHitFlashingEffectAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "GetHitFlashingEffectActionSO",
+      "path": "GetHitFlashingEffectActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "GroundGravityAction",
+      "path": "GroundGravityAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "GroundGravityActionSO",
+      "path": "GroundGravityActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "HasHitHeadCondition",
+      "path": "HasHitHeadCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "HasHitHeadConditionSO",
+      "path": "HasHitHeadConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "HasReachedWaypoint",
+      "path": "HasReachedWaypoint.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "HasReachedWaypointSO",
+      "path": "HasReachedWaypointSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "HasReceivedEventCondition",
+      "path": "HasReceivedEventCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "HasReceivedEventSO",
+      "path": "HasReceivedEventSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "HealthConfigSO",
+      "path": "HealthConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "HealthSO",
+      "path": "HealthSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "HorizontalMoveAction",
+      "path": "HorizontalMoveAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "HorizontalMoveActionSO",
+      "path": "HorizontalMoveActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "InitializationLoader",
+      "path": "InitializationLoader.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "InputReader",
+      "path": "InputReader.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "IntEvent",
+      "path": "IntEvent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IntEventChannelSO",
+      "path": "IntEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "IntEventListener",
+      "path": "IntEventListener.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "Interaction",
+      "path": "Interaction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "InteractionManager",
+      "path": "InteractionManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "InteractionSO",
+      "path": "InteractionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "InteractionUIEventChannelSO",
+      "path": "InteractionUIEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "InventoryManager",
+      "path": "InventoryManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "InventorySO",
+      "path": "InventorySO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "InventoryTabSO",
+      "path": "InventoryTabSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsANewLineDisplayedCondition",
+      "path": "IsANewLineDisplayedCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsANewLineDisplayedSO",
+      "path": "IsANewLineDisplayedSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsActuallyMovingCondition",
+      "path": "IsActuallyMovingCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsActuallyMovingConditionSO",
+      "path": "IsActuallyMovingConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsAttackReloadedCondition",
+      "path": "IsAttackReloadedCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsAttackReloadedConditionSO",
+      "path": "IsAttackReloadedConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsCharacterControllerGroundedCondition",
+      "path": "IsCharacterControllerGroundedCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsCharacterControllerGroundedConditionSO",
+      "path": "IsCharacterControllerGroundedConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsDeadCondition",
+      "path": "IsDeadCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsDeadConditionSO",
+      "path": "IsDeadConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsDialogueActiveCondition",
+      "path": "IsDialogueActiveCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsDialogueActiveConditionSO",
+      "path": "IsDialogueActiveConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsEntityGettingHit",
+      "path": "IsEntityGettingHit.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsEntityGettingHitSO",
+      "path": "IsEntityGettingHitSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsHoldingAttackActionCondition",
+      "path": "IsHoldingAttackActionCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsHoldingAttackActionConditionSO",
+      "path": "IsHoldingAttackActionConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsHoldingJumpCondition",
+      "path": "IsHoldingJumpCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsHoldingJumpConditionSO",
+      "path": "IsHoldingJumpConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsInSpecificGameStateCondition",
+      "path": "IsInSpecificGameStateCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsInSpecificGameStateSO",
+      "path": "IsInSpecificGameStateSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsMovingCondition",
+      "path": "IsMovingCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Base class UOP1.StateMachine.Condition is compiled into a separate referenced assembly in the check harness, so its \u0060internal StateConditionSO _originSO\u0060 (offset 0x18) is not accessible from Candidate.cs (CS0122). Reconstructed the direct field reads through the protected \u0060OriginSO\u0060 property, which native get_OriginSO also returns from that same field. Contract/native checks pass."
+        }
+      ]
+    },
+    {
+      "fullType": "IsMovingConditionSO",
+      "path": "IsMovingConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCDialogueCondition",
+      "path": "IsNPCDialogueCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCIdleCondition",
+      "path": "IsNPCIdleCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCIdleSO",
+      "path": "IsNPCIdleSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCInDialogueSO",
+      "path": "IsNPCInDialogueSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCSayingTheLineCondition",
+      "path": "IsNPCSayingTheLineCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCSayingTheLineSO",
+      "path": "IsNPCSayingTheLineSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCTalkingCondition",
+      "path": "IsNPCTalkingCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCTalkingSO",
+      "path": "IsNPCTalkingSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCWalkingCondition",
+      "path": "IsNPCWalkingCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsNPCWalkingSO",
+      "path": "IsNPCWalkingSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsPickingUpCondition",
+      "path": "IsPickingUpCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsPickingUpSO",
+      "path": "IsPickingUpSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsSlidingCondition",
+      "path": "IsSlidingCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsSlidingConditionSO",
+      "path": "IsSlidingConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsTargetDeadCondition",
+      "path": "IsTargetDeadCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "IsTargetDeadConditionSO",
+      "path": "IsTargetDeadConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemEventChannelSO",
+      "path": "ItemEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemInstance",
+      "path": "ItemInstance.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemPicker",
+      "path": "ItemPicker.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemRecipeSO",
+      "path": "ItemRecipeSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemSO",
+      "path": "ItemSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemStack",
+      "path": "ItemStack.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemStackEventChannelSO",
+      "path": "ItemStackEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ItemTypeSO",
+      "path": "ItemTypeSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "LightmapScaleSetter",
+      "path": "LightmapScaleSetter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "Line",
+      "path": "Line.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "LoadEventChannelSO",
+      "path": "LoadEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "LoadingInterfaceController",
+      "path": "LoadingInterfaceController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocalPoolTester",
+      "path": "LocalPoolTester.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocalizeSceneNameFromSO",
+      "path": "LocalizeSceneNameFromSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocalizedItemSO",
+      "path": "LocalizedItemSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocationEntrance",
+      "path": "LocationEntrance.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocationExit",
+      "path": "LocationExit.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocationSO",
+      "path": "LocationSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "LocationTeleporterButton",
+      "path": "LocationTeleporterButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "MazeLoadManager",
+      "path": "MazeLoadManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "MazeTile",
+      "path": "MazeTile.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "MenuController",
+      "path": "MenuController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "MenuSO",
+      "path": "MenuSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "MenuSelectionHandler",
+      "path": "MenuSelectionHandler.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": [
+        {
+          "category": "ambiguity",
+          "message": "In MenuSelectionHandler.AllowsSubmit (0x466B20) the native body begins with \u0060cmp qword ptr [rdi\u002B18h], 0; jz \u003Cnull-reference-raise helper\u003E\u0060 (rdi = this, \u002B0x18 = _inputReader), but no InputReader member is subsequently loaded and the pointer is never used; execution continues straight into the inlined \u0060Mouse.current.leftButton.isPressed\u0060 path. This is consistent with an IL2CPP-emitted null check whose field load was dead-code-eliminated (e.g. a discarded/unused \u0060_inputReader.\u003Cmember\u003E\u0060 read), so no C# statement can be recovered for it. The observable semantics are exactly: if Mouse.current.leftButton.isPressed -\u003E return false when _mouseSelection is null, else return (_mouseSelection == _currentSelection); otherwise return true. The checker\u0027s remaining [WARN] own-field read on _inputReader is non-blocking and no sibling field / branch was dropped."
+        }
+      ]
+    },
+    {
+      "fullType": "MovingCritterAttackController",
+      "path": "MovingCritterAttackController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "MultiInputButton",
+      "path": "MultiInputButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Native facts for MultiInputButton.OnSubmit require a direct call to UnityEngine.MonoBehaviour.StartCoroutine (and IDA shows Button.Press inlined), but Button.Press and Button.OnFinishSubmit()/\u003COnFinishSubmit\u003Ed__9 are private in UnityEngine.UI.Button, so the idiomatic \u0060base.OnSubmit(eventData)\u0060 reconstruction is rejected by the checker ([NATIVE] Missing native call \u0027StartCoroutine\u0027) even though IL2CPP inlined Button.OnSubmit at that call site. Workaround: inline Button.Press semantics using public API (IsActive()/IsInteractable() guard, UISystemProfilerApi.AddMarker(\u0022Button.onClick\u0022, this), onClick.Invoke()) and replace the private coroutine with a semantically identical local iterator (fadeTime = colors.fadeDuration; accumulate Time.unscaledDeltaTime until elapsed \u003E= fadeTime; then DoStateTransition(currentSelectionState, false)). Behavior matches native; compiles and passes all checks."
+        }
+      ]
+    },
+    {
+      "fullType": "MultiInputSelectableElement",
+      "path": "MultiInputSelectableElement.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "MusicPlayer",
+      "path": "MusicPlayer.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPC",
+      "path": "NPC.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCAudio",
+      "path": "NPCAudio.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCFaceProtagonist",
+      "path": "NPCFaceProtagonist.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCFaceProtagonistSO",
+      "path": "NPCFaceProtagonistSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMoveToNextDestination",
+      "path": "NPCMoveToNextDestination.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMoveToNextDestinationSO",
+      "path": "NPCMoveToNextDestinationSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovement",
+      "path": "NPCMovement.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovementAction",
+      "path": "NPCMovementAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovementConfigSO",
+      "path": "NPCMovementConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovementEventChannelSO",
+      "path": "NPCMovementEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovementStopCondition",
+      "path": "NPCMovementStopCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovementStopConditionSO",
+      "path": "NPCMovementStopConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "NPCMovementSwitcher",
+      "path": "NPCMovementSwitcher.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "OrientListener",
+      "path": "OrientListener.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "ParticleFactorySO",
+      "path": "ParticleFactorySO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ParticlePoolSO",
+      "path": "ParticlePoolSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "PathSO",
+      "path": "PathSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PathStorageSO",
+      "path": "PathStorageSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PathwayConfigSO",
+      "path": "PathwayConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PathwayMovementAction",
+      "path": "PathwayMovementAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "PersistentManagersSO",
+      "path": "PersistentManagersSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayAudioCueAction",
+      "path": "PlayAudioCueAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayAudioCueActionSO",
+      "path": "PlayAudioCueActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayJumpParticlesAction",
+      "path": "PlayJumpParticlesAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayJumpParticlesActionSO",
+      "path": "PlayJumpParticlesActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayLandParticlesAction",
+      "path": "PlayLandParticlesAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayLandParticlesActionSO",
+      "path": "PlayLandParticlesActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayLiftoffJumpParticlesAction",
+      "path": "PlayLiftoffJumpParticlesAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayLiftoffJumpParticlesActionSO",
+      "path": "PlayLiftoffJumpParticlesActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayableDirectorChannelSO",
+      "path": "PlayableDirectorChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayerEffectController",
+      "path": "PlayerEffectController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayerIsInZone",
+      "path": "PlayerIsInZone.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "PlayerIsInZoneSO",
+      "path": "PlayerIsInZoneSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "PoolTester",
+      "path": "PoolTester.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "Protagonist",
+      "path": "Protagonist.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "ProtagonistAudio",
+      "path": "ProtagonistAudio.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "QuestManagerSO",
+      "path": "QuestManagerSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "QuestSO",
+      "path": "QuestSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "QuestlineSO",
+      "path": "QuestlineSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "RaiseVoidEventAction",
+      "path": "RaiseVoidEventAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "RaiseVoidEventActionSO",
+      "path": "RaiseVoidEventActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "RandomIdleAnimationBehaviour",
+      "path": "RandomIdleAnimationBehaviour.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "ReadOnlyAttribute",
+      "path": "ReadOnlyAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "ResetGetHitState",
+      "path": "ResetGetHitState.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "ResetGetHitStateSO",
+      "path": "ResetGetHitStateSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ResetHealth",
+      "path": "ResetHealth.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "ResetHealthSO",
+      "path": "ResetHealthSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "RoamingAroundCenterConfigSO",
+      "path": "RoamingAroundCenterConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "RoamingMovementAction",
+      "path": "RoamingMovementAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "RotateAction",
+      "path": "RotateAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Original Cpp2IL output accesses \u0060base._originSO\u0060 directly, but the checker\u0027s reference assembly exposes \u0060StateAction._originSO\u0060 as internal (CS0122). Reconstructed the getter via the protected \u0060OriginSO\u0060 property instead; same semantics (getter just returns \u0060_originSO\u0060, type-checked cast preserved)."
+        }
+      ]
+    },
+    {
+      "fullType": "RotateActionSO",
+      "path": "RotateActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "RuntimeAnchorBase\u003CT\u003E",
+      "path": "RuntimeAnchorBase.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": []
+    },
+    {
+      "fullType": "Save",
+      "path": "Save.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Save.LoadFromJson is the inlined body of UnityEngine.JsonUtility.FromJsonOverwrite. Calling FromJsonOverwrite alone is the idiomatic source but leaves the native string literals \u0022objectToOverwrite\u0022 and the engine-types ArgumentException message absent from the method, failing the native string check. Reproduced the inlined guard explicitly; because Save cannot derive from UnityEngine.Object, \u0060this is UnityEngine.Object\u0060 is CS8121, so the guard tests a local \u0060object self = this\u0060 to compile while preserving the exact native semantics (including the dead branch)."
+        }
+      ]
+    },
+    {
+      "fullType": "SaveSystem",
+      "path": "SaveSystem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "SceneLoadScript",
+      "path": "SceneLoadScript.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "SceneLoader",
+      "path": "SceneLoader.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "SceneUnloadScript",
+      "path": "SceneUnloadScript.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "SerializableScriptableObject",
+      "path": "SerializableScriptableObject.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "SerializedItemStack",
+      "path": "SerializedItemStack.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "SettingField",
+      "path": "SettingField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "SettingTab",
+      "path": "SettingTab.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "SettingsSO",
+      "path": "SettingsSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "SettingsSystem",
+      "path": "SettingsSystem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "ShadowDistanceTier",
+      "path": "ShadowDistanceTier.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "ShakeCamAction",
+      "path": "ShakeCamAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "ShakeCamActionSO",
+      "path": "ShakeCamActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ShowTime",
+      "path": "ShowTime.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "SlideAction",
+      "path": "SlideAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "SlideActionSO",
+      "path": "SlideActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "SoundEmitter",
+      "path": "SoundEmitter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "SoundEmitterFactorySO",
+      "path": "SoundEmitterFactorySO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "SoundEmitterPoolSO",
+      "path": "SoundEmitterPoolSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "SoundEmitterVault",
+      "path": "SoundEmitterVault.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "SpawnSystem",
+      "path": "SpawnSystem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "SpecialDroppableRewardConfigSO",
+      "path": "SpecialDroppableRewardConfigSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "StartGame",
+      "path": "StartGame.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "StepChannelSO",
+      "path": "StepChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "StepController",
+      "path": "StepController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "StepSO",
+      "path": "StepSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "StopAgent",
+      "path": "StopAgent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "StopAgentSO",
+      "path": "StopAgentSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "StopMovement",
+      "path": "StopMovement.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "StopMovementActionSO",
+      "path": "StopMovementActionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "TabEventChannelSO",
+      "path": "TabEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "TimeElapsedCondition",
+      "path": "TimeElapsedCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "TimeElapsedConditionSO",
+      "path": "TimeElapsedConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "TimeElapsedRandomCondition",
+      "path": "TimeElapsedRandomCondition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "Condition._originSO (internal per IL2CPP metadata) is inaccessible from Candidate.cs in the compile harness (CS0122), so the _originSO getter was reconstructed through the base class\u0027s protected OriginSO property instead. Semantics are identical: the property returns the same backing field and the derived getter still validates the runtime type and throws InvalidCastException on mismatch."
+        }
+      ]
+    },
+    {
+      "fullType": "TimeElapsedRandomConditionSO",
+      "path": "TimeElapsedRandomConditionSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "TimelineBinder",
+      "path": "TimelineBinder.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "TransformAnchor",
+      "path": "TransformAnchor.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "TransformEventChannelSO",
+      "path": "TransformEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIActionButton",
+      "path": "UIActionButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIButtonPrompt",
+      "path": "UIButtonPrompt.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "UICredits",
+      "path": "UICredits.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "UICreditsRoller",
+      "path": "UICreditsRoller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIDialogueChoiceFiller",
+      "path": "UIDialogueChoiceFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIDialogueChoicesManager",
+      "path": "UIDialogueChoicesManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIDialogueManager",
+      "path": "UIDialogueManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIGenericButton",
+      "path": "UIGenericButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIHealthBarManager",
+      "path": "UIHealthBarManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIHeartDisplay",
+      "path": "UIHeartDisplay.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInspectorDescription",
+      "path": "UIInspectorDescription.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInspectorIngredientFiller",
+      "path": "UIInspectorIngredientFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInspectorIngredients",
+      "path": "UIInspectorIngredients.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInspectorPreview",
+      "path": "UIInspectorPreview.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInteraction",
+      "path": "UIInteraction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInventory",
+      "path": "UIInventory.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInventoryInspector",
+      "path": "UIInventoryInspector.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInventoryItem",
+      "path": "UIInventoryItem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInventoryTab",
+      "path": "UIInventoryTab.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIInventoryTabs",
+      "path": "UIInventoryTabs.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIItemForAnimation",
+      "path": "UIItemForAnimation.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIMainMenu",
+      "path": "UIMainMenu.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIManager",
+      "path": "UIManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIMenuManager",
+      "path": "UIMenuManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIPaginationFiller",
+      "path": "UIPaginationFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIPause",
+      "path": "UIPause.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UIPopup",
+      "path": "UIPopup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISetButtonNavigation",
+      "path": "UISetButtonNavigation.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingFieldsFiller",
+      "path": "UISettingFieldsFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingItemFiller",
+      "path": "UISettingItemFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingTabFiller",
+      "path": "UISettingTabFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-04-53-262Z-4edf4a89",
+      "verifiedAt": "2026-12-10T00:09:38.157Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingTabsFiller",
+      "path": "UISettingTabsFiller.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingsAudioComponent",
+      "path": "UISettingsAudioComponent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingsController",
+      "path": "UISettingsController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-28-44-546Z-968753fd",
+      "verifiedAt": "2026-12-09T23:42:07.251Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingsGraphicsComponent",
+      "path": "UISettingsGraphicsComponent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISettingsLanguageComponent",
+      "path": "UISettingsLanguageComponent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-44-37-689Z-66639b42",
+      "verifiedAt": "2026-12-09T23:52:33.399Z",
+      "notes": []
+    },
+    {
+      "fullType": "UISpinner",
+      "path": "UISpinner.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-17-51-359Z-9d683ed3",
+      "verifiedAt": "2026-12-10T00:24:08.825Z",
+      "notes": []
+    },
+    {
+      "fullType": "UOP1.Factory.FactorySO\u003CT\u003E",
+      "path": "UOP1/Factory/FactorySO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "UOP1.Pool.ComponentPoolSO\u003CT\u003E",
+      "path": "UOP1/Pool/ComponentPoolSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": []
+    },
+    {
+      "fullType": "UOP1.Pool.PoolSO\u003CT\u003E",
+      "path": "UOP1/Pool/PoolSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-12-33-796Z-d2e7afed",
+      "verifiedAt": "2026-12-10T00:17:35.880Z",
+      "notes": []
+    },
+    {
+      "fullType": "VFXUtil",
+      "path": "VFXUtil.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "ViewCreatorCamera",
+      "path": "ViewCreatorCamera.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "VoidEventChannelSO",
+      "path": "VoidEventChannelSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "VoidEventListener",
+      "path": "VoidEventListener.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-09T23-54-34-164Z-fa590f7a",
+      "verifiedAt": "2026-12-10T00:04:21.705Z",
+      "notes": []
+    },
+    {
+      "fullType": "Watermill",
+      "path": "Watermill.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-28-30-685Z-e0d9e489",
+      "verifiedAt": "2026-12-10T00:30:29.346Z",
+      "notes": []
+    },
+    {
+      "fullType": "WaypointData",
+      "path": "WaypointData.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-30-42-289Z-0cbaa9f6",
+      "verifiedAt": "2026-12-10T00:32:24.697Z",
+      "notes": []
+    },
+    {
+      "fullType": "ZoneTriggerController",
+      "path": "ZoneTriggerController.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-10T00-09-51-312Z-0fdcd855",
+      "verifiedAt": "2026-12-10T00:12:19.461Z",
+      "notes": []
+    }
+  ]
+}

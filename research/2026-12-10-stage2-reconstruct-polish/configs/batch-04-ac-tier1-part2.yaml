@@ -1,0 +1,36 @@
+classReconstruct:
+  assembly: Assembly-CSharp
+  concurrency: 8
+  types:
+    - InputReader
+    - UISettingsGraphicsComponent
+    - UISettingsLanguageComponent
+    - UISettingsAudioComponent
+    - UIPopup
+    - UIInventory
+    - UIInventoryTabs
+    - SceneLoader
+    - StartGame
+    - UIPause
+    - GameManager
+    - StepController
+    - InitializationLoader
+    - SettingsSystem
+    - UISetButtonNavigation
+    - Damageable
+    - UICreditsRoller
+    - UISettingItemFiller
+    - ChangeGameStateAction
+    - UISettingTabsFiller
+    - DialogueClip
+    - TimelineBinder
+    - SpawnSystem
+    - DropReward
+    - IsDialogueActiveCondition
+    - AudioCue
+    - UIActionButton
+    - EditorTeleporter
+    - AudioCueKey
+    - GameStateSO
+    - UIHealthBarManager
+    - MusicPlayer
