@@ -93,7 +93,15 @@ ffmpeg -y -hide_banner -loglevel warning \
   -map "[v]" -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -movflags +faststart \
   "$WIPE_OUT"
 
-# 3. Key side-by-side comparison PNG screenshots
+# 3. Animated WebP previews (auto-play natively inside GitHub README.md)
+ffmpeg -y -hide_banner -loglevel warning -i "$WIPE_OUT" \
+  -vf "fps=15,scale=800:-1:flags=lanczos" -c:v libwebp_anim -q:v 68 -compression_level 4 -loop 0 \
+  "$OUT_DIR/original-vs-rebuilt-wipe.webp"
+ffmpeg -y -hide_banner -loglevel warning -i "$SBS_OUT" \
+  -vf "fps=15,scale=1000:-1:flags=lanczos" -c:v libwebp_anim -q:v 68 -compression_level 4 -loop 0 \
+  "$OUT_DIR/original-vs-rebuilt-sbs.webp"
+
+# 4. Key side-by-side comparison PNG screenshots
 make_still() {
   local name="$1"
   local left="$2"

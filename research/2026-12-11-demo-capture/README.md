@@ -32,6 +32,6 @@ FPS=60 ./research/2026-12-11-demo-capture/run-capture.sh --only-stitch
 
 Generated under `output/`:
 
-- `original-vs-rebuilt-sbs.mp4` — 1:1 side-by-side (`1920x620`) with header labels and phase captions.
-- `original-vs-rebuilt-wipe.mp4` — `1280x720` single-frame comparison with a moving vertical wipe seam.
+- `original-vs-rebuilt-sbs.mp4` & `original-vs-rebuilt-sbs.webp` — 1:1 side-by-side (`1600x530`, 60 FPS MP4 + animated WebP preview) with header labels and phase captions.
+- `original-vs-rebuilt-wipe.mp4` & `original-vs-rebuilt-wipe.webp` — `1280x720` single-frame comparison with a moving vertical wipe seam (60 FPS MP4 + animated WebP preview).
 - `screenshots/*.png` — 5 key 1:1 side-by-side comparison frames (`MainMenu`, `Beach`, `Jump`, `Combat`, `Inventory UI`).
